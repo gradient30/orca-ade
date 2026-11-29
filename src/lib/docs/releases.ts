@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.282",
+    "date": "2026-11-29",
+    "dateLabel": "2026年11月29日",
+    "title": "Native Windows on Arm, a new Activity inbox & mo…",
+    "highlights": [
+      "Orca now runs natively 在 Windows 上 on Arm. On desktop, the new Activity inbox puts agent and bot updates in one place. On your phone, you can work with project files and manage more of a paired computer without heading back to your desk.",
+      "🪟 **Native Windows on Arm.** This release includes a dedicated Arm64 installer and automatic updates for the Arm64 build.",
+      "📱 **Do more from your phone.** Search and edit workspace files, upload or share them, and add, clone or create projects on a paired computer. You can also open **Edit computer** on your phone to update Orca and agent command-line tools on supported computers."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.282",
+    "href": "/docs/changelog#v1-4-282"
+  },
+  {
     "tag": "v1.4.281",
     "date": "2026-11-28",
     "dateLabel": "2026年11月28日",
@@ -59,17 +72,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.278",
     "href": "/docs/changelog#v1-4-278"
-  },
-  {
-    "tag": "v1.4.277",
-    "date": "2026-11-26",
-    "dateLabel": "2026年11月26日",
-    "title": "Even better Agy support, cleaner phone screens &…",
-    "highlights": [
-      "详见下方完整中文日志。"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.277",
-    "href": "/docs/changelog#v1-4-277"
   }
 ];
 

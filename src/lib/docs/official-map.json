@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-11-28",
+  "capturedAt": "2026-11-29",
   "officialRef": "main",
-  "docsTreeSha": "0209e93231031294fb2022c1cc0425cf0db743dc",
+  "docsTreeSha": "dc61fe94a1e11cbe45c6254394590a3c8db666f0",
   "docs": [
     {
       "slug": "activity",
@@ -548,12 +548,19 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/hermes.mdx",
-      "size": 4162,
-      "lastSeenSha": "92e3e31e0c7ff2459e15b7b7a52f4a1d70a78a63",
+      "size": 4342,
+      "lastSeenSha": "b0790973df39451e2ff86763297d670f72e3230f",
       "translatedAtSha": "262c42ea71819716fd7c74fd70737b651cc9725c"
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.282",
+      "publishedAt": "2026-11-29",
+      "lastSeenBodySha": "290ed4964938",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.281",
       "publishedAt": "2026-11-28",
@@ -636,7 +643,7 @@
       "publishedAt": "2026-11-20",
       "lastSeenBodySha": "f0df152e80ec",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.266",
