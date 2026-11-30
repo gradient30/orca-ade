@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-11-29",
+  "capturedAt": "2026-11-30",
   "officialRef": "main",
-  "docsTreeSha": "dc61fe94a1e11cbe45c6254394590a3c8db666f0",
+  "docsTreeSha": "a997b32994cef38c08173db9b19ca3a58700414e",
   "docs": [
     {
       "slug": "activity",
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 31586,
-      "lastSeenSha": "e7b79d564687bc86a25504383436ca3483a08414",
+      "size": 31706,
+      "lastSeenSha": "837d2fbbd1a00d986959fcd85db43432a2bb0c5d",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -555,6 +555,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.283",
+      "publishedAt": "2026-11-30",
+      "lastSeenBodySha": "a5bee3186cb6",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.282",
       "publishedAt": "2026-11-29",
       "lastSeenBodySha": "290ed4964938",
@@ -636,7 +643,7 @@
       "publishedAt": "2026-11-21",
       "lastSeenBodySha": "e5f94682a529",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.267",

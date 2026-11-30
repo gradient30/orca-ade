@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.283",
+    "date": "2026-11-30",
+    "dateLabel": "2026年11月30日",
+    "title": "Orca, a clearer pull request view and steadier b…",
+    "highlights": [
+      "**Reduce background work on desktop.** Orca loads more components when needed and uses less memory for terminal scrollback, caches and inactive worktrees.",
+      "**Improved terminal input 在移动端.** Update your paired computer to Orca v1.4.283 to receive the improvement on your phone through an over-the-air update.",
+      "**Review pull requests with more room for the diff.** The pull request page has a compact header, a files toolbar and a status strip."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.283",
+    "href": "/docs/changelog#v1-4-283"
+  },
+  {
     "tag": "v1.4.282",
     "date": "2026-11-29",
     "dateLabel": "2026年11月29日",
@@ -61,17 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.279",
     "href": "/docs/changelog#v1-4-279"
-  },
-  {
-    "tag": "v1.4.278",
-    "date": "2026-11-26",
-    "dateLabel": "2026年11月26日",
-    "title": "Smoother long replies, Antigravity on agy, six n…",
-    "highlights": [
-      "详见下方完整中文日志。"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.278",
-    "href": "/docs/changelog#v1-4-278"
   }
 ];
 
