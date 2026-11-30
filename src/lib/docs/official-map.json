@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-11-30",
   "officialRef": "main",
-  "docsTreeSha": "a997b32994cef38c08173db9b19ca3a58700414e",
+  "docsTreeSha": "cf2406e049518cd010c5ecf7a178714fe92a0363",
   "docs": [
     {
       "slug": "activity",
@@ -89,8 +89,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/session-history.mdx",
-      "size": 4738,
-      "lastSeenSha": "b731ad2415c0d8b05b392e831dc5415205d26ff0",
+      "size": 4744,
+      "lastSeenSha": "745d01af20c0946530d28b954af4fc9044653c7b",
       "translatedAtSha": "2218cce349b691f75adb7c29f6381d6284c153d4"
     },
     {
@@ -555,9 +555,16 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.284",
+      "publishedAt": "2026-11-30",
+      "lastSeenBodySha": "5231cebd892f",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.283",
       "publishedAt": "2026-11-30",
-      "lastSeenBodySha": "a5bee3186cb6",
+      "lastSeenBodySha": "4b17b8e1d718",
       "translatedAtBodySha": null,
       "yanked": false
     },
@@ -636,7 +643,7 @@
       "publishedAt": "2026-11-21",
       "lastSeenBodySha": "347713990771",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.268",
