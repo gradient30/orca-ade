@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-11-30",
+  "capturedAt": "2026-12-01",
   "officialRef": "main",
-  "docsTreeSha": "cf2406e049518cd010c5ecf7a178714fe92a0363",
+  "docsTreeSha": "d18f10afccc0c7f20777b367d54272ebd80a2373",
   "docs": [
     {
       "slug": "activity",
@@ -99,7 +99,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/supported.mdx",
       "size": 13172,
-      "lastSeenSha": "b721dd0603674b22abda7214d69b0f7561a83bd2",
+      "lastSeenSha": "68ff2dd766ab29445f7a6c0f399b2f63478312d2",
       "translatedAtSha": "2e68990f84e43bbebba5bd9c19ec43e7a09867d2"
     },
     {
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 4400,
-      "lastSeenSha": "e2bc65bd15a0aace950498252b1202c378c6d057",
+      "size": 4540,
+      "lastSeenSha": "2c56cfb80af0c50f0de1d66814dd6ee540fc9de5",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -197,8 +197,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/skills.mdx",
-      "size": 12785,
-      "lastSeenSha": "b20570da9254dd645cd7d4ae1f2fcf8e46029317",
+      "size": 12718,
+      "lastSeenSha": "4e03d385266930fdadb0dbddd086816ff66702cd",
       "translatedAtSha": "30e07bf2fa35872d474b930fd277779a62f2e75f"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 17569,
-      "lastSeenSha": "c10bd964b389cf27fdc087daf3f67ba02011e88b",
+      "size": 17987,
+      "lastSeenSha": "e4a87ad38edabf4c9b4916ee14e282bfd96c3c87",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -530,8 +530,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/antigravity-accounts.mdx",
-      "size": 2453,
-      "lastSeenSha": "29b04fb3c4664181f4f4bb6a5968bb22b2ea0431",
+      "size": 2641,
+      "lastSeenSha": "7056d594f28a64ab67b2727eec4eee6ae7f3ad59",
       "translatedAtSha": "050df5077c31e698e131dcaf36533d695fbc3fa8"
     },
     {
@@ -551,6 +551,15 @@
       "size": 4342,
       "lastSeenSha": "b0790973df39451e2ff86763297d670f72e3230f",
       "translatedAtSha": "262c42ea71819716fd7c74fd70737b651cc9725c"
+    },
+    {
+      "slug": "agents/mcp-servers",
+      "section": "agents",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/agents/mcp-servers.mdx",
+      "size": 4651,
+      "lastSeenSha": "a48f6dfa72cc0131a90453c318ec5e534bc4c6b3",
+      "translatedAtSha": null
     }
   ],
   "releases": [
