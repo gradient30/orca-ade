@@ -11,6 +11,32 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.286",
+    "date": "2026-12-01",
+    "dateLabel": "2026年12月1日",
+    "title": "Fixed workspace sidebar shifting on hover, smart…",
+    "highlights": [
+      "This release builds on [v1.4.285](https://github.com/stablyai/orca/releases/tag/v1.4.285) with a fix for the workspace sidebar shifting on hover, clearer group chat bot controls, smoother mobile messaging, and localization fixes across connectors and agent tools.",
+      "🗂️ **Fixed workspace sidebar shifting on hover:** Kept the worktree sidebar scrollbar visible when 溢出 with a thin rounded thumb, stopping rows from shifting when hovering over 侧栏.",
+      "🤖 **Better bot routing & group chats:** Open bot item chips directly in the group's Items panel, enforce room boundaries for group requests, accept lowercase RRULE schedule keywords, and keep CJK ask reasons cleanly formatted."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.286",
+    "href": "/docs/changelog#v1-4-286"
+  },
+  {
+    "tag": "v1.4.285",
+    "date": "2026-12-01",
+    "dateLabel": "2026年12月1日",
+    "title": "Native file watcher, MCP support & bot workflow …",
+    "highlights": [
+      "This release builds on [v1.4.284](https://github.com/stablyai/orca/releases/tag/v1.4.284) with a native Rust file watcher turned 默认开启, MCP server support across Orca, faster chat switching, and improvements across bots, browser tabs, and mobile.",
+      "⚡ **Native Rust file watcher 默认:** Orca now uses the native `orca-sidecar` file watcher across platforms for lower overhead and smoother watch recovery.",
+      "🧠 **MCP servers & shared Codex persistence:** Add MCP servers directly in Orca, keep shared Codex servers across restarts, and view agent tools immediately while slow connections recover."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.285",
+    "href": "/docs/changelog#v1-4-285"
+  },
+  {
     "tag": "v1.4.284",
     "date": "2026-11-30",
     "dateLabel": "2026年11月30日",
@@ -48,32 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.282",
     "href": "/docs/changelog#v1-4-282"
-  },
-  {
-    "tag": "v1.4.281",
-    "date": "2026-11-28",
-    "dateLabel": "2026年11月28日",
-    "title": "Even better agy support, app rail polish & Phone…",
-    "highlights": [
-      "🚀 **Even better agy support.** Chats and terminals use the agy account you picked, even if an older version restores a previous sign-in.",
-      "🧭 **UI polish across the app rail.** Artifacts, Automations, Skills, Tasks and Plugins share a consistent page style. Turn on the app rail in **Settings → Experimental → App Rail**.",
-      "📱 **Phone app improvements.** Session tabs move into a sidebar, the browser gets a bottom bar, and pairing takes one tap. Terminal keys fit on one row. Search a workspace, comment on diff lines, or continue a Pi terminal 在聊天中."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.281",
-    "href": "/docs/changelog#v1-4-281"
-  },
-  {
-    "tag": "v1.4.280",
-    "date": "2026-11-27",
-    "dateLabel": "2026年11月27日",
-    "title": "Rename bot threads, answer 在聊天中 & grab browser a…",
-    "highlights": [
-      "🧠 **Using Antigravity (agy)? Update to v1.4.280.** Use Antigravity only through the `agy` CLI or in Orca chat. To align with Antigravity’s guidance on supported integrations, this release removes support for using `agy` to check quota in the standalone usage meter, generate bot avatars, or write source control text such as 提交信息.",
-      "🤖 **Make bot spaces your own.** Rename group rooms and threads right from their tabs. A pinned amber gauge makes it easier to see when a bot has paused at its usage limit.",
-      "💬 **Better bot follow-ups in Slack.** Bots can follow up in the thread or DM where you asked them to start background work. Orca also does less work to send everyday replies."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.280",
-    "href": "/docs/changelog#v1-4-280"
   }
 ];
 

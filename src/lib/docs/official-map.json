@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-01",
+  "capturedAt": "2026-12-02",
   "officialRef": "main",
-  "docsTreeSha": "d18f10afccc0c7f20777b367d54272ebd80a2373",
+  "docsTreeSha": "4f38bbc72164fccada26c94b8d4c822d9bfe8dc2",
   "docs": [
     {
       "slug": "activity",
@@ -99,7 +99,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/supported.mdx",
       "size": 13172,
-      "lastSeenSha": "68ff2dd766ab29445f7a6c0f399b2f63478312d2",
+      "lastSeenSha": "0501e958b41bf1bd16796fb1a1859c8818e009c7",
       "translatedAtSha": "2e68990f84e43bbebba5bd9c19ec43e7a09867d2"
     },
     {
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 4540,
-      "lastSeenSha": "2c56cfb80af0c50f0de1d66814dd6ee540fc9de5",
+      "size": 4521,
+      "lastSeenSha": "3f34bf3b1c4e3b66a915518839f923c895ecbf71",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 31706,
-      "lastSeenSha": "837d2fbbd1a00d986959fcd85db43432a2bb0c5d",
+      "size": 33091,
+      "lastSeenSha": "a6b5aa6b4e6e18d2982d7fa1c18eb5739ce6c72a",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -530,8 +530,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/antigravity-accounts.mdx",
-      "size": 2641,
-      "lastSeenSha": "7056d594f28a64ab67b2727eec4eee6ae7f3ad59",
+      "size": 2615,
+      "lastSeenSha": "367d43e1051bce9679ce20773ba2fcaab59832a2",
       "translatedAtSha": "050df5077c31e698e131dcaf36533d695fbc3fa8"
     },
     {
@@ -560,9 +560,32 @@
       "size": 4651,
       "lastSeenSha": "a48f6dfa72cc0131a90453c318ec5e534bc4c6b3",
       "translatedAtSha": null
+    },
+    {
+      "slug": "managed-configuration",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/managed-configuration.mdx",
+      "size": 3539,
+      "lastSeenSha": "ecb7a725cd6ef0708217be4e82923cee48c87499",
+      "translatedAtSha": null
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.286",
+      "publishedAt": "2026-12-01",
+      "lastSeenBodySha": "993347178564",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
+      "tag": "v1.4.285",
+      "publishedAt": "2026-12-01",
+      "lastSeenBodySha": "1cf22d65576f",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.284",
       "publishedAt": "2026-11-30",
@@ -638,14 +661,14 @@
       "publishedAt": "2026-11-23",
       "lastSeenBodySha": "42f38097449f",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.271",
       "publishedAt": "2026-11-22",
       "lastSeenBodySha": "af70794d4d29",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.269",
