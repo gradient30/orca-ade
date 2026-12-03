@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.287",
+    "date": "2026-12-02",
+    "dateLabel": "2026年12月2日",
+    "title": "Restored opt-in Antigravity usage meter, faster …",
+    "highlights": [
+      "This release builds on [v1.4.286](https://github.com/stablyai/orca/releases/tag/v1.4.286) with the restored opt-in Antigravity usage meter, faster cold startup 在 Windows 上, more reliable Native Chat rewinds and session reopens, upgraded mobile screens, and smarter Orca Bots across your workspaces.",
+      "📊 **Opt-in Antigravity usage meter:** Restored the Antigravity usage meter behind an explicit toggle (off 默认). Turn it on anytime from the usage popover or Settings → Accounts → Antigravity, and turn it off in one click. Antigravity account switching and auto account switching are coming next.",
+      "⚡ **Faster startup and large workspace performance:** Eliminated post-paint module loading stalls 在 Windows 上, trimmed 聊天历史 loading overhead, and kept probes and background sync light across large workspaces."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.287",
+    "href": "/docs/changelog#v1-4-287"
+  },
+  {
     "tag": "v1.4.286",
     "date": "2026-12-01",
     "dateLabel": "2026年12月1日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.283",
     "href": "/docs/changelog#v1-4-283"
-  },
-  {
-    "tag": "v1.4.282",
-    "date": "2026-11-29",
-    "dateLabel": "2026年11月29日",
-    "title": "Native Windows on Arm, a new Activity inbox & mo…",
-    "highlights": [
-      "Orca now runs natively 在 Windows 上 on Arm. On desktop, the new Activity inbox puts agent and bot updates in one place. On your phone, you can work with project files and manage more of a paired computer without heading back to your desk.",
-      "🪟 **Native Windows on Arm.** This release includes a dedicated Arm64 installer and automatic updates for the Arm64 build.",
-      "📱 **Do more from your phone.** Search and edit workspace files, upload or share them, and add, clone or create projects on a paired computer. You can also open **Edit computer** on your phone to update Orca and agent command-line tools on supported computers."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.282",
-    "href": "/docs/changelog#v1-4-282"
   }
 ];
 

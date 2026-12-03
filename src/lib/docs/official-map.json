@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-02",
+  "capturedAt": "2026-12-03",
   "officialRef": "main",
-  "docsTreeSha": "4f38bbc72164fccada26c94b8d4c822d9bfe8dc2",
+  "docsTreeSha": "a2bb588f69824ce7e750c31494a11667b95c4a5d",
   "docs": [
     {
       "slug": "activity",
@@ -98,8 +98,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/supported.mdx",
-      "size": 13172,
-      "lastSeenSha": "0501e958b41bf1bd16796fb1a1859c8818e009c7",
+      "size": 15345,
+      "lastSeenSha": "e0166a30ecb62dbc174f02a02435ffedaac928b9",
       "translatedAtSha": "2e68990f84e43bbebba5bd9c19ec43e7a09867d2"
     },
     {
@@ -143,8 +143,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/profiles.mdx",
-      "size": 3208,
-      "lastSeenSha": "8a54470e5f7bd13d19cca7534b2fac0b08919e10",
+      "size": 3513,
+      "lastSeenSha": "c5642b0e36dbd2d42e501345c6a6229c046e439d",
       "translatedAtSha": "ad1e7570b2e0c78b55eefc4184387a77b0771973"
     },
     {
@@ -152,8 +152,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/automations.mdx",
-      "size": 7784,
-      "lastSeenSha": "554f598222c7c180e5daccbf9b53e6b7b12f864d",
+      "size": 7849,
+      "lastSeenSha": "550ffa6d314907593701ba17b988475e513a60be",
       "translatedAtSha": "c69f367121dc928787d0f83a3709ef86f862cff8"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 16322,
-      "lastSeenSha": "3a9704d9be0826b897d176839e1aac1000ffc49f",
+      "size": 16351,
+      "lastSeenSha": "2b881ee2e6884bdffcfcfe06167d8b8ad73fddc8",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 22353,
-      "lastSeenSha": "c04584ddf36840a27990252d64506a99576587b5",
+      "size": 22718,
+      "lastSeenSha": "0f7d92451a777d1712d8251b013590993d966a0c",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -557,8 +557,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/mcp-servers.mdx",
-      "size": 4651,
-      "lastSeenSha": "a48f6dfa72cc0131a90453c318ec5e534bc4c6b3",
+      "size": 5118,
+      "lastSeenSha": "ff23e63f2567fc5da92e4f6251c1cbf5044f60bd",
       "translatedAtSha": null
     },
     {
@@ -572,6 +572,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.287",
+      "publishedAt": "2026-12-02",
+      "lastSeenBodySha": "44a39b1cea95",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.286",
       "publishedAt": "2026-12-01",
@@ -654,7 +661,7 @@
       "publishedAt": "2026-11-24",
       "lastSeenBodySha": "64b2cd73cf78",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.272",
