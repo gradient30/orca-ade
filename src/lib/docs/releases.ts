@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.291",
+    "date": "2026-12-05",
+    "dateLabel": "2026年12月5日",
+    "title": "Better performance, replies to chat messages, an…",
+    "highlights": [
+      "This release improves performance across terminals, daemons and worktrees, adds replies to specific chat messages, redesigns Agent pickers, and gives bots item reassignment and quieter Home chats.",
+      "💬 **Reply to a message and bigger chat text:** Reply to one specific message in a chat, set chat text up to 28 px with a configurable line height, and keep typing while a 新 worktree is still being created.",
+      "✨ **Smarter agent pickers:** Agents sit in a left rail with one shared model row and search bar, effort is a slider with Fast on the same row, and 排队消息 keep Agent and options you picked for them."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291",
+    "href": "/docs/changelog#v1-4-291"
+  },
+  {
     "tag": "v1.4.290",
     "date": "2026-12-04",
     "dateLabel": "2026年12月4日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.286",
     "href": "/docs/changelog#v1-4-286"
-  },
-  {
-    "tag": "v1.4.285",
-    "date": "2026-12-01",
-    "dateLabel": "2026年12月1日",
-    "title": "Native file watcher, MCP support & bot workflow …",
-    "highlights": [
-      "This release builds on [v1.4.284](https://github.com/stablyai/orca/releases/tag/v1.4.284) with a native Rust file watcher turned 默认开启, MCP server support across Orca, faster chat switching, and improvements across bots, browser tabs, and mobile.",
-      "⚡ **Native Rust file watcher 默认:** Orca now uses the native `orca-sidecar` file watcher across platforms for lower overhead and smoother watch recovery.",
-      "🧠 **MCP servers & shared Codex persistence:** Add MCP servers directly in Orca, keep shared Codex servers across restarts, and view agent tools immediately while slow connections recover."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.285",
-    "href": "/docs/changelog#v1-4-285"
   }
 ];
 

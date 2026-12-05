@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-05",
   "officialRef": "main",
-  "docsTreeSha": "2f2dbfb51e3c00d675be7a8b3e658d044a2b2f76",
+  "docsTreeSha": "65e7b9ef24b398f3987a8f36abab84388ce90823",
   "docs": [
     {
       "slug": "activity",
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 16362,
-      "lastSeenSha": "91a37af3cc337032945c370894ebc1fc8c06e093",
+      "size": 16380,
+      "lastSeenSha": "25180da8392b049b3059cc79a5c5f0db874fc869",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -573,6 +573,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.291",
+      "publishedAt": "2026-12-05",
+      "lastSeenBodySha": "57b72db86452",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.290",
       "publishedAt": "2026-12-04",
       "lastSeenBodySha": "3d0fb8d1388d",
@@ -654,7 +661,7 @@
       "publishedAt": "2026-11-26",
       "lastSeenBodySha": "965946cdaad2",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.277",
