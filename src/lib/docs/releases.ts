@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.293",
+    "date": "2026-12-06",
+    "dateLabel": "2026年12月6日",
+    "title": "worktree 移除, clearer WSL 宿主 status, and smoother…",
+    "highlights": [
+      "This release makes removing worktrees in 大仓库 much faster, shows clearly when a WSL 发行版 has stopped, and polishes chat, bots, source control, 手机 app and Windows support.",
+      "**In case you missed it:** [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) was one of our biggest releases yet. It added a multi repo source control view, so a folder holding several repositories works as one project with one 源码管理 view and a combined pull request and CI badge. WSL 宿主 left Experimental and are 默认开启 for everyone 在 Windows 上. Tabs became rounded pills, the app rail can auto-hide like the macOS Dock, and you can annotate chat images with numbered pins, boxes and notes. It also brought back Gemini CLI for Gemini Code Assist Standard and Enterprise, Vertex AI and paid API key users, added MiniMax Code and Qoder CLI CN, moved automatic account switching to Beta, and made phone connections redial 一经 your phone is back online. [Read the full v1.4.292 release notes](https://github.com/stablyai/orca/releases/tag/v1.4.292).",
+      "⌨️ **Phone terminal typing fixed:** On Android, text typed into a phone terminal arrives in the right order again and the delete key works. Once your computer is on this version, reconnect your phone to pick up the fix."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.293",
+    "href": "/docs/changelog#v1-4-293"
+  },
+  {
     "tag": "v1.4.292",
     "date": "2026-12-06",
     "dateLabel": "2026年12月6日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.288",
     "href": "/docs/changelog#v1-4-288"
-  },
-  {
-    "tag": "v1.4.287",
-    "date": "2026-12-02",
-    "dateLabel": "2026年12月2日",
-    "title": "Restored opt-in Antigravity usage meter, faster …",
-    "highlights": [
-      "This release builds on [v1.4.286](https://github.com/stablyai/orca/releases/tag/v1.4.286) with the restored opt-in Antigravity usage meter, faster cold startup 在 Windows 上, more reliable Native Chat rewinds and session reopens, upgraded mobile screens, and smarter Orca Bots across your workspaces.",
-      "📊 **Opt-in Antigravity usage meter:** Restored the Antigravity usage meter behind an explicit toggle (off 默认). Turn it on anytime from the usage popover or Settings → Accounts → Antigravity, and turn it off in one click. Antigravity account switching and auto account switching are coming next.",
-      "⚡ **Faster startup and large workspace performance:** Eliminated post-paint module loading stalls 在 Windows 上, trimmed 聊天历史 loading overhead, and kept probes and background sync light across large workspaces."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.287",
-    "href": "/docs/changelog#v1-4-287"
   }
 ];
 
