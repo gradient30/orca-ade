@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.292",
+    "date": "2026-12-06",
+    "dateLabel": "2026年12月6日",
+    "title": "Multi Repo 源码管理 View, WSL 2.0, and rounded tabs …",
+    "highlights": [
+      "This release brings a multi repo source control view, WSL 2.0 for everyone 在 Windows 上, rounded tabs, a collapsible app rail, and image annotation 在聊天中.",
+      "🗂️ **Multi repo source control view:** Add a plain folder that holds several repositories as one project. Each workspace gets a worktree for every repository, one 源码管理 view across all of them, a combined pull request and CI badge, and project environment variables.",
+      "🪟 **WSL 2.0:** WSL 宿主 are out of Experimental and 默认开启. WSL 发行版s connect 当 Orca starts, can be opened from 配对桌面s and phones, show distro names in any language, and have their own WSL 宿主 settings page. Existing Windows-drive projects keep using Windows Git."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.292",
+    "href": "/docs/changelog#v1-4-292"
+  },
+  {
     "tag": "v1.4.291",
     "date": "2026-12-05",
     "dateLabel": "2026年12月5日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.287",
     "href": "/docs/changelog#v1-4-287"
-  },
-  {
-    "tag": "v1.4.286",
-    "date": "2026-12-01",
-    "dateLabel": "2026年12月1日",
-    "title": "Fixed workspace sidebar shifting on hover, smart…",
-    "highlights": [
-      "This release builds on [v1.4.285](https://github.com/stablyai/orca/releases/tag/v1.4.285) with a fix for the workspace sidebar shifting on hover, clearer group chat bot controls, smoother mobile messaging, and localization fixes across connectors and agent tools.",
-      "🗂️ **Fixed workspace sidebar shifting on hover:** Kept the worktree sidebar scrollbar visible when 溢出 with a thin rounded thumb, stopping rows from shifting when hovering over 侧栏.",
-      "🤖 **Better bot routing & group chats:** Open bot item chips directly in the group's Items panel, enforce room boundaries for group requests, accept lowercase RRULE schedule keywords, and keep CJK ask reasons cleanly formatted."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.286",
-    "href": "/docs/changelog#v1-4-286"
   }
 ];
 
