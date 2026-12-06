@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-05",
+  "capturedAt": "2026-12-06",
   "officialRef": "main",
-  "docsTreeSha": "65e7b9ef24b398f3987a8f36abab84388ce90823",
+  "docsTreeSha": "ebe5b53a4b42eaea33ee59669351f32a450e8871",
   "docs": [
     {
       "slug": "activity",
@@ -568,6 +568,33 @@
       "officialPath": "docs/site/content/docs/managed-configuration.mdx",
       "size": 3539,
       "lastSeenSha": "ecb7a725cd6ef0708217be4e82923cee48c87499",
+      "translatedAtSha": null
+    },
+    {
+      "slug": "model/multi-repo-projects",
+      "section": "model",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
+      "size": 4097,
+      "lastSeenSha": "1c6bf9bdd38697a893717a41148c6aa209b064f0",
+      "translatedAtSha": null
+    },
+    {
+      "slug": "model/secrets-and-environment",
+      "section": "model",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/model/secrets-and-environment.mdx",
+      "size": 4247,
+      "lastSeenSha": "8d92b984345ddaaff2414e348ba1c78deda39773",
+      "translatedAtSha": null
+    },
+    {
+      "slug": "wsl-hosts",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/wsl-hosts.mdx",
+      "size": 3243,
+      "lastSeenSha": "a481c4a7acec7ec965b9d6923fdbcab360e2301c",
       "translatedAtSha": null
     }
   ],
