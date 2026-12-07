@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.295",
+    "date": "2026-12-07",
+    "dateLabel": "2026年12月7日",
+    "title": "Isolated Antigravity chats, a cleaner sidebar an…",
+    "highlights": [
+      "Orca keeps pace with Antigravity's ACP for leaner, isolated chats, plus a tidier sidebar and tabs, and bots that keep you in the loop in Slack. Also: Claude usage resets in Orca, faster cold starts 在 Windows 上 与 Linux, and fixes across chat, files, the browser and 手机 app.",
+      "**In case you missed it:** [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292), [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293) and [v1.4.294](https://github.com/stablyai/orca/releases/tag/v1.4.294) added a multi repo source control view, WSL 默认开启, rounded tabs, image annotation 在聊天中, fork and rewind for any agent, auto account switching and much faster worktree 移除.",
+      "🛰️ **Isolated Antigravity chats:** Orca's ACP integration already matches Antigravity's latest design: each chat runs isolated on its own server, carries less context and stays fast as you open more. Existing chats move over automatically, and forks or copies leave the original untouched."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.295",
+    "href": "/docs/changelog#v1-4-295"
+  },
+  {
     "tag": "v1.4.294",
     "date": "2026-12-07",
     "dateLabel": "2026年12月7日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291",
     "href": "/docs/changelog#v1-4-291"
-  },
-  {
-    "tag": "v1.4.290",
-    "date": "2026-12-04",
-    "dateLabel": "2026年12月4日",
-    "title": "GitHub Copilot in Native Chat, Bots & connector …",
-    "highlights": [
-      "This release brings GitHub Copilot into Native Chat, lets you send a whole message queue at 一次, adds DeepSeek balance tracking and Reasonix, and polishes bots, phones and pull request matching across forges.",
-      "🧠 **GitHub Copilot in Native Chat:** Continue a Copilot CLI terminal session 在聊天中, switch between Build and Plan modes, and pick Approve for me. Copilot AI credits show in the 状态栏 and Accounts.",
-      "💬 **Send all for 排队消息:** Send every queued message together on desktop and paired phones. Right after Send, the spinner shows which agent you're waiting on, and sent questions and handoffs appear in agent chats."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.290",
-    "href": "/docs/changelog#v1-4-290"
   }
 ];
 

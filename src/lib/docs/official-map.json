@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-07",
   "officialRef": "main",
-  "docsTreeSha": "61ebec3b9450e1d02a7ebfd8256dcf53e6bc9175",
+  "docsTreeSha": "fbb898bd848d1972e22a2715e2f2133ee65ed2db",
   "docs": [
     {
       "slug": "activity",
@@ -143,8 +143,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/profiles.mdx",
-      "size": 4406,
-      "lastSeenSha": "90c7d6a60901c2df7e0107f4ab429794bcfaf56a",
+      "size": 4411,
+      "lastSeenSha": "74f218556af43348557658bc7358d1f89c8327db",
       "translatedAtSha": "ad1e7570b2e0c78b55eefc4184387a77b0771973"
     },
     {
@@ -557,8 +557,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/mcp-servers.mdx",
-      "size": 5220,
-      "lastSeenSha": "6c45ab0fb6fc3df0f7bdaaa764a3acff4185c732",
+      "size": 5236,
+      "lastSeenSha": "db449dddc5b476266a31d64cb30df114a8ba804a",
       "translatedAtSha": null
     },
     {
@@ -654,6 +654,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.295",
+      "publishedAt": "2026-12-07",
+      "lastSeenBodySha": "944d99b7dc2e",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.294",
       "publishedAt": "2026-12-07",
       "lastSeenBodySha": "04f45a4c2262",
@@ -735,7 +742,7 @@
       "publishedAt": "2026-11-29",
       "lastSeenBodySha": "290ed4964938",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.281",
