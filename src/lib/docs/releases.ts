@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.294",
+    "date": "2026-12-07",
+    "dateLabel": "2026年12月7日",
+    "title": "Fixes and polish on top of today's two big relea…",
+    "highlights": [
+      "This is our third release today. Earlier today we shipped [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) and [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293), which brought most of the new features below. This release adds a few fixes and small improvements on top.",
+      "🗂️ **Multi repo source control view:** Add a plain folder that holds several repositories as one project, with a worktree for every repository, one 源码管理 view across all of them and a combined pull request and CI badge.",
+      "🪟 **WSL 2.0:** WSL 宿主 are out of Experimental and 默认开启 for everyone 在 Windows 上."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.294",
+    "href": "/docs/changelog#v1-4-294"
+  },
+  {
     "tag": "v1.4.293",
     "date": "2026-12-06",
     "dateLabel": "2026年12月6日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.290",
     "href": "/docs/changelog#v1-4-290"
-  },
-  {
-    "tag": "v1.4.288",
-    "date": "2026-12-04",
-    "dateLabel": "2026年12月4日",
-    "title": "A new minimal worktree card, Antigravity and Dee…",
-    "highlights": [
-      "This release brings a new minimal worktree card, richer Antigravity and DeepSeek chats, a smarter Activity inbox, easier standalone servers, and a long list of mobile and browser improvements.",
-      "🗂️ **A new minimal worktree card:** Workspace cards get a fresh minimal design alongside the PR focused style. Switch anytime with Card style, next to the Projects header. Deleting several workspaces is faster, and finished dedicated bot worktrees clean themselves up 默认.",
-      "🌈 **Antigravity and DeepSeek in Native Chat:** Antigravity chats now show subagents, swarm workers and background commands 以卡片形式, offer Approve for me, support /new and steering while a turn runs, and track usage 默认 with a Usage menu switcher. Native DeepSeek Harness support arrives too."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.288",
-    "href": "/docs/changelog#v1-4-288"
   }
 ];
 

@@ -8,13 +8,14 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.294](#v1-4-294) | 2026年12月7日 | Fixes and polish on top of today's two big relea… |
 | [v1.4.293](#v1-4-293) | 2026年12月6日 | worktree 移除, clearer WSL 宿主 status, and smoother… |
 | [v1.4.292](#v1-4-292) | 2026年12月6日 | Multi Repo 源码管理 View, WSL 2.0, and rounded tabs … |
 | [v1.4.291](#v1-4-291) | 2026年12月5日 | Better performance, replies to chat messages, an… |
 | [v1.4.290](#v1-4-290) | 2026年12月4日 | GitHub Copilot in Native Chat, Bots & connector … |
-| [v1.4.288](#v1-4-288) | 2026年12月4日 | A new minimal worktree card, Antigravity and Dee… |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.288](#v1-4-288) | — | A new minimal worktree card, Antigravity and Dee… |
 | [v1.4.287](#v1-4-287) | — | Restored opt-in Antigravity usage meter, faster … |
 | [v1.4.286](#v1-4-286) | — | Fixed workspace sidebar shifting on hover, smart… |
 | [v1.4.285](#v1-4-285) | — | Native file watcher, MCP support & bot workflow … |
@@ -80,6 +81,102 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.294 Fixes and polish on top of today's two big relea… {#v1-4-294}
+
+2026年12月7日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.294)
+
+### Fixes and polish on top of today's two big releases ✨ {#v1-4-294-fixes-and-polish-on-top-of-today-s-two-big-releases-}
+
+This is our third release today. Earlier today we shipped [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) and [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293), which brought most of the new features below. This release adds a few fixes and small improvements on top.
+
+#### Earlier today in [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) {#v1-4-294-earlier-today-in-v1-4-292-https-github-com-stablyai-orca-releases-tag-v1-4-292-}
+
+- 🗂️ **Multi repo source control view:** Add a plain folder that holds several repositories as one project, with a worktree for every repository, one 源码管理 view across all of them and a combined pull request and CI badge.
+- 🪟 **WSL 2.0:** WSL 宿主 are out of Experimental and 默认开启 for everyone 在 Windows 上.
+- 🎨 **Rounded tabs:** Tabs are rounded pills, and the focused group's tab stands out across splits.
+- 🖍️ **Annotate images 在聊天中:** Drop numbered pins or draw boxes on a chat image and add a note to each.
+- 🧭 **Collapsible app rail:** The app rail can auto-hide like the macOS Dock.
+- 🏢 **Enterprise Antigravity / Gemini support:** Gemini CLI is back for Gemini Code Assist Standard and Enterprise, Vertex AI and paid API key users.
+- 🟧 **MiniMax and Qoder support:** Use MiniMax M4 with MiniMax Code, and Qoder CLI CN.
+- 🔄 **Auto account switching:** Automatic account switching is in Beta, and saved accounts can have custom names.
+- 💬 **More chat upgrades:** Fork and rewind chats with any agent, rewind workspace files with the chat, and see Markdown styled 边输入边.
+
+[Read the full v1.4.292 release notes](https://github.com/stablyai/orca/releases/tag/v1.4.292)
+
+#### Earlier today in [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293) {#v1-4-294-earlier-today-in-v1-4-293-https-github-com-stablyai-orca-releases-tag-v1-4-293-}
+
+- 🗑️ **Faster worktree 移除:** Deleting a worktree in a large repository hides it from 侧栏 立即.
+- 🪟 **Clearer WSL 宿主 status:** Workspace cards show Distro stopped when a WSL 发行版 stops, and Orca checks it again 当你 come back.
+- ⌨️ **Phone terminal typing fixed:** On Android, phone terminal text arrives in order and the delete key works.
+- 🔀 **Source control and integrations:** Fixes for GitLab inline comments, remotes with a slash in their name, stale check runs and Azure DevOps branches.
+
+[Read the full v1.4.293 release notes](https://github.com/stablyai/orca/releases/tag/v1.4.293)
+
+#### New in this release {#v1-4-294-new-in-this-release}
+
+- ⏸️ **Pause saved accounts:** You can pause a saved account so automatic account switching skips it until you turn it back on.
+- 🎨 **Rounded workspace panels:** Workspace panels have rounded corners and the tab strip matches the pane surface.
+- 🤖 **Tidier agent picker:** The agent launch picker keeps its dropdown at a bounded height.
+- 🧩 **Plugin updates:** Show newer on a plugin page now moves it to the newer catalog release.
+
+#### Bug fixes & performance {#v1-4-294-bug-fixes-performance}
+
+- 🪟 **Floating workspace button:** The 浮动工作区 trigger stays above the right sidebar 而不是 hiding behind it.
+- 🗑️ **Worktree removal:** Removing a worktree skips extra sparse checks and duplicate listings.
+- 📁 **Files:** File search skips file names that are not valid UTF-8 而不失败 the whole listing, and renaming, duplicating or dragging files 在 macOS 上 与 Linux keeps backslashes in their names.
+- 💬 **Chat:** read_file and view_file rows show as file reads, Agent that runs one turn at a time no longer starts twice for the same chat, and an ended agent run settles cleanly.
+- 🧹 **Workspaces:** Orca will not remove a parent workspace while one of its child workers is still running, and the checkout cleanup notice is translated.
+- 📱 **Phone:** On Android, the keyboard stays closed 当你 dismiss an empty message box right after tapping it.
+- 🔧 **Hermes:** The Hermes status plugin installs where the chat's launch environment points.
+
+### Coming soon {#v1-4-294-coming-soon}
+
+- Easier moves for bots between computers
+- More performance improvements across large workspaces
+- Improvements to pull request review, plugins, and 侧栏
+
+---
+
+### 本版本改动 {#v1-4-294-changed}
+
+#### 🎨 Workspace & UI {#v1-4-294--workspace-ui}
+
+- Round workspace panel corners and match the tab strip to the pane surface（[@AmethystLiang](https://github.com/AmethystLiang)，[#58758](https://github.com/stablyai/orca/pull/58758)）
+- Keep the 浮动工作区 trigger above the right sidebar（[@AmethystLiang](https://github.com/AmethystLiang)，[#58711](https://github.com/stablyai/orca/pull/58711)）
+- Keep the launch picker dropdown height bounded（[@brennanb2025](https://github.com/brennanb2025)，[#58747](https://github.com/stablyai/orca/pull/58747)）
+- Add switcher variants to the shared agent picker and chat switch plumbing（[@brennanb2025](https://github.com/brennanb2025)，[#58728](https://github.com/stablyai/orca/pull/58728)）
+
+#### 🧩 Plugins {#v1-4-294--plugins}
+
+- Make Show newer move a plugin page to the newer catalog release（[@AmethystLiang](https://github.com/AmethystLiang)，[#58644](https://github.com/stablyai/orca/pull/58644)）
+
+#### 🧠 Agents, chat & accounts {#v1-4-294--agents-chat-accounts}
+
+- Allow pausing saved accounts for automatic switching（[@brennanb2025](https://github.com/brennanb2025)，[#58621](https://github.com/stablyai/orca/pull/58621)）
+- Extract the provider adapter seam for automatic account switching（[@brennanb2025](https://github.com/brennanb2025)，[#58629](https://github.com/stablyai/orca/pull/58629)）
+- Classify read_file and view_file rows as file reads（[@belastrittmatter](https://github.com/belastrittmatter)，[#58586](https://github.com/stablyai/orca/pull/58586)）
+- Refuse a second running agent for a chat that runs one at a time（[@AmethystLiang](https://github.com/AmethystLiang)，[#58662](https://github.com/stablyai/orca/pull/58662)）
+- Settle an ended relay whose process group is already gone（[@AmethystLiang](https://github.com/AmethystLiang)，[#58652](https://github.com/stablyai/orca/pull/58652)）
+- Install the Hermes status plugin where the chat's launch environment pins HERMES_HOME（[@rafelbev](https://github.com/rafelbev)，[#58602](https://github.com/stablyai/orca/pull/58602)）
+
+#### 🗂️ Workspaces, files & worktrees {#v1-4-294--workspaces-files-worktrees}
+
+- Refuse removing a parent workspace while a child worker is live（[@brennanb2025](https://github.com/brennanb2025)，[#57479](https://github.com/stablyai/orca/pull/57479)）
+- Skip sparse probes and dedupe listing during worktree 移除（[@AmethystLiang](https://github.com/AmethystLiang)，[#58263](https://github.com/stablyai/orca/pull/58263)）
+- Skip non-UTF-8 file names 而不失败 the whole workspace listing（[@o-gojayev](https://github.com/o-gojayev)，[#58610](https://github.com/stablyai/orca/pull/58610)）
+- Keep backslashes in POSIX file names on rename, duplicate and drag（[@o-gojayev](https://github.com/o-gojayev)，[#58608](https://github.com/stablyai/orca/pull/58608)）
+
+#### 📱 Mobile {#v1-4-294--mobile}
+
+- Keep the Android keyboard closed when an empty composer is dismissed right 在…之后 tap（[@2SinceJuly](https://github.com/2SinceJuly)，[#58609](https://github.com/stablyai/orca/pull/58609)）
+
+#### 🌍 Translations {#v1-4-294--translations}
+
+- Complete Russian desktop catalog coverage（[@turvodnik](https://github.com/turvodnik)，[#57320](https://github.com/stablyai/orca/pull/57320)）
+- Translate the replacement-checkout cleanup notice in nine locales（[@AmethystLiang](https://github.com/AmethystLiang)，[#58654](https://github.com/stablyai/orca/pull/58654)）
+
+**完整变更对照：** [v1.4.293...v1.4.294](https://github.com/stablyai/orca/compare/v1.4.293...v1.4.294)
 
 ## v1.4.293 worktree 移除, clearer WSL 宿主 status, and smoother… {#v1-4-293}
 
