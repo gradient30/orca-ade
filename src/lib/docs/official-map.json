@@ -654,6 +654,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.299",
+      "publishedAt": "2026-12-08",
+      "lastSeenBodySha": "280d161258dc",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.298",
       "publishedAt": "2026-12-08",
       "lastSeenBodySha": "8bf370fd58ff",
@@ -735,7 +742,7 @@
       "publishedAt": "2026-12-01",
       "lastSeenBodySha": "993347178564",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.285",

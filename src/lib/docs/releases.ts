@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.299",
+    "date": "2026-12-08",
+    "dateLabel": "2026年12月8日",
+    "title": "Account usage at a glance, WSL project moves and…",
+    "highlights": [
+      "Saved Claude and Codex accounts now show their usage right in Settings, Windows users can move WSL bridge projects onto their WSL 宿主 in a click, and messages you send to Antigravity mid-reply go through 立即. Plus bots that tidy up finished side chats, a 浮动工作区 with full tab rows and splits, Cmd+F search in the file explorer and lower memory use 在后台.",
+      "📊 **Account usage in Settings:** Saved Claude and Codex account cards show a usage gauge, with a Refresh button when a reading is stale. Accounts can be renamed inline from a tidy `⋯` row menu, and \"Use reset\" works the same way across every agent and surface, showing up only when an account has hit a limit a reset can refill.",
+      "🔄 **More reliable automatic account switching:** Orca checks that a saved login still works before switching to it, remembers a sign-out until that account signs in again, and the sign-in notice 在聊天中 names the account and the switch."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.299",
+    "href": "/docs/changelog#v1-4-299"
+  },
+  {
     "tag": "v1.4.298",
     "date": "2026-12-08",
     "dateLabel": "2026年12月8日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.295",
     "href": "/docs/changelog#v1-4-295"
-  },
-  {
-    "tag": "v1.4.294",
-    "date": "2026-12-07",
-    "dateLabel": "2026年12月7日",
-    "title": "Fixes and polish on top of today's two big relea…",
-    "highlights": [
-      "This is our third release today. Earlier today we shipped [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292) and [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293), which brought most of the new features below. This release adds a few fixes and small improvements on top.",
-      "🗂️ **Multi repo source control view:** Add a plain folder that holds several repositories as one project, with a worktree for every repository, one 源码管理 view across all of them and a combined pull request and CI badge.",
-      "🪟 **WSL 2.0:** WSL 宿主 are out of Experimental and 默认开启 for everyone 在 Windows 上."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.294",
-    "href": "/docs/changelog#v1-4-294"
   }
 ];
 
