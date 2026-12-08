@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-07",
+  "capturedAt": "2026-12-08",
   "officialRef": "main",
-  "docsTreeSha": "fbb898bd848d1972e22a2715e2f2133ee65ed2db",
+  "docsTreeSha": "f4ccfc7ffa349500f7a9aa3c50e3a05f541e4458",
   "docs": [
     {
       "slug": "activity",
@@ -593,8 +593,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/wsl-hosts.mdx",
-      "size": 3646,
-      "lastSeenSha": "3b72b335d481a3421d405926ecbd3ebd7e24e3fe",
+      "size": 4186,
+      "lastSeenSha": "f4ea03e05c4cb8865063d1cf381bf0e951e69e5f",
       "translatedAtSha": null
     },
     {
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 10585,
-      "lastSeenSha": "aaa7d7f9ebe129ae38086af4e27e095b5c43bd3a",
+      "size": 10753,
+      "lastSeenSha": "231f73135e3db826adb5cb6680b67d06a364ee2d",
       "translatedAtSha": null
     },
     {
@@ -654,9 +654,30 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.298",
+      "publishedAt": "2026-12-08",
+      "lastSeenBodySha": "8bf370fd58ff",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
+      "tag": "v1.4.297",
+      "publishedAt": "2026-12-08",
+      "lastSeenBodySha": "e5f0af1bec81",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
+      "tag": "v1.4.296",
+      "publishedAt": "2026-12-07",
+      "lastSeenBodySha": "751308163bea",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.295",
       "publishedAt": "2026-12-07",
-      "lastSeenBodySha": "944d99b7dc2e",
+      "lastSeenBodySha": "29105d9033ba",
       "translatedAtBodySha": null,
       "yanked": false
     },
@@ -721,21 +742,21 @@
       "publishedAt": "2026-12-01",
       "lastSeenBodySha": "1cf22d65576f",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.284",
       "publishedAt": "2026-11-30",
       "lastSeenBodySha": "5231cebd892f",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.283",
       "publishedAt": "2026-11-30",
       "lastSeenBodySha": "4b17b8e1d718",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.282",
