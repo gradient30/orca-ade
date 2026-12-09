@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.300",
+    "date": "2026-12-09",
+    "dateLabel": "2026年12月9日",
+    "title": "One-step browser import, a friendlier Workspace …",
+    "highlights": [
+      "Bring your history, cookies, extensions and saved logins over from another browser in one dialog, review and tidy old workspaces with a cleaner Workspace Cleanup, and keep the Orca phone app connected 当你 switch apps and come back. Plus workers that keep your 已保存权限 setting on paired computers, lighter background workers and a long list of fixes for WSL, terminals, Git and the editor.",
+      "🌐 **Import from your browser in one step:** One \"Import from your browser\" dialog replaces the old cookie-only menus. Pick a 浏览器配置, choose history, cookies, extensions and saved logins, and see a summary with a Retry option if anything fails.",
+      "🧹 **A friendlier Workspace Cleanup:** Preview what a turned-off rule would remove before turning it on, get the same \"Pin and keep\" confirmation 当你 change a project's cleanup setting, and keep your scan and checked boxes 当你 close and reopen Review workspaces. The settings, review dialog and confirmation have a cleaner layout, and workspaces with unreadable activity now say \"Activity unknown\"."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.300",
+    "href": "/docs/changelog#v1-4-300"
+  },
+  {
     "tag": "v1.4.299",
     "date": "2026-12-08",
     "dateLabel": "2026年12月8日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.296",
     "href": "/docs/changelog#v1-4-296"
-  },
-  {
-    "tag": "v1.4.295",
-    "date": "2026-12-07",
-    "dateLabel": "2026年12月7日",
-    "title": "Isolated Antigravity chats, a cleaner sidebar an…",
-    "highlights": [
-      "Antigravity chats now run on the latest Antigravity ACP, so each one is isolated and leaner. Plus a tidier sidebar and tabs, bots that keep you in the loop in Slack, Claude usage resets in Orca, faster cold starts 在 Windows 上 与 Linux, and fixes across chat, files, the browser and 手机 app.",
-      "**In case you missed it:** [v1.4.292](https://github.com/stablyai/orca/releases/tag/v1.4.292), [v1.4.293](https://github.com/stablyai/orca/releases/tag/v1.4.293) and [v1.4.294](https://github.com/stablyai/orca/releases/tag/v1.4.294) added a multi repo source control view, WSL 默认开启, rounded tabs, image annotation 在聊天中, fork and rewind for any agent, auto account switching and much faster worktree 移除.",
-      "🛰️ **Isolated Antigravity chats:** Orca's ACP integration already matches Antigravity's latest design: each chat runs isolated on its own server, carries less context and stays fast as you open more. Existing chats move over automatically, and forks or copies leave the original untouched."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.295",
-    "href": "/docs/changelog#v1-4-295"
   }
 ];
 
