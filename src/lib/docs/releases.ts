@@ -11,6 +11,32 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.302",
+    "date": "2026-12-09",
+    "dateLabel": "2026年12月9日",
+    "title": "Switch agents mid-chat and keep terminals going …",
+    "highlights": [
+      "Change which agent you are talking to without leaving the chat, and let automatic account switching pick up Claude terminals and workers the moment they hit a usage limit. Plus quiet bot side chats that tidy themselves up, MCP sign-in on remote hosts, clearer WSL move prompts and a long list of fixes and speedups.",
+      "🔀 **Switch agents in the middle of a chat:** The composer's agent picker lets you move a conversation to another installed agent. A switch you make while Agent is still replying waits its turn, queued cards show which agent they will go to, the chat keeps its approval setting across the switch, and agents a remote host is too old to run stay visible with an update hint.",
+      "🔄 **Automatic account switching for terminals:** A Claude terminal or terminal worker that hits its usage limit now starts the switch 在数秒内 and picks up where it left off on the new account. Idle Claude and Antigravity terminals move over in place, busy ones move 一经 their turn ends, and Orca switches onward if the next account turns out to be signed out."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.302",
+    "href": "/docs/changelog#v1-4-302"
+  },
+  {
+    "tag": "v1.4.301",
+    "date": "2026-12-09",
+    "dateLabel": "2026年12月9日",
+    "title": "Bots remember the chat you left open ✨",
+    "highlights": [
+      "This is a small update to [v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300). Switching between bots now brings you back to the chat you were reading, with the cursor ready in its message box, 而不是 jumping to Home Chat every time.",
+      "🤖 **Bots keep your place:** Switch to another bot and back, and Orca reopens the side chat or thread you left open in that bot. This works the same from the Bots sidebar, sidebar search, Up Next badges, 悬停卡片, the Activity Inbox, collapsed bot avatars and Cmd+J.",
+      "**[v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)**"
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.301",
+    "href": "/docs/changelog#v1-4-301"
+  },
+  {
     "tag": "v1.4.300",
     "date": "2026-12-09",
     "dateLabel": "2026年12月9日",
@@ -48,32 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.298",
     "href": "/docs/changelog#v1-4-298"
-  },
-  {
-    "tag": "v1.4.297",
-    "date": "2026-12-08",
-    "dateLabel": "2026年12月8日",
-    "title": "Smarter account switching, browser extension, hi…",
-    "highlights": [
-      "Automatic account switching now keeps 用量限制ed chats going, Orca's browser can import your Chrome extensions, browsing history and cookies, the activity bell sits beside the new workspace button 当你 don't use the app rail, and files upload to a 已配对主机 在后台 while you keep chatting. Plus a choice of browser for sign-in, finished bot replies in group rooms, steadier Workspace Cleanup and a round of WSL fixes.",
-      "**In case you missed it:** [v1.4.296](https://github.com/stablyai/orca/releases/tag/v1.4.296) brought a cleaner left side panel, Pi chats that survive restarts, trackpad swipe navigation and bots linked to projects.",
-      "🔄 **Smarter automatic account switching:** Turning on automatic account switching now also continues chats when a limit resets, the 用量限制 notice lets you pick between switching and waiting, Orca never switches to a signed-out Claude or Codex account, and a stopped chat says why it couldn't switch."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.297",
-    "href": "/docs/changelog#v1-4-297"
-  },
-  {
-    "tag": "v1.4.296",
-    "date": "2026-12-07",
-    "dateLabel": "2026年12月7日",
-    "title": "Cleaner left side panel, Pi chats that survive r…",
-    "highlights": [
-      "A cleaner left side panel that shows its controls only 当你 hover, Pi chats that keep going across restarts and updates, and swipe back and forward on a Mac trackpad. Plus bots linked to projects, Skills over MCP in Claude chats, phone chat upgrades, the Rust 终端宿主 默认开启 and a big round of performance work.",
-      "**In case you missed it:** [v1.4.295](https://github.com/stablyai/orca/releases/tag/v1.4.295) brought isolated Antigravity chats, a calmer sidebar, Claude usage resets and faster cold starts 在 Windows 上 与 Linux.",
-      "🧹 **Cleaner left side panel:** Section header controls like options, fold and collapse-all stay hidden until you hover near them, so the panel stays uncluttered. New and bot search stay visible."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.296",
-    "href": "/docs/changelog#v1-4-296"
   }
 ];
 

@@ -8,13 +8,15 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.302](#v1-4-302) | 2026年12月9日 | Switch agents mid-chat and keep terminals going … |
+| [v1.4.301](#v1-4-301) | 2026年12月9日 | Bots remember the chat you left open ✨ |
 | [v1.4.300](#v1-4-300) | 2026年12月9日 | One-step browser import, a friendlier Workspace … |
 | [v1.4.299](#v1-4-299) | 2026年12月8日 | Account usage at a glance, WSL project moves and… |
 | [v1.4.298](#v1-4-298) | 2026年12月8日 | Cleaner left sidebar & right side panel and phon… |
-| [v1.4.297](#v1-4-297) | 2026年12月8日 | Smarter account switching, browser extension, hi… |
-| [v1.4.296](#v1-4-296) | 2026年12月7日 | Cleaner left side panel, Pi chats that survive r… |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.297](#v1-4-297) | — | Smarter account switching, browser extension, hi… |
+| [v1.4.296](#v1-4-296) | — | Cleaner left side panel, Pi chats that survive r… |
 | [v1.4.295](#v1-4-295) | — | Isolated Antigravity chats, a cleaner sidebar an… |
 | [v1.4.294](#v1-4-294) | — | Fixes and polish on top of today's two big relea… |
 | [v1.4.293](#v1-4-293) | — | worktree 移除, clearer WSL 宿主 status, and smoother… |
@@ -87,6 +89,380 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.302 Switch agents mid-chat and keep terminals going … {#v1-4-302}
+
+2026年12月9日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.302)
+
+### Switch agents mid-chat and keep terminals going through usage limits ✨ {#v1-4-302-switch-agents-mid-chat-and-keep-terminals-going-through-usage-limits-}
+
+Change which agent you are talking to without leaving the chat, and let automatic account switching pick up Claude terminals and workers the moment they hit a usage limit. Plus quiet bot side chats that tidy themselves up, MCP sign-in on remote hosts, clearer WSL move prompts and a long list of fixes and speedups.
+
+#### New in this release {#v1-4-302-new-in-this-release}
+
+- 🔀 **Switch agents in the middle of a chat:** The composer's agent picker lets you move a conversation to another installed agent. A switch you make while Agent is still replying waits its turn, queued cards show which agent they will go to, the chat keeps its approval setting across the switch, and agents a remote host is too old to run stay visible with an update hint.
+- 🔄 **Automatic account switching for terminals:** A Claude terminal or terminal worker that hits its usage limit now starts the switch 在数秒内 and picks up where it left off on the new account. Idle Claude and Antigravity terminals move over in place, busy ones move 一经 their turn ends, and Orca switches onward if the next account turns out to be signed out.
+- 🤖 **Bots that keep side chats tidy:** Bot side chats that sit quiet 在后台 for 7 days close on their own (history stays), while chats open in anyone's tabs stay put. Deleting a bot now also cleans up its chats, group homes and worktrees.
+- 🎨 **Easier bot pictures:** The bot picture picker has a clear Upload and ✨ Generate row on every desktop picker.
+- 🔌 **MCP sign-in on remote hosts:** Signing in to an MCP server for a remote host now finishes in your browser 而不是 landing on a dead local page.
+- 💾 **Chat history size in Settings:** Settings > Agents shows how much space 已保存的聊天 use, and Orca suggests a cleanup setting 一次 they grow past 5 GB.
+- 🐧 **Clearer WSL moves:** Windows-drive projects set to run on WSL are offered a one-click move to Windows, bridge projects that a future update would strand get a notice, and a removed or replaced distro offers Remove host or Move to host.
+- 🧹 **Workspace Cleanup tidies branches too:** When cleanup removes a worktree whose pull request was squash- or rebase-merged, it deletes the local branch as well, keeping any branch with unmerged work.
+- ✨ **UX polish:** Inline tab rename, a cleaner app rail around the account avatar and sidebar header, and Settings without stray scroll lines.
+
+#### Recent releases {#v1-4-302-recent-releases}
+
+**[v1.4.301](https://github.com/stablyai/orca/releases/tag/v1.4.301)**
+
+- 🤖 Bots reopen the chat you left open
+- ⌨️ Message box ready 当你 switch back
+- 🏠 Home Chat 当 旧聊天 is gone
+
+**[v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)**
+
+- 🌐 One-step browser import
+- 🧹 Friendlier Workspace Cleanup
+- 📱 Calmer phone connections
+
+#### Bug fixes & performance {#v1-4-302-bug-fixes-performance}
+
+- ⚡ **Faster and lighter:** Orca loads less code 在启动时, highlights code for the active theme only, saves the GitHub cache off the main thread, and Workspace Cleanup, WSL sidebars and account switching repeat less work.
+- 💬 **Chat:** Rapid sends go out in order, uploads that stall can be dismissed, scrolling stays steady when rows above change size, Find matches smart quotes, and you can resume a second chat while another is still starting.
+- 🧠 **Agents:** Claude, Codex, OpenCode, Kimi and Antigravity start and resume more reliably, Codex bot tools that clash with a tool in your Codex config are named with a fix 而不是 a generic error, and model lists refresh 当ir config changes.
+- 🤝 **Workers:** Coordinators can see and answer approval requests from workers on paired computers, and paired-host workers honor the coordinator approval setting.
+- 🪟 **Windows:** Fixed Windows false alarms on the computer-use script and code highlighting files.
+- 🐧 **WSL & SSH:** WSL bridge prompts and moved-project rows stay accurate without extra work on every window focus, dropped files get Linux paths in WSL 终端, and SSH output split across packets decodes correctly.
+- ⌨️ **Terminals & shortcuts:** Terminals keep keyboard focus after a split layout restores, `file://` links with this machine's hostname open, and hand-written Ctrl shortcuts work on non-Latin keyboard layouts.
+- 📝 **Editor & Git:** CSV paste works on paired web, reloaded files keep their line endings, staged renames show correctly, and conflicts, Fetch and the Git Graph show the right state.
+- 🌍 **Languages:** More of Orca is translated, including DeepSeek and Copilot account screens.
+
+### Coming soon {#v1-4-302-coming-soon}
+
+- Typed characters that show up instantly in remote terminals on slow links
+- More performance improvements across large workspaces
+
+---
+
+### 本版本改动 {#v1-4-302-changed}
+
+#### 🤖 Bots, connectors & access {#v1-4-302--bots-connectors-access}
+
+> Quiet bot side chats close on their own, bot pictures are easier to make, and MCP sign-in works on remote hosts.
+
+- Automatically close quiet bot side chats after 7 quiet days（[@brennanb2025](https://github.com/brennanb2025)，[#60211](https://github.com/stablyai/orca/pull/60211)）
+- Keep tabbed bot side chats open in the 7-day quiet close（[@brennanb2025](https://github.com/brennanb2025)，[#61315](https://github.com/stablyai/orca/pull/61315)）
+- Count only finished, closeable chats toward the startup close bound（[@P-r-e-m-i-u-m](https://github.com/P-r-e-m-i-u-m)，[#60716](https://github.com/stablyai/orca/pull/60716)）
+- Sweep deleted-bot 聊天历史, close stale background chats, and bound DB retention（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61105](https://github.com/stablyai/orca/pull/61105)）
+- Clean up bot state, group homes, and worktree ownership on delete and release（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61113](https://github.com/stablyai/orca/pull/61113)）
+- Instruct bots to link waits and offer GitHub connect on waiting items（[@brennanb2025](https://github.com/brennanb2025)，[#61238](https://github.com/stablyai/orca/pull/61238)）
+- Prefer installed ready agents over setup-only Claude for new bots（[@egoistme](https://github.com/egoistme)，[#61018](https://github.com/stablyai/orca/pull/61018)）
+- Show resolved default permission in bot settings（[@brennanb2025](https://github.com/brennanb2025)，[#59878](https://github.com/stablyai/orca/pull/59878)）
+- Upload and Generate action row in the bot picture picker（[@AmethystLiang](https://github.com/AmethystLiang)，[#61179](https://github.com/stablyai/orca/pull/61179)）
+- Left-align the bot panel's empty items state（[@AmethystLiang](https://github.com/AmethystLiang)，[#61089](https://github.com/stablyai/orca/pull/61089)）
+- Translate the 用量限制 badge screen-reader text in each language（[@AmethystLiang](https://github.com/AmethystLiang)，[#60562](https://github.com/stablyai/orca/pull/60562)）
+- Post follow-ups to cross-machine replies where they finish（[@nwparker](https://github.com/nwparker)，[#61031](https://github.com/stablyai/orca/pull/61031)）
+- A worker's place note reads the running turn's own opener（[@brennanb2025](https://github.com/brennanb2025)，[#52985](https://github.com/stablyai/orca/pull/52985)）
+- Accept named attendees in calendar suggest-time like calendar create（[@Afloat16](https://github.com/Afloat16)，[#60832](https://github.com/stablyai/orca/pull/60832)）
+- Wrap response body read errors in ComposioUnavailableError（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#61287](https://github.com/stablyai/orca/pull/61287)）
+- Add local loopback OAuth callback relay for remote sign-in（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61028](https://github.com/stablyai/orca/pull/61028)）
+- Relay remote MCP OAuth callbacks through desktop loopback（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61029](https://github.com/stablyai/orca/pull/61029)）
+- Report Codex MCP name conflicts in Tools and Connect（[@AmethystLiang](https://github.com/AmethystLiang)，[#58341](https://github.com/stablyai/orca/pull/58341)）
+- Skip conflicting bot MCP servers when starting Codex chats（[@AmethystLiang](https://github.com/AmethystLiang)，[#57247](https://github.com/stablyai/orca/pull/57247)）
+- Fit Codex MCP tools from the existing config read 而不是 a separate one（[@AmethystLiang](https://github.com/AmethystLiang)，[#61413](https://github.com/stablyai/orca/pull/61413)）
+
+#### 💬 Native chat {#v1-4-302--native-chat}
+
+> Switch agents in the middle of a chat, plus smoother sending, scrolling and recovery.
+
+- Turn in-chat agent switching back on（[@brennanb2025](https://github.com/brennanb2025)，[#56200](https://github.com/stablyai/orca/pull/56200)）
+- Queue mid-turn agent switches 而不是 steering into the running agent（[@brennanb2025](https://github.com/brennanb2025)，[#59971](https://github.com/stablyai/orca/pull/59971)）
+- Publish queued card target agent and show queued switches（[@brennanb2025](https://github.com/brennanb2025)，[#60038](https://github.com/stablyai/orca/pull/60038)）
+- Typed agent switch failure copy and send-time refusal（[@brennanb2025](https://github.com/brennanb2025)，[#60040](https://github.com/stablyai/orca/pull/60040)）
+- Omit synthetic Default effort stop in in-chat switcher（[@brennanb2025](https://github.com/brennanb2025)，[#60034](https://github.com/stablyai/orca/pull/60034)）
+- Disable other rail agents with update tooltip on older remote hosts（[@brennanb2025](https://github.com/brennanb2025)，[#59852](https://github.com/stablyai/orca/pull/59852)）
+- Keep chat approval level across in-chat agent switches（[@brennanb2025](https://github.com/brennanb2025)，[#61499](https://github.com/stablyai/orca/pull/61499)）
+- Stop fetching all agent catalogs on model pill hover（[@brennanb2025](https://github.com/brennanb2025)，[#61417](https://github.com/stablyai/orca/pull/61417)）
+- Show 聊天历史 size in settings and suggest cleanup when large（[@brennanb2025](https://github.com/brennanb2025)，[#59814](https://github.com/stablyai/orca/pull/59814)）
+- Resume chats independently from Activity（[@AmethystLiang](https://github.com/AmethystLiang)，[#53125](https://github.com/stablyai/orca/pull/53125)）
+- Separate Details from close button and make 溢出 resume list keyboard-scrollable（[@AmethystLiang](https://github.com/AmethystLiang)，[#60681](https://github.com/stablyai/orca/pull/60681)）
+- Show 'folder no longer exists' when a renamed or deleted chat folder blocks a processless start（[@nwparker](https://github.com/nwparker)，[#61019](https://github.com/stablyai/orca/pull/61019)）
+- Avoid resetting chat dock fit on growth and scope dock shrink rule（[@brennanb2025](https://github.com/brennanb2025)，[#60199](https://github.com/stablyai/orca/pull/60199)）
+- Add upload stall timeout, bypass uploads for follow-ups, and allow Dismiss while uploading（[@brennanb2025](https://github.com/brennanb2025)，[#60250](https://github.com/stablyai/orca/pull/60250)）
+- Chain rapid in-flight sends and clarify disabled Send state（[@brennanb2025](https://github.com/brennanb2025)，[#60239](https://github.com/stablyai/orca/pull/60239)）
+- Keep Send now and Delete armed on unacknowledged queued rows（[@brennanb2025](https://github.com/brennanb2025)，[#60237](https://github.com/stablyai/orca/pull/60237)）
+- Compensate virtualized scroll when a shrink above clamps the viewport to the end（[@brennanb2025](https://github.com/brennanb2025)，[#61052](https://github.com/stablyai/orca/pull/61052)）
+- Estimate collapsed bot update, handoff, and Needs you rows as one line（[@brennanb2025](https://github.com/brennanb2025)，[#61053](https://github.com/stablyai/orca/pull/61053)）
+- Hide streaming preview 一次 its transcript row arrives（[@drizzlezyk](https://github.com/drizzlezyk)，[#59452](https://github.com/stablyai/orca/pull/59452)）
+- Keep skill pills when a rewound message returns to the composer（[@o-gojayev](https://github.com/o-gojayev)，[#61324](https://github.com/stablyai/orca/pull/61324)）
+- Match smart quotes and final sigma in Find（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61140](https://github.com/stablyai/orca/pull/61140)）
+- Show a subagent's model in the sheet header（[@feiiiiii5](https://github.com/feiiiiii5)，[#61290](https://github.com/stablyai/orca/pull/61290)）
+- Space the user message's hover actions off its bubble（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61350](https://github.com/stablyai/orca/pull/61350)）
+
+#### 🧠 Agents, models & accounts {#v1-4-302--agents-models-accounts}
+
+> Automatic account switching now covers terminals, and Claude, Codex, OpenCode and Antigravity start more reliably.
+
+- Switch accounts when a terminal hits its usage limit and move busy panes at turn end（[@brennanb2025](https://github.com/brennanb2025)，[#61080](https://github.com/stablyai/orca/pull/61080)）
+- Re-read 宿主 Claude account after a switch that keeps sessions（[@o-gojayev](https://github.com/o-gojayev)，[#61448](https://github.com/stablyai/orca/pull/61448)）
+- Move running agent terminals on automatic account switch（[@brennanb2025](https://github.com/brennanb2025)，[#59801](https://github.com/stablyai/orca/pull/59801)）
+- Scan terminals 每…一次 automatic account switch（[@brennanb2025](https://github.com/brennanb2025)，[#61421](https://github.com/stablyai/orca/pull/61421)）
+- Switch onward when an auto-switched account fails sign-in on continue（[@brennanb2025](https://github.com/brennanb2025)，[#60403](https://github.com/stablyai/orca/pull/60403)）
+- Stop automatic continue retries on signed-out accounts（[@brennanb2025](https://github.com/brennanb2025)，[#60399](https://github.com/stablyai/orca/pull/60399)）
+- Clear Claude's stale needs-auth entries for servers Orca delivers（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61148](https://github.com/stablyai/orca/pull/61148)）
+- Run Claude needs-auth cache prune off the launch critical path（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61368](https://github.com/stablyai/orca/pull/61368)）
+- Preserve ORCA_USER_DATA_PATH in structured stdio-bridge（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61275](https://github.com/stablyai/orca/pull/61275)）
+- Keep Codex MCP sign-in prompts matched to the right relay（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61102](https://github.com/stablyai/orca/pull/61102)）
+- Treat custom model_providers without requires_openai_auth as provider-authenticated（[@minghinmatthewlam](https://github.com/minghinmatthewlam)，[#61045](https://github.com/stablyai/orca/pull/61045)）
+- Read WSL Codex state DB off the main thread（[@nwparker](https://github.com/nwparker)，[#60977](https://github.com/stablyai/orca/pull/60977)）
+- Start Claude sessions when ANTHROPIC_CUSTOM_HEADERS is set（[@minghinmatthewlam](https://github.com/minghinmatthewlam)，[#61044](https://github.com/stablyai/orca/pull/61044)）
+- Steer with priority 'next' while Claude auto-compacts（[@repires](https://github.com/repires)，[#61088](https://github.com/stablyai/orca/pull/61088)）
+- Accept a UTF-8 BOM in agent-view keybindings.json（[@Pr1p](https://github.com/Pr1p)，[#61169](https://github.com/stablyai/orca/pull/61169)）
+- Read a config.json saved with a UTF-8 BOM（[@Pr1p](https://github.com/Pr1p)，[#61304](https://github.com/stablyai/orca/pull/61304)）
+- Preserve keychain attribution across in-place token refreshes（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61194](https://github.com/stablyai/orca/pull/61194)）
+- Resolve grouped model selector to its concrete variant on resume（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61142](https://github.com/stablyai/orca/pull/61142)）
+- Show saved Google account email from id_token_email（[@brennanb2025](https://github.com/brennanb2025)，[#59967](https://github.com/stablyai/orca/pull/59967)）
+- Keep parent Markdown replies whole across subagent and background tool updates（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61218](https://github.com/stablyai/orca/pull/61218)）
+- Read appended transcript turns from byte offset（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61158](https://github.com/stablyai/orca/pull/61158)）
+- Index Grok agent-host and agent-host-daemon session history（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61145](https://github.com/stablyai/orca/pull/61145)）
+- List a paginated Codex thread as one history row（[@welpher](https://github.com/welpher)，[#59430](https://github.com/stablyai/orca/pull/59430)）
+- Resume grown Codex rollouts after a scanner restart 而不是 re-reading them（[@nwparker](https://github.com/nwparker)，[#60957](https://github.com/stablyai/orca/pull/60957)）
+- Refresh omp, kilo and hermes model lists 当ir config files change（[@minghinmatthewlam](https://github.com/minghinmatthewlam)，[#61046](https://github.com/stablyai/orca/pull/61046)）
+- Rethrow auth errors and gate configuredModel on allowUserOverrides（[@brennanb2025](https://github.com/brennanb2025)，[#61267](https://github.com/stablyai/orca/pull/61267)）
+- Retry Kimi prompts refused while an internal turn runs（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61134](https://github.com/stablyai/orca/pull/61134)）
+- Populate inactive model efforts from config and on-demand discovery（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61274](https://github.com/stablyai/orca/pull/61274)）
+- Reuse stamped config bytes and gate on-demand effort refetches（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61373](https://github.com/stablyai/orca/pull/61373)）
+
+#### 🤝 Workers & coordination {#v1-4-302--workers-coordination}
+
+> Coordinators see and answer approvals from workers on paired computers.
+
+- Honor coordinator approval setting for paired-host workers（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61204](https://github.com/stablyai/orca/pull/61204)）
+- Show and answer paired remote worker approval cards（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61153](https://github.com/stablyai/orca/pull/61153)）
+- Direct item-mail wake notes to answer on the item（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61096](https://github.com/stablyai/orca/pull/61096)）
+- Hold agent question while passed on to another chat of the same agent（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61123](https://github.com/stablyai/orca/pull/61123)）
+
+#### 📱 Phone & mobile {#v1-4-302--phone-mobile}
+
+> Phone quick commands match projects the same way as desktop.
+
+- Match repo-scoped quick commands by project like desktop（[@dante01yoon](https://github.com/dante01yoon)，[#61070](https://github.com/stablyai/orca/pull/61070)）
+
+#### 🖥️ SSH, WSL & remote hosts {#v1-4-302--ssh-wsl-remote-hosts}
+
+> WSL projects get clearer move prompts and notices, and WSL and SSH sessions hold up better.
+
+- Ask 一次 to run Windows-drive WSL projects 在 Windows 上（[@nwparker](https://github.com/nwparker)，[#60346](https://github.com/stablyai/orca/pull/60346)）
+- Warn projects the bridge removal would strand（[@nwparker](https://github.com/nwparker)，[#60349](https://github.com/stablyai/orca/pull/60349)）
+- Retire bridge restore and Use on this computer again（[@nwparker](https://github.com/nwparker)，[#60538](https://github.com/stablyai/orca/pull/60538)）
+- Show the per-project runtime setting for Windows projects that resolve to WSL（[@nwparker](https://github.com/nwparker)，[#60943](https://github.com/stablyai/orca/pull/60943)）
+- Handle a distro removed while Orca runs（[@nwparker](https://github.com/nwparker)，[#60920](https://github.com/stablyai/orca/pull/60920)）
+- Don't restore a session row for a project its host no longer has（[@nwparker](https://github.com/nwparker)，[#61109](https://github.com/stablyai/orca/pull/61109)）
+- Read a distro's running state on the monotonic clock（[@nwparker](https://github.com/nwparker)，[#61233](https://github.com/stablyai/orca/pull/61233)）
+- Serve bridge-card distro reads from one shared registry read per minute（[@nwparker](https://github.com/nwparker)，[#61443](https://github.com/stablyai/orca/pull/61443)）
+- Keep the bridge registry on an unchanged read; re-read on focus only while a card can show（[@nwparker](https://github.com/nwparker)，[#61747](https://github.com/stablyai/orca/pull/61747)）
+- Link a moved project to its host row by folder（[@nwparker](https://github.com/nwparker)，[#61245](https://github.com/stablyai/orca/pull/61245)）
+- Index the moved section's host rows 一次 and narrow its tab input（[@nwparker](https://github.com/nwparker)，[#61484](https://github.com/stablyai/orca/pull/61484)）
+- Skip the replaced-distro sweep without journal entries and look up 一次（[@nwparker](https://github.com/nwparker)，[#61438](https://github.com/stablyai/orca/pull/61438)）
+- Write Linux paths when an explorer file is dropped on a WSL terminal（[@nwparker](https://github.com/nwparker)，[#61014](https://github.com/stablyai/orca/pull/61014)）
+- Decode SSH output split across packets with StringDecoder（[@Pr1p](https://github.com/Pr1p)，[#61058](https://github.com/stablyai/orca/pull/61058)）
+
+#### 🌐 Browser {#v1-4-302--browser}
+
+> Browser import and overlays behave as expected.
+
+- Treat a declined extension import as skipped, not failed（[@Pr1p](https://github.com/Pr1p)，[#60951](https://github.com/stablyai/orca/pull/60951)）
+- Show annotate and find overlays over client-hosted browser pages（[@thefrikidude](https://github.com/thefrikidude)，[#60974](https://github.com/stablyai/orca/pull/60974)）
+
+#### 🗂️ Workspaces, sidebar & tabs {#v1-4-302--workspaces-sidebar-tabs}
+
+> New Workspace takes focus at 一次, and Workspace Cleanup tidies more and waits less.
+
+- Take focus immediately while lazy Create modal loads（[@nwparker](https://github.com/nwparker)，[#61426](https://github.com/stablyai/orca/pull/61426)）
+- Delete local branches of verified squash-merged PRs（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61093](https://github.com/stablyai/orca/pull/61093)）
+- Resolve bot workspace hold deadlocks for closed PRs, pruned runs, and stopped workers（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61200](https://github.com/stablyai/orca/pull/61200)）
+- Wire bot holds into manual review and surface bot kept-reason receipts（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61202](https://github.com/stablyai/orca/pull/61202)）
+- Use durable local bot provenance and hold-aware orchestration retirement（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61118](https://github.com/stablyai/orca/pull/61118)）
+- Restore per-repo scan streaming and cap bot PR backfill before catalog resolution（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61384](https://github.com/stablyai/orca/pull/61384)）
+- Cache orchestration DB, bot catalog, and bot-items store per scan pass（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61460](https://github.com/stablyai/orca/pull/61460)）
+- Delete lineage descendants before their parent in Delete with Descendants（[@clemens](https://github.com/clemens)，[#60878](https://github.com/stablyai/orca/pull/60878)）
+- Show the branch's current PR in the title icon when a stored link is older（[@AmethystLiang](https://github.com/AmethystLiang)，[#58231](https://github.com/stablyai/orca/pull/58231)）
+- Render tab rename input inline without boxed chrome（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61050](https://github.com/stablyai/orca/pull/61050)）
+- Show exact animated item count beside the Activity header（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61196](https://github.com/stablyai/orca/pull/61196)）
+- Drop the divider beside the docked rail（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61025](https://github.com/stablyai/orca/pull/61025)）
+- Restore the divider beside the docked rail（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61261](https://github.com/stablyai/orca/pull/61261)）
+- Drop the ring around the account avatar（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61265](https://github.com/stablyai/orca/pull/61265)）
+- Keep top header row on shell frame when sidebar is collapsed（[@AmethystLiang](https://github.com/AmethystLiang)，[#61348](https://github.com/stablyai/orca/pull/61348)）
+- Exit 1 from `orca worktree rm` 当 Orca keeps the workspace（[@o-gojayev](https://github.com/o-gojayev)，[#61195](https://github.com/stablyai/orca/pull/61195)）
+
+#### ⌨️ Terminals {#v1-4-302--terminals}
+
+> Terminals keep focus, open more links and recover more reliably.
+
+- Keep keyboard focus when a split layout restores in a non-active tab（[@o-gojayev](https://github.com/o-gojayev)，[#61311](https://github.com/stablyai/orca/pull/61311)）
+- Open file:// links that name this machine's hostname（[@nwparker](https://github.com/nwparker)，[#61065](https://github.com/stablyai/orca/pull/61065)）
+- Replay a hidden tab's Kitty image tail on reveal（[@Pr1p](https://github.com/Pr1p)，[#61055](https://github.com/stablyai/orca/pull/61055)）
+- Retry superseded attach owner lookup（[@AmethystLiang](https://github.com/AmethystLiang)，[#60615](https://github.com/stablyai/orca/pull/60615)）
+- Make live daemon handover streaming, rebind and admission accounting more reliable（[@brennanb2025](https://github.com/brennanb2025)，[#61246](https://github.com/stablyai/orca/pull/61246)）
+- Skip live daemon handover 在 Linux 上 and Windows 当它 cannot complete cleanly（[@brennanb2025](https://github.com/brennanb2025)，[#61030](https://github.com/stablyai/orca/pull/61030)）
+
+#### 📝 Editor & files {#v1-4-302--editor-files}
+
+> CSV paste, line endings, staged renames and Markdown search all behave as expected.
+
+- Defer paste to native event when paired web lacks clipboard.readText（[@nwparker](https://github.com/nwparker)，[#61432](https://github.com/stablyai/orca/pull/61432)）
+- Take the file's line ending when a clean tab reloads from disk（[@o-gojayev](https://github.com/o-gojayev)，[#61183](https://github.com/stablyai/orca/pull/61183)）
+- Use the held git status to find a staged diff's rename source（[@o-gojayev](https://github.com/o-gojayev)，[#61277](https://github.com/stablyai/orca/pull/61277)）
+- Keep the heading anchor of links that leave the worktree（[@o-gojayev](https://github.com/o-gojayev)，[#61068](https://github.com/stablyai/orca/pull/61068)）
+- Open Markdown search matches in source view so the matched line is revealed（[@o-gojayev](https://github.com/o-gojayev)，[#61266](https://github.com/stablyai/orca/pull/61266)）
+- Recognize AVIF written under the generic HEIF brand（[@Afloat16](https://github.com/Afloat16)，[#60992](https://github.com/stablyai/orca/pull/60992)）
+
+#### 🔀 Source control & integrations {#v1-4-302--source-control-integrations}
+
+> Git status, conflicts and the Git Graph show the right state in more cases.
+
+- Clear cached upstream answers after Fetch so newly pushed branches show ahead/behind（[@o-gojayev](https://github.com/o-gojayev)，[#61247](https://github.com/stablyai/orca/pull/61247)）
+- Report a revert of an already undone commit as empty in the Git Graph（[@o-gojayev](https://github.com/o-gojayev)，[#61032](https://github.com/stablyai/orca/pull/61032)）
+- Offer Keep deletion for a both-modified conflict whose file is gone（[@o-gojayev](https://github.com/o-gojayev)，[#61222](https://github.com/stablyai/orca/pull/61222)）
+- Show a file as added after git rm --cached untracks it（[@o-gojayev](https://github.com/o-gojayev)，[#61005](https://github.com/stablyai/orca/pull/61005)）
+- Write the generated commit message over a whitespace-only draft（[@o-gojayev](https://github.com/o-gojayev)，[#61016](https://github.com/stablyai/orca/pull/61016)）
+- Send the rename source for staged renames in file open-changed（[@o-gojayev](https://github.com/o-gojayev)，[#61182](https://github.com/stablyai/orca/pull/61182)）
+- Count Django and unittest tests.py modules as test code（[@repires](https://github.com/repires)，[#61099](https://github.com/stablyai/orca/pull/61099)）
+- Read diff line counts as lines added and deleted（[@repires](https://github.com/repires)，[#61101](https://github.com/stablyai/orca/pull/61101)）
+
+#### 🎨 Settings, plugins & languages {#v1-4-302--settings-plugins-languages}
+
+> Shortcuts work on more keyboard layouts, and more of the app is translated.
+
+- Recognize hand-written Ctrl+<letter> shortcuts on non-Latin layouts (Windows/Linux)（[@nwparker](https://github.com/nwparker)，[#61168](https://github.com/stablyai/orca/pull/61168)）
+- Record and match macOS Cmd/Ctrl+Shift+digit shortcuts by their digit key（[@yohangwak](https://github.com/yohangwak)，[#61156](https://github.com/stablyai/orca/pull/61156)）
+- Load the update review toast before showing it so hover stays still（[@AmethystLiang](https://github.com/AmethystLiang)，[#61166](https://github.com/stablyai/orca/pull/61166)）
+- Drop scroll-only hairlines in settings sidebar（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61228](https://github.com/stablyai/orca/pull/61228)）
+- Translate Resources popover and Space statuses（[@AmethystLiang](https://github.com/AmethystLiang)，[#61210](https://github.com/stablyai/orca/pull/61210)）
+- Correct Spanish close search aliases（[@AmethystLiang](https://github.com/AmethystLiang)，[#61211](https://github.com/stablyai/orca/pull/61211)）
+- Translate Spanish composer project picker（[@AmethystLiang](https://github.com/AmethystLiang)，[#61219](https://github.com/stablyai/orca/pull/61219)）
+- Translate the mobile group chat Back label（[@AmethystLiang](https://github.com/AmethystLiang)，[#61293](https://github.com/stablyai/orca/pull/61293)）
+- Translate mobile structured slash descriptions（[@AmethystLiang](https://github.com/AmethystLiang)，[#61217](https://github.com/stablyai/orca/pull/61217)）
+- Translate Copilot sign-in status copy（[@AmethystLiang](https://github.com/AmethystLiang)，[#61335](https://github.com/stablyai/orca/pull/61335)）
+- Translate Copilot usage diagnostics（[@AmethystLiang](https://github.com/AmethystLiang)，[#61103](https://github.com/stablyai/orca/pull/61103)）
+- Translate DeepSeek accounts subtitle（[@AmethystLiang](https://github.com/AmethystLiang)，[#61303](https://github.com/stablyai/orca/pull/61303)）
+- Translate DeepSeek environment-key status（[@AmethystLiang](https://github.com/AmethystLiang)，[#61072](https://github.com/stablyai/orca/pull/61072)）
+- Translate DeepSeek key rejection on desktop（[@AmethystLiang](https://github.com/AmethystLiang)，[#61112](https://github.com/stablyai/orca/pull/61112)）
+- Translate DeepSeek key update failure（[@AmethystLiang](https://github.com/AmethystLiang)，[#61273](https://github.com/stablyai/orca/pull/61273)）
+- Translate DeepSeek local environment help（[@AmethystLiang](https://github.com/AmethystLiang)，[#61092](https://github.com/stablyai/orca/pull/61092)）
+- Translate the DeepSeek key placeholder（[@AmethystLiang](https://github.com/AmethystLiang)，[#60620](https://github.com/stablyai/orca/pull/60620)）
+- Translate the DeepSeek local setup hint（[@AmethystLiang](https://github.com/AmethystLiang)，[#61079](https://github.com/stablyai/orca/pull/61079)）
+- Translate the SQLite profile downgrade refusal（[@AmethystLiang](https://github.com/AmethystLiang)，[#61226](https://github.com/stablyai/orca/pull/61226)）
+- Use natural Korean for Mark Unread and nearby sidebar menu items（[@yohangwak](https://github.com/yohangwak)，[#60281](https://github.com/stablyai/orca/pull/60281)）
+- Localize malformed host reply in GLM key update toast（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#60187](https://github.com/stablyai/orca/pull/60187)）
+
+#### ⚡ Performance & reliability {#v1-4-302--performance-reliability}
+
+> Orca starts lighter and does less work on the main thread.
+
+- Fix Windows false alarms on the computer-use screenshot script（[@nwparker](https://github.com/nwparker)，[#61685](https://github.com/stablyai/orca/pull/61685)）
+- Ship the code highlighting engine as its own .wasm file（[@nwparker](https://github.com/nwparker)，[#61904](https://github.com/stablyai/orca/pull/61904)）
+- Defer NewWorkspaceComposerModal off startup bundle with post-boot preload（[@nwparker](https://github.com/nwparker)，[#61191](https://github.com/stablyai/orca/pull/61191)）
+- Defer feature CSS (katex, mobile-page, rich-markdown, markdown-preview) out of main.css（[@nwparker](https://github.com/nwparker)，[#61295](https://github.com/stablyai/orca/pull/61295)）
+- Defer NativeChatDiffCardBody and remove shiki/langs from code-fence-language-label（[@nwparker](https://github.com/nwparker)，[#61362](https://github.com/stablyai/orca/pull/61362)）
+- Tokenize Shiki syntax highlighting for active theme only（[@nwparker](https://github.com/nwparker)，[#61308](https://github.com/stablyai/orca/pull/61308)）
+- Scope global CSS selectors and keep mobile scrollbar rules out of desktop（[@brennanb2025](https://github.com/brennanb2025)，[#60182](https://github.com/stablyai/orca/pull/60182)）
+- Decouple backend-entry from packed-workers and lazy-load main-process-ready branches（[@nwparker](https://github.com/nwparker)，[#61367](https://github.com/stablyai/orca/pull/61367)）
+- Isolate computer-sidecar and codex-rollout-history-references workers（[@nwparker](https://github.com/nwparker)，[#61181](https://github.com/stablyai/orca/pull/61181)）
+- Start streamed Git on the process worker 在 macOS 上 与 Linux（[@brennanb2025](https://github.com/brennanb2025)，[#61165](https://github.com/stablyai/orca/pull/61165)）
+- Retire idle desktop profile-state writer thread and bound idle legacy refreshes（[@nwparker](https://github.com/nwparker)，[#60624](https://github.com/stablyai/orca/pull/60624)）
+- Remove write-only downgrade legacy document refresh mirror（[@nwparker](https://github.com/nwparker)，[#61132](https://github.com/stablyai/orca/pull/61132)）
+- Save the GitHub cache off the main thread（[@nwparker](https://github.com/nwparker)，[#61164](https://github.com/stablyai/orca/pull/61164)）
+- Save explicit and quit GitHub cache flushes off the main thread（[@nwparker](https://github.com/nwparker)，[#61225](https://github.com/stablyai/orca/pull/61225)）
+- Stop flagging the index degraded on routine incremental passes（[@nwparker](https://github.com/nwparker)，[#61135](https://github.com/stablyai/orca/pull/61135)）
+- Keep cloud services live until exit commits（[@AmethystLiang](https://github.com/AmethystLiang)，[#61253](https://github.com/stablyai/orca/pull/61253)）
+- Avoid wedging POSIX relay closes on descendant refresh and slow group exits（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61300](https://github.com/stablyai/orca/pull/61300)）
+- Treat exited relays with unproven tree close as gone（[@brennanb2025](https://github.com/brennanb2025)，[#61309](https://github.com/stablyai/orca/pull/61309)）
+
+#### 🛠️ Tests, CI & maintenance {#v1-4-302--tests-ci-maintenance}
+
+> Tests, tooling and groundwork, including work that remains behind disabled build switches.
+
+- Host the desktop store and runtime in the backend utility process (behind a disabled build switch)（[@brennanb2025](https://github.com/brennanb2025)，[#60230](https://github.com/stablyai/orca/pull/60230)）
+- Use activeClaudeManagedAccountId in pane-move perf test（[@brennanb2025](https://github.com/brennanb2025)，[#61536](https://github.com/stablyai/orca/pull/61536)）
+- Route terminal identity, attach/spawn and restoration IPC through the desktop backend (behind a disabled build switch)（[@brennanb2025](https://github.com/brennanb2025)，[#61042](https://github.com/stablyai/orca/pull/61042)）
+- Add the predictive local echo state engine (not wired up yet)（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61033](https://github.com/stablyai/orca/pull/61033)）
+- Extract pure account state and matching helpers（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#61256](https://github.com/stablyai/orca/pull/61256)）
+- Remove BotShareDeviceStore legacy name mirror and dead writer export plumbing（[@nwparker](https://github.com/nwparker)，[#61159](https://github.com/stablyai/orca/pull/61159)）
+- Bring the space-scan worker back under its chunk budget（[@nwparker](https://github.com/nwparker)，[#61185](https://github.com/stablyai/orca/pull/61185)）
+- Fix account-switch idle test waiting for trailing activity read（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61220](https://github.com/stablyai/orca/pull/61220)）
+- Update README downloads badge（[@buf0-bot](https://github.com/buf0-bot)，[#61066](https://github.com/stablyai/orca/pull/61066)）
+- Refresh guide pages, v1.4.291 → v1.4.299（[@AmethystLiang](https://github.com/AmethystLiang)，[#61177](https://github.com/stablyai/orca/pull/61177)）
+- Update Android APK link to 0.0.75（[@AmethystLiang](https://github.com/AmethystLiang)，[#61312](https://github.com/stablyai/orca/pull/61312)）
+- Bump to 0.0.75 and Android versionCode 39（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61203](https://github.com/stablyai/orca/pull/61203)）
+- Import file-name-sort from its file-listing home（[@abena07](https://github.com/abena07)，[#61023](https://github.com/stablyai/orca/pull/61023)）
+- Load terminal-multiplex-ack-pacing again（[@abena07](https://github.com/abena07)，[#61024](https://github.com/stablyai/orca/pull/61024)）
+- Resolve repo root three levels up in jank and daemon benches（[@abena07](https://github.com/abena07)，[#61012](https://github.com/stablyai/orca/pull/61012)）
+- Let fixture cleanup finish after a database open fails（[@zehalor](https://github.com/zehalor)，[#61060](https://github.com/stablyai/orca/pull/61060)）
+- Preload lazy + menu chunk so workspace-agent-resolution test stops timing out（[@nwparker](https://github.com/nwparker)，[#61037](https://github.com/stablyai/orca/pull/61037)）
+- Run the test runtime's bots DB worker in process（[@nwparker](https://github.com/nwparker)，[#61084](https://github.com/stablyai/orca/pull/61084)）
+- Close downgrade fixture connections before deleting the database（[@zehalor](https://github.com/zehalor)，[#61010](https://github.com/stablyai/orca/pull/61010)）
+- Add upload, hand-back, and worktree-creation delivery tests（[@brennanb2025](https://github.com/brennanb2025)，[#61178](https://github.com/stablyai/orca/pull/61178)）
+- Cover cross-agent send delivery policy and composer wire（[@brennanb2025](https://github.com/brennanb2025)，[#60037](https://github.com/stablyai/orca/pull/60037)）
+- Fix account-switch journal-move race exposed by #61088（[@orca-remote-automation](https://github.com/orca-remote-automation)，[#61198](https://github.com/stablyai/orca/pull/61198)）
+- Close fixture SQLite databases before removing temp roots（[@zehalor](https://github.com/zehalor)，[#61008](https://github.com/stablyai/orca/pull/61008)）
+- Guard the liveness settle window against the stop settle window（[@nwparker](https://github.com/nwparker)，[#61276](https://github.com/stablyai/orca/pull/61276)）
+
+**完整变更对照：** [v1.4.301...v1.4.302](https://github.com/stablyai/orca/compare/v1.4.301...v1.4.302)
+
+## v1.4.301 Bots remember the chat you left open ✨ {#v1-4-301}
+
+2026年12月9日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.301)
+
+### Bots remember the chat you left open ✨ {#v1-4-301-bots-remember-the-chat-you-left-open-}
+
+This is a small update to [v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300). Switching between bots now brings you back to the chat you were reading, with the cursor ready in its message box, 而不是 jumping to Home Chat every time.
+
+#### New in this release {#v1-4-301-new-in-this-release}
+
+- 🤖 **Bots keep your place:** Switch to another bot and back, and Orca reopens the side chat or thread you left open in that bot. This works the same from the Bots sidebar, sidebar search, Up Next badges, 悬停卡片, the Activity Inbox, collapsed bot avatars and Cmd+J.
+
+#### Recent releases {#v1-4-301-recent-releases}
+
+**[v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)**
+
+- 🌐 One-step browser import
+- 🧹 Friendlier Workspace Cleanup
+- 📱 Calmer phone connections
+
+**[v1.4.299](https://github.com/stablyai/orca/releases/tag/v1.4.299)**
+
+- 📊 Auto account switching improvement
+- 🐧 Move WSL projects onto their WSL 宿主
+- 🌈 Antigravity chats that keep up
+
+**[v1.4.298](https://github.com/stablyai/orca/releases/tag/v1.4.298)**
+
+- 🔔 Cleaner left sidebar & right side panel
+- 🤖 Cleaner agent picker
+- 📱 Phone app feed loading fix
+
+#### Bug fixes & performance {#v1-4-301-bug-fixes-performance}
+
+- 🤖 **Bots:** Switching back to a bot no longer resets you to Home Chat. If the chat you left was closed, or the bot has no 打开的聊天 yet, Orca opens Home Chat as before.
+
+### Coming soon {#v1-4-301-coming-soon}
+
+- More performance improvements across large workspaces
+- Improved git & PR review workflow
+- Bot Discord & Lark / Feishu connector (on top of Slack connector)
+- typing for 远程服务器 on slow internet connection更快。
+
+---
+
+### 本版本改动 {#v1-4-301-changed}
+
+#### 🤖 Bots, connectors & access {#v1-4-301--bots-connectors-access}
+
+> Switching between bots returns you to the chat you left open.
+
+- Keep last 打开的聊天 when switching bots（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#61736](https://github.com/stablyai/orca/pull/61736)）
+
+**完整变更对照：** [v1.4.300...v1.4.301](https://github.com/stablyai/orca/compare/v1.4.300...v1.4.301)
 
 ## v1.4.300 One-step browser import, a friendlier Workspace … {#v1-4-300}
 

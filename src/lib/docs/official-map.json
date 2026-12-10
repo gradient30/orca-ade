@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-09",
+  "capturedAt": "2026-12-10",
   "officialRef": "main",
-  "docsTreeSha": "a942db08d5ef5fda3451a0efd85f0279efdb93ef",
+  "docsTreeSha": "c2987894fe69ee466cc1092393cfb96a89a51cd8",
   "docs": [
     {
       "slug": "activity",
@@ -458,8 +458,8 @@
       "section": "review",
       "kind": "official",
       "officialPath": "docs/site/content/docs/review/jira.mdx",
-      "size": 5587,
-      "lastSeenSha": "399b07750d171a23f390fa34a7786c957f6b5009",
+      "size": 6372,
+      "lastSeenSha": "67f9746e882ecf7ef190efefae94fa5867530762",
       "translatedAtSha": "76e227f5223fe32e7f1531d3eae2f3a4890e1ffd"
     },
     {
@@ -654,6 +654,20 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.302",
+      "publishedAt": "2026-12-09",
+      "lastSeenBodySha": "83d11b30f38e",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
+      "tag": "v1.4.301",
+      "publishedAt": "2026-12-09",
+      "lastSeenBodySha": "5e163f6fa107",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.300",
       "publishedAt": "2026-12-09",
       "lastSeenBodySha": "ffa572bbade3",
@@ -728,14 +742,14 @@
       "publishedAt": "2026-12-04",
       "lastSeenBodySha": "3d0fb8d1388d",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.288",
       "publishedAt": "2026-12-04",
       "lastSeenBodySha": "233ace9f13e0",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.287",
