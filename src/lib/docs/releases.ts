@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.304",
+    "date": "2026-12-10",
+    "dateLabel": "2026年12月10日",
+    "title": "Automatic account switching for Codex and Antigr…",
+    "highlights": [
+      "🔀 **Big one from [v1.4.302](https://github.com/stablyai/orca/releases/tag/v1.4.302), earlier today: switch agents in the middle of a chat.** Move a conversation from Claude to Codex, Antigravity or any installed agent and keep going.",
+      "New here: automatic account switching for Codex and Antigravity terminals, a model and effort for every bot, and a default host for 新 worktrees.",
+      "🔄 **Automatic account switching now covers Codex and Antigravity terminals:** Claude terminals already switched accounts on a usage limit since v1.4.302. Now Codex and Antigravity terminals and terminal workers that hit their limit start the switch on their own too: idle ones move to the next account 立即, busy ones move 当ir turn ends, and each picks up where it left off."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.304",
+    "href": "/docs/changelog#v1-4-304"
+  },
+  {
     "tag": "v1.4.302",
     "date": "2026-12-09",
     "dateLabel": "2026年12月9日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.299",
     "href": "/docs/changelog#v1-4-299"
-  },
-  {
-    "tag": "v1.4.298",
-    "date": "2026-12-08",
-    "dateLabel": "2026年12月8日",
-    "title": "Cleaner left sidebar & right side panel and phon…",
-    "highlights": [
-      "This is a small update to [v1.4.297](https://github.com/stablyai/orca/releases/tag/v1.4.297) with a cleaner left sidebar and right side panel, a tidier agent picker and a fix for a phone app feed loading issue affecting some users.",
-      "🗂️ **Group by Host fixes:** We fixed issues with 侧栏's Group by Host view.",
-      "🔔 **Calmer sidebar header:** Moving the pointer near the activity bell no longer reveals the other header icons."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.298",
-    "href": "/docs/changelog#v1-4-298"
   }
 ];
 

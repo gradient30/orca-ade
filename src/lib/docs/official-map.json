@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-10",
   "officialRef": "main",
-  "docsTreeSha": "c2987894fe69ee466cc1092393cfb96a89a51cd8",
+  "docsTreeSha": "b65a0635c19fea12e74f7aa7d2c357a52a961d68",
   "docs": [
     {
       "slug": "activity",
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 38903,
-      "lastSeenSha": "872bce3c65e7005e43a88121c7f31faa994cf1a3",
+      "size": 38908,
+      "lastSeenSha": "54fbe2a6704701084b298d1befe6db5d28f46577",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 29869,
-      "lastSeenSha": "cb4370cc908042334bd0901a80ffb86e95766586",
+      "size": 29896,
+      "lastSeenSha": "f865f486633de2315d39e71a81c10f0c7a610111",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 10518,
-      "lastSeenSha": "0cf9edab127d9fe19d3926eb4de65f05b8e250ce",
+      "size": 10636,
+      "lastSeenSha": "f14afdb494ad992cd8122fc6c4c240e390ecff02",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -503,8 +503,8 @@
       "section": "terminal",
       "kind": "official",
       "officialPath": "docs/site/content/docs/terminal.mdx",
-      "size": 19281,
-      "lastSeenSha": "fea99817e64af2de4f516822db54f48d59b93bf8",
+      "size": 19366,
+      "lastSeenSha": "2bb62c86b75bed3d53760fc5909c270dc5b71088",
       "translatedAtSha": "f76e7a172dc1971830ba7ca704fb4146b50ea130"
     },
     {
@@ -654,6 +654,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.304",
+      "publishedAt": "2026-12-10",
+      "lastSeenBodySha": "e0cc5ad23de0",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.302",
       "publishedAt": "2026-12-09",
       "lastSeenBodySha": "83d11b30f38e",
@@ -735,7 +742,7 @@
       "publishedAt": "2026-12-05",
       "lastSeenBodySha": "57b72db86452",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.290",
