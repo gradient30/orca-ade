@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-10",
+  "capturedAt": "2026-12-11",
   "officialRef": "main",
-  "docsTreeSha": "b65a0635c19fea12e74f7aa7d2c357a52a961d68",
+  "docsTreeSha": "0e6fd280d9e0bb4ea20c9f77bf4f89f13e02f5c6",
   "docs": [
     {
       "slug": "activity",
@@ -26,8 +26,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/codex-hot-swap.mdx",
-      "size": 3405,
-      "lastSeenSha": "09580271bd2fbd8feb0a3d1efa1e4cc70b014541",
+      "size": 3866,
+      "lastSeenSha": "89e8cbd99272c7761d31969039e3c0206ec72428",
       "translatedAtSha": "bc66a56940961eb81774698852c0a1d48a2dfd1b"
     },
     {
@@ -35,8 +35,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/codex.mdx",
-      "size": 5806,
-      "lastSeenSha": "548dde33791debee8a56c0e0ac4184e93c40d2da",
+      "size": 5985,
+      "lastSeenSha": "5ca84d5a6298e1d7b5606f912e2946acebad1498",
       "translatedAtSha": "ade5a75a4fe4dcf26da6141bb54146771a26fce2"
     },
     {
@@ -99,7 +99,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/supported.mdx",
       "size": 19683,
-      "lastSeenSha": "1573ca29e1fb4347525e72130a7202f1ab01d28c",
+      "lastSeenSha": "43afdfb31e1df47c6b31720b47604df71060b5c1",
       "translatedAtSha": "2e68990f84e43bbebba5bd9c19ec43e7a09867d2"
     },
     {
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 7630,
-      "lastSeenSha": "26553a538971a7cf8127a3a442fa5640ae33e7ea",
+      "size": 8019,
+      "lastSeenSha": "0151c10418526ae555323766e6f86376174d5b7a",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -134,8 +134,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/overview.mdx",
-      "size": 10093,
-      "lastSeenSha": "07bb717c1df206a3104a277aac269e0521a6b9b5",
+      "size": 10280,
+      "lastSeenSha": "9feca13a91c8e6413e18c383bd6999cd6d8998c0",
       "translatedAtSha": "5edb40f296299ba354e8cbf8dff65d24be786a6e"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 38908,
-      "lastSeenSha": "54fbe2a6704701084b298d1befe6db5d28f46577",
+      "size": 40192,
+      "lastSeenSha": "36b2a964d9b8f5632b927dda9dc0efe4ae189e47",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 23981,
-      "lastSeenSha": "2727c3dda51fa9c793eeac9d92599277fd619366",
+      "size": 24472,
+      "lastSeenSha": "55d83a9a22eb6cbc56ab4acec3dc84fecce5f816",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -341,8 +341,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/worktrees.mdx",
-      "size": 19887,
-      "lastSeenSha": "613ea4282ad26e8c9f555ee5177195bd8540f35b",
+      "size": 20097,
+      "lastSeenSha": "856ec9fcc87f142157164cf72f9d8fd9ed418e87",
       "translatedAtSha": "039ace59984400b05c45654ca07413c7c85dc66e"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 24519,
-      "lastSeenSha": "589bb13e347f765e6b95de5030ccee2f61e896fc",
+      "size": 24783,
+      "lastSeenSha": "c752e66bd8d3baaf179a8cae9f48a4fea9248669",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 29896,
-      "lastSeenSha": "f865f486633de2315d39e71a81c10f0c7a610111",
+      "size": 30492,
+      "lastSeenSha": "56fa54e24171c64d8c6fa827fe78583fcc9afc4c",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 10296,
-      "lastSeenSha": "4d65893c6503ace3a29a3c8db6ded1fc56155e9b",
+      "size": 10608,
+      "lastSeenSha": "3f705fc431246150d64cfd9524cd77c2531bcd9a",
       "translatedAtSha": null
     },
     {
@@ -653,6 +653,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.305",
+      "publishedAt": "2026-12-11",
+      "lastSeenBodySha": "1f74b5055f12",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.304",
       "publishedAt": "2026-12-10",
@@ -735,7 +742,7 @@
       "publishedAt": "2026-12-06",
       "lastSeenBodySha": "e33bfc18ce39",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.291",

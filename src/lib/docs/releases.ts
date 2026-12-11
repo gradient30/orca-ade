@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.305",
+    "date": "2026-12-11",
+    "dateLabel": "2026年12月11日",
+    "title": "app, predictive typing for remote terminals, and…",
+    "highlights": [
+      "Orca is faster across chat lists, history and large workspaces, typing in a remote terminal on a slow link can now show up 立即, and 聊天回复 with video take notes on the exact frame you mean. The phone app also gains GitLab merge requests. Plus agents that can run in WSL 在…时 project stays on C:\\, Antigravity upgrades, and many fixes across WSL, bots and the Explorer.",
+      "⌨️ **Predictive typing for remote terminals:** Turn on Remote predictive local echo in Settings > Terminal (Auto or Always) to see what you type 立即 on slow SSH and remote hosts. Set it for every remote host or just the slow ones, and pick how predicted text looks (Underline, Dim or None). It stays off until you turn it on.",
+      "🎬 **Notes on video frames:** Open a video linked in a chat reply, pause on the moment you mean, drop a numbered pin or drag a box, and write what is wrong. Each noted moment goes to Agent as its own picture of that frame, named with its time."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.305",
+    "href": "/docs/changelog#v1-4-305"
+  },
+  {
     "tag": "v1.4.304",
     "date": "2026-12-10",
     "dateLabel": "2026年12月10日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.300",
     "href": "/docs/changelog#v1-4-300"
-  },
-  {
-    "tag": "v1.4.299",
-    "date": "2026-12-08",
-    "dateLabel": "2026年12月8日",
-    "title": "Account usage at a glance, WSL project moves and…",
-    "highlights": [
-      "Saved Claude and Codex accounts now show their usage right in Settings, Windows users can move WSL bridge projects onto their WSL 宿主 in a click, and messages you send to Antigravity mid-reply go through 立即. Plus bots that tidy up finished side chats, a 浮动工作区 with full tab rows and splits, Cmd+F search in the file explorer and lower memory use 在后台.",
-      "📊 **Account usage in Settings:** Saved Claude and Codex account cards show a usage gauge, with a Refresh button when a reading is stale. Accounts can be renamed inline from a tidy `⋯` row menu, and \"Use reset\" works the same way across every agent and surface, showing up only when an account has hit a limit a reset can refill.",
-      "🔄 **More reliable automatic account switching:** Orca checks that a saved login still works before switching to it, remembers a sign-out until that account signs in again, and the sign-in notice 在聊天中 names the account and the switch."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.299",
-    "href": "/docs/changelog#v1-4-299"
   }
 ];
 
