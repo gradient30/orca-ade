@@ -8,13 +8,15 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.307](#v1-4-307) | 2026年12月12日 | A cleaner, easier-to-read phone chat, plus Orca … |
+| [v1.4.306](#v1-4-306) | 2026年12月11日 | New Codex models show up on their own 🔄 |
 | [v1.4.305](#v1-4-305) | 2026年12月11日 | app, predictive typing for remote terminals, and… |
 | [v1.4.304](#v1-4-304) | 2026年12月10日 | Automatic account switching for Codex and Antigr… |
 | [v1.4.302](#v1-4-302) | 2026年12月9日 | Switch agents mid-chat and keep terminals going … |
-| [v1.4.301](#v1-4-301) | 2026年12月9日 | Bots remember the chat you left open ✨ |
-| [v1.4.300](#v1-4-300) | 2026年12月9日 | One-step browser import, a friendlier Workspace … |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.301](#v1-4-301) | — | Bots remember the chat you left open ✨ |
+| [v1.4.300](#v1-4-300) | — | One-step browser import, a friendlier Workspace … |
 | [v1.4.299](#v1-4-299) | — | Account usage at a glance, WSL project moves and… |
 | [v1.4.298](#v1-4-298) | — | Cleaner left sidebar & right side panel and phon… |
 | [v1.4.297](#v1-4-297) | — | Smarter account switching, browser extension, hi… |
@@ -91,6 +93,91 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.307 A cleaner, easier-to-read phone chat, plus Orca … {#v1-4-307}
+
+2026年12月12日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.307)
+
+### A cleaner, easier-to-read phone chat, plus Orca 在 Linux 上 and MCP Apps 在聊天中 📱 {#v1-4-307-a-cleaner-easier-to-read-phone-chat-plus-orca-linux-and-mcp-apps-}
+
+The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home 在 Linux 上, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser 当你 reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.
+
+#### New in this release {#v1-4-307-new-in-this-release}
+
+- 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed 已配对服务器, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to 手机 app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)
+- 🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma, and the window buttons follow the side and layout your desktop uses. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64648, #64048, #64013, #64639, #64026)
+- 🧩 **MCP Apps 在聊天中:** When Claude or Codex runs a tool that comes with its own app, such as an Excalidraw diagram, the app appears under the tool call and you can use it right there. Apps can send a message into the chat, tell Agent what is happening, save a file and go full screen. (#61171, #61172, #61173, #61174, #61175)
+- 🍪 **Bring a site's login from your browser:** When another browser on your computer has a newer login for the site you are signing in to, a banner under the address bar offers to import just that site and reloads the page. The import dialog lets you pick all sites, the current site or a list of sites, and Settings > Browser or the page's ⋯ menu refreshes the sites you imported. Chrome, Brave and Vivaldi imports also work on current Linux desktops, and the new `orca cookie` commands list sources, import sites and 刷新它们 from the command line. (#64071, #64070, #64068, #64052, #64024, #63406, #64113, #64168, #64273, #64271, #63392)
+- 📝 **`/plan` with a prompt:** Type `/plan` followed by your message to switch the chat to Plan mode and send the message in one step. Codex chats do the same with `/default`. (#63493)
+- 💵 **Today's spend for API-key logins:** Turn on usage tracking in Settings > Stats & Usage and the usage chip shows what today has cost so far for Claude and Codex API-key logins, and for OpenCode without a Go plan. (#62902, #62953)
+- 🧹 **Easier disk cleanup:** The low-disk notice now opens one setup dialog where you review matches, pin workspaces to keep and apply everything at 一次. Apply runs the cleanup 立即 and tells you how much space it freed. When chats from deleted workspaces take up a lot of room, Orca offers to remove them. (#62372, #63426, #62368, #63480, #58174)
+- 🤝 **Answer paired-computer asks from your chat:** When a chat asks a bot on a paired computer, choose Allow 一次, Always allow or Not now right above the composer. (#63830)
+- ✨ **UX polish:** Copy Image in the image viewer's 右键菜单, notebooks up to 128 MB open in the notebook view, Cmd+Shift+V pastes plain text 在聊天中, pasted images upload 在后台 so you can send 立即, worker panes carry a Worker badge, Agent switcher says why switching is unavailable, feedback asks you to update first when a newer version is out, and translations are complete in all 11 languages. (#63464, #63562, #64226, #63446, #63457, #61748, #60545, #63337, #63448, #64085)
+
+#### Recent releases {#v1-4-307-recent-releases}
+
+**[v1.4.306](https://github.com/stablyai/orca/releases/tag/v1.4.306)**
+
+- 🔄 New Codex models show up in the model picker on their own
+- ⏱️ The Codex 模型列表刷新 every 15 minutes 当你 open the picker
+- 🔄 OpenCode model lists refresh 当y get old
+
+**[v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305)**
+
+- ⌨️ Predictive typing for remote terminals on slow SSH and remote hosts
+- 🎬 Notes on video frames in 聊天回复
+- 🦊 GitLab merge requests in 手机 app's PR panel
+
+#### Bug fixes {#v1-4-307-bug-fixes}
+
+- 🐧 **Linux:** AppImage updates relaunch cleanly and manual installs can repair a damaged install of the same version, terminals carry over across app updates again, notifications show 终端 title and bring Orca forward when clicked, the window drops the extra GTK shadow, terminals drop the doubled scrollbar, headless servers start without GTK libraries, `orca serve` works from an AppImage, and Antigravity finds its saved sign-in. (#64187, #64046, #62459, #64644, #64626, #64019, #64056, #64630, #64656, #64621, #64623, #64053, #64629, #64631, #64650, #64635, #64034, #63391, #64098, #64003)
+- 🪟 **Windows & WSL:** Terminals start more reliably, installing an update closes cleanly, chats find their programs on any PATH spelling, your own npm, pnpm and Yarn come first in terminals, MSVC and dotnet error links open at their line, WSL 宿主 files open in their Windows app, voice text uses the right account, agents resume after a Windows shutdown, and Windows updates are set up to stay smooth in future releases. (#64609, #63229, #64516, #64543, #64311, #63541, #63488, #63777, #63886, #63842, #64625, #63299, #63803)
+- ⌨️ **Terminals:** Japanese, Chinese and Korean input no longer shifts TUI sidebars, split sizes hold when a pane leaves, restarted agent terminals keep recent output and fresh tab names, scoped package paths are clickable, 内联图片s line up, predictive echo matches your cursor style, and fish prompts keep Orca's CLI on the path. (#64637, #64409, #63375, #64330, #63322, #64179, #63280, #63388, #64023, #64011)
+- 💬 **Chat:** The / menu lists the picked agent's commands and skills, single tildes stay plain text, relative file and HTML mockup links open from the Task Folder root, Markdown files open in the editor again, Codex input waits for a compaction to finish, earlier replies fork correctly after switching agents, Claude Chat and Claude bots follow a folder's allow rules, question cards send option descriptions and say why they closed, and Escape cancels Japanese, Chinese and Korean composition 而不是 closing the dialog. (#63998, #64588, #64939, #63454, #48128, #64148, #63913, #63386, #63383, #64294, #64324, #63624, #63674, #63726, #63626, #64075, #63483, #63311, #63871, #64073, #63893, #64211, #64562, #63422, #63498, #64144, #64051, #64076, #63504, #63292, #63816, #63435, #62891)
+- 🧠 **Agents & accounts:** A Claude usage limit counts only against the account it ran on, Antigravity checks a backup before switching to it, paused Codex goals stay paused after an automatic switch, Codex credits and sign-in read correctly, Kimi effort levels load when needed, and Grok, Qoder, OMP, Pi and Antigravity each get fixes. (#64542, #63895, #63468, #63429, #63755, #63575, #63805, #63327, #63390, #64370, #63951, #63915, #63718, #63732, #63720, #63490, #64578, #64558, #63939, #63573, #63828, #63402, #62450, #64482, #63369, #62329, #64406, #63639, #48216, #63510, #63622, #63565, #64598, #63548)
+- 🤖 **Bots & connectors:** Bots can list their own asks and see when an answer reached Agent, memory edits you make by hand stay put, Tidy-up handles more drafts, bots hear about topic edits and wake for mail 重启后, silent replies stay quiet, Telegram saves regular videos and keeps links and code tidy, and Drive, Calendar, Sheets and Slack handle more names and links. (#63721, #63745, #63883, #63880, #63904, #63899, #63866, #63872, #63563, #63517, #63628, #63561, #63946, #64551, #63584, #59210, #63640, #63503, #63466, #62428, #63420, #63387, #52195, #64178, #63965, #64065, #63846, #63772, #64045, #64217, #63821, #64119, #64146, #64325, #64298, #63453, #64458, #63708, #63394, #63988)
+- 🤝 **Workers & automations:** Follow-up workers keep their model and effort, failed workers replaced by a follow-up are hidden, wakes wait while a Claude question is on screen, manual and scheduled 自动化运行s stay separate, 自动化运行s show 当y are waiting, an automation whose project was removed can be edited, and `orca worktree rm` can remove the workspace it runs in. (#63914, #64103, #64379, #63496, #63345, #62556, #64508, #63398, #61260, #63691, #63516, #63616, #63603)
+- 📱 **Phone:** Android terminal typing stays in order, Ctrl+Enter sends while a Korean syllable is composing, terminal rows ignore Android text zoom, Relay tries your LAN or Tailscale path too, the Scroll to Bottom on Input setting is respected, and a bot's Items list shows at 一次 on reopen. (#64571, #63612, #63619, #63714, #63738, #64500, #63668, #63809, #64402, #63444, #63434, #64000)
+- 📝 **Editor, files & Git:** Explorer Undo and Redo stay consistent, a renamed file stays selected, Markdown outlines and front matter read correctly, notes on a Markdown block quote the selected text, the branch picker refreshes after a checkout, staged diffs refresh after staging, Quick Open and skills find files with accented macOS names, and Bitbucket SSH remotes are recognized. (#64545, #64408, #64374, #64331, #63764, #64232, #64141, #63427, #64344, #64541, #64586, #64228, #64139, #64172, #63461, #63458, #63695, #64218, #63676, #63675, #63633)
+- 🗂️ **Workspaces & sidebar:** Hiding a project keeps its nested worktrees, nested workspaces stay under their parent when reordered, a failed delete no longer adds a terminal, Activity opens a chat row's chat, and inbox shortcuts work on non-Latin keyboard layouts. (#64350, #63701, #63715, #64202, #63509, #64472, #62455, #62454, #63623, #64077, #62839, #64147)
+- 🌐 **Browser:** Downloads from a remote desktop stream to disk, large screenshots tile correctly, imported logins stay after restarts, Web Store extensions with a byte order mark install, and the tab notice says when another device shows it. (#64286, #63477, #63475, #63996, #64005, #63964, #63711, #63372, #64485, #64449, #64180, #63839)
+- 🖥️ **Remote servers:** A server signed in to a team follows the team's update settings when a paired device updates it, and server update errors and versions show clearly. (#64447, #63685, #62755, #61264, #61252, #63355)
+- ⚡ **Faster:** Background chats save with far less disk writing, idle caches free memory, worktree scans do less work, `orca.yaml` reads no longer hold up the app, Native Chat uses less GPU memory, and WSL checks reuse recent results. (#63696, #63841, #63763, #63725, #63700, #63693, #63831, #63854, #63414, #63389, #64383, #63929, #63944)
+
+**完整变更对照：** [v1.4.306...v1.4.307](https://github.com/stablyai/orca/compare/v1.4.306...v1.4.307)
+
+## v1.4.306 New Codex models show up on their own 🔄 {#v1-4-306}
+
+2026年12月11日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.306)
+
+### New Codex models show up on their own 🔄 {#v1-4-306-new-codex-models-show-up-on-their-own-}
+
+A quick fix on top of [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305). Orca used to take up to 6 hours to show a new model like 6.3-Astra. This version refreshes the model catalog more often, so newly released Codex and OpenCode models appear in the model picker within minutes.
+
+You don't need this release to use 6.3-Astra. On any version, open Codex in a terminal and pick the model in its model picker; that also refreshes the model list in the chat UI.
+
+#### Bug fixes {#v1-4-306-bug-fixes}
+
+- 🔄 **New Codex models appear in the model picker:** Orca used to take up to 6 hours to pick up a new model like 6.3-Astra. It now refreshes the Codex model list every 15 minutes 当你 open the picker, so a newly released model shows up without running codex in a terminal or pressing Refresh. (#64564)
+- 🔄 **OpenCode model lists stay current:** OpenCode model lists 低于 15 minutes now refresh on demand, so models a provider adds appear without changing any config. (#64135)
+
+#### Recent releases {#v1-4-306-recent-releases}
+
+**[v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305)**
+
+- ⌨️ Predictive typing for remote terminals on slow SSH and remote hosts.
+- 🎬 Notes on video frames in 聊天回复, sent to Agent as pictures of each moment.
+- 🦊 GitLab merge requests in 手机 app's PR panel.
+
+**[v1.4.304](https://github.com/stablyai/orca/releases/tag/v1.4.304)**
+
+- 🔄 Automatic account switching for Codex and Antigravity terminals.
+- 🤖 A model and effort for every bot.
+- 🖥️ A default host for 新 worktrees.
+
+> Windows ARM64 stays on version 1.4.305 in this release.
+
+**完整变更对照：** [v1.4.305...v1.4.306](https://github.com/stablyai/orca/compare/v1.4.305...v1.4.306)
 
 ## v1.4.305 app, predictive typing for remote terminals, and… {#v1-4-305}
 

@@ -11,6 +11,32 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.307",
+    "date": "2026-12-12",
+    "dateLabel": "2026年12月12日",
+    "title": "A cleaner, easier-to-read phone chat, plus Orca …",
+    "highlights": [
+      "The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home 在 Linux 上, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser 当你 reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.",
+      "📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed 已配对服务器, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to 手机 app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)",
+      "🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma, and the window buttons follow the side and layout your desktop uses. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64648, #64048, #64013, #64639, #64026)"
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.307",
+    "href": "/docs/changelog#v1-4-307"
+  },
+  {
+    "tag": "v1.4.306",
+    "date": "2026-12-11",
+    "dateLabel": "2026年12月11日",
+    "title": "New Codex models show up on their own 🔄",
+    "highlights": [
+      "A quick fix on top of [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305). Orca used to take up to 6 hours to show a new model like 6.3-Astra. This version refreshes the model catalog more often, so newly released Codex and OpenCode models appear in the model picker within minutes.",
+      "You don't need this release to use 6.3-Astra. On any version, open Codex in a terminal and pick the model in its model picker; that also refreshes the model list in the chat UI.",
+      "🔄 **New Codex models appear in the model picker:** Orca used to take up to 6 hours to pick up a new model like 6.3-Astra. It now refreshes the Codex model list every 15 minutes 当你 open the picker, so a newly released model shows up without running codex in a terminal or pressing Refresh. (#64564)"
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.306",
+    "href": "/docs/changelog#v1-4-306"
+  },
+  {
     "tag": "v1.4.305",
     "date": "2026-12-11",
     "dateLabel": "2026年12月11日",
@@ -48,32 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.302",
     "href": "/docs/changelog#v1-4-302"
-  },
-  {
-    "tag": "v1.4.301",
-    "date": "2026-12-09",
-    "dateLabel": "2026年12月9日",
-    "title": "Bots remember the chat you left open ✨",
-    "highlights": [
-      "This is a small update to [v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300). Switching between bots now brings you back to the chat you were reading, with the cursor ready in its message box, 而不是 jumping to Home Chat every time.",
-      "🤖 **Bots keep your place:** Switch to another bot and back, and Orca reopens the side chat or thread you left open in that bot. This works the same from the Bots sidebar, sidebar search, Up Next badges, 悬停卡片, the Activity Inbox, collapsed bot avatars and Cmd+J.",
-      "**[v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)**"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.301",
-    "href": "/docs/changelog#v1-4-301"
-  },
-  {
-    "tag": "v1.4.300",
-    "date": "2026-12-09",
-    "dateLabel": "2026年12月9日",
-    "title": "One-step browser import, a friendlier Workspace …",
-    "highlights": [
-      "Bring your history, cookies, extensions and saved logins over from another browser in one dialog, review and tidy old workspaces with a cleaner Workspace Cleanup, and keep the Orca phone app connected 当你 switch apps and come back. Plus workers that keep your 已保存权限 setting on paired computers, lighter background workers and a long list of fixes for WSL, terminals, Git and the editor.",
-      "🌐 **Import from your browser in one step:** One \"Import from your browser\" dialog replaces the old cookie-only menus. Pick a 浏览器配置, choose history, cookies, extensions and saved logins, and see a summary with a Retry option if anything fails.",
-      "🧹 **A friendlier Workspace Cleanup:** Preview what a turned-off rule would remove before turning it on, get the same \"Pin and keep\" confirmation 当你 change a project's cleanup setting, and keep your scan and checked boxes 当你 close and reopen Review workspaces. The settings, review dialog and confirmation have a cleaner layout, and workspaces with unreadable activity now say \"Activity unknown\"."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.300",
-    "href": "/docs/changelog#v1-4-300"
   }
 ];
 

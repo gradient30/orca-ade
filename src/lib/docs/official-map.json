@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-11",
+  "capturedAt": "2026-12-12",
   "officialRef": "main",
-  "docsTreeSha": "0e6fd280d9e0bb4ea20c9f77bf4f89f13e02f5c6",
+  "docsTreeSha": "060e2a28c5bdb40c24317a7f559d0a9320620a08",
   "docs": [
     {
       "slug": "activity",
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 27984,
-      "lastSeenSha": "a85266e71abba25f364dafb82fb604ac77f90906",
+      "size": 28357,
+      "lastSeenSha": "96a85f18a9ca33319e5dbcb243c3196b604627b5",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 24472,
-      "lastSeenSha": "55d83a9a22eb6cbc56ab4acec3dc84fecce5f816",
+      "size": 24977,
+      "lastSeenSha": "45932df0dfa8b44894694ae58864bf286ef9bf6c",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 24783,
-      "lastSeenSha": "c752e66bd8d3baaf179a8cae9f48a4fea9248669",
+      "size": 26454,
+      "lastSeenSha": "652c4ac5c7601fafa48d27d9bd45fb30a88f20b3",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 30492,
-      "lastSeenSha": "56fa54e24171c64d8c6fa827fe78583fcc9afc4c",
+      "size": 30785,
+      "lastSeenSha": "aec490927c7cec29e36ff324e00f76fb97d53ac7",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -485,8 +485,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/ssh.mdx",
-      "size": 22689,
-      "lastSeenSha": "c973355e1c68b9f264de18572af183ae568e499e",
+      "size": 22916,
+      "lastSeenSha": "933a7be7d9f55ecf076c987281aebe5e8f343036",
       "translatedAtSha": "1d2fbbca59700146f2f6e61acdac6b11f7a6353a"
     },
     {
@@ -503,8 +503,8 @@
       "section": "terminal",
       "kind": "official",
       "officialPath": "docs/site/content/docs/terminal.mdx",
-      "size": 19366,
-      "lastSeenSha": "2bb62c86b75bed3d53760fc5909c270dc5b71088",
+      "size": 19967,
+      "lastSeenSha": "849a9820f0f19de3cc05a7c317268320595e9480",
       "translatedAtSha": "f76e7a172dc1971830ba7ca704fb4146b50ea130"
     },
     {
@@ -530,8 +530,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/antigravity-accounts.mdx",
-      "size": 2696,
-      "lastSeenSha": "41ca649aefb359de634ae68d0326aba817714580",
+      "size": 3043,
+      "lastSeenSha": "8df2d255943b54d717f2afcf9185edfb69cf794c",
       "translatedAtSha": "050df5077c31e698e131dcaf36533d695fbc3fa8"
     },
     {
@@ -654,6 +654,20 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.307",
+      "publishedAt": "2026-12-12",
+      "lastSeenBodySha": "1f2fe3aa2a8d",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
+      "tag": "v1.4.306",
+      "publishedAt": "2026-12-11",
+      "lastSeenBodySha": "b7fac192ab1d",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.305",
       "publishedAt": "2026-12-11",
       "lastSeenBodySha": "1f74b5055f12",
@@ -728,14 +742,14 @@
       "publishedAt": "2026-12-07",
       "lastSeenBodySha": "04f45a4c2262",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.293",
       "publishedAt": "2026-12-06",
       "lastSeenBodySha": "7b679c1c0921",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.292",
