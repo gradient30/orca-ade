@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.309",
+    "date": "2026-12-13",
+    "dateLabel": "2026年12月13日",
+    "title": "Bigger, easier-to-read phone chat, plus code nav…",
+    "highlights": [
+      "Antigravity now recognizes agy 1.5 sign-ins and shows when chats bill a Gemini API key 而不是 your Google plan. Phone chat is decluttered and better organized, with larger text and a long-press menu for your own messages. Update Orca on your desktop and reopen 手机 app to get it; a few Home screen touches come with the next App Store / Google Play update. The editor now has Go to Definition, Find References and hover info with no setup, plus an optional Vim mode. Orca also starts faster and runs lighter.",
+      "> **Discord connector beta:** we're looking for beta testers. Tag us in the #beta-features channel to join.",
+      "> Don't see GPT-6.3 Astra in Orca's chat? Run `codex update` in your terminal."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.309",
+    "href": "/docs/changelog#v1-4-309"
+  },
+  {
     "tag": "v1.4.308",
     "date": "2026-12-12",
     "dateLabel": "2026年12月12日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.305",
     "href": "/docs/changelog#v1-4-305"
-  },
-  {
-    "tag": "v1.4.304",
-    "date": "2026-12-10",
-    "dateLabel": "2026年12月10日",
-    "title": "Automatic account switching for Codex and Antigr…",
-    "highlights": [
-      "🔀 **Big one from [v1.4.302](https://github.com/stablyai/orca/releases/tag/v1.4.302), earlier today: switch agents in the middle of a chat.** Move a conversation from Claude to Codex, Antigravity or any installed agent and keep going.",
-      "New here: automatic account switching for Codex and Antigravity terminals, a model and effort for every bot, and a default host for 新 worktrees.",
-      "🔄 **Automatic account switching now covers Codex and Antigravity terminals:** Claude terminals already switched accounts on a usage limit since v1.4.302. Now Codex and Antigravity terminals and terminal workers that hit their limit start the switch on their own too: idle ones move to the next account 立即, busy ones move 当ir turn ends, and each picks up where it left off."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.304",
-    "href": "/docs/changelog#v1-4-304"
   }
 ];
 
