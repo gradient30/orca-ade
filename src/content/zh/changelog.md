@@ -8,13 +8,14 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.308](#v1-4-308) | 2026年12月12日 | A cleaner phone chat, MCP Apps 在聊天中 and a better… |
 | [v1.4.307](#v1-4-307) | 2026年12月12日 | A cleaner, easier-to-read phone chat, plus Orca … |
 | [v1.4.306](#v1-4-306) | 2026年12月11日 | New Codex models show up on their own 🔄 |
 | [v1.4.305](#v1-4-305) | 2026年12月11日 | app, predictive typing for remote terminals, and… |
 | [v1.4.304](#v1-4-304) | 2026年12月10日 | Automatic account switching for Codex and Antigr… |
-| [v1.4.302](#v1-4-302) | 2026年12月9日 | Switch agents mid-chat and keep terminals going … |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.302](#v1-4-302) | — | Switch agents mid-chat and keep terminals going … |
 | [v1.4.301](#v1-4-301) | — | Bots remember the chat you left open ✨ |
 | [v1.4.300](#v1-4-300) | — | One-step browser import, a friendlier Workspace … |
 | [v1.4.299](#v1-4-299) | — | Account usage at a glance, WSL project moves and… |
@@ -93,6 +94,47 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.308 A cleaner phone chat, MCP Apps 在聊天中 and a better… {#v1-4-308}
+
+2026年12月12日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.308)
+
+### A cleaner phone chat, MCP Apps 在聊天中 and a better Linux desktop 📱 {#v1-4-308-a-cleaner-phone-chat-mcp-apps-and-a-better-linux-desktop-}
+
+This release brings everything from [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307), which shipped earlier today, plus a Windows title bar fix. The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. MCP Apps open right inside Claude and Codex chats, Orca's browser can bring over a single site's login from another browser, and Orca feels more at home 在 Linux 上 with a system tray and an unread badge on the dock. Plus `/plan` with a prompt, today's spend for API-key logins and easier disk cleanup.
+
+#### New since v1.4.306 {#v1-4-308-new-since-v1-4-306}
+
+- 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed 已配对服务器, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to 手机 app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)
+- 🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64048, #64013, #64639, #64026)
+- 🧩 **MCP Apps 在聊天中:** When Claude or Codex runs a tool that comes with its own app, such as an Excalidraw diagram, the app appears under the tool call and you can use it right there. Apps can send a message into the chat, tell Agent what is happening, save a file and go full screen. (#61171, #61172, #61173, #61174, #61175)
+- 🍪 **Bring a site's login from your browser:** When another browser on your computer has a newer login for the site you are signing in to, a banner under the address bar offers to import just that site and reloads the page. The import dialog lets you pick all sites, the current site or a list of sites, and Settings > Browser or the page's ⋯ menu refreshes the sites you imported. Chrome, Brave and Vivaldi imports also work on current Linux desktops, and the new `orca cookie` commands list sources, import sites and 刷新它们 from the command line. (#64071, #64070, #64068, #64052, #64024, #63406, #64113, #64168, #64273, #64271, #63392)
+- 📝 **`/plan` with a prompt:** Type `/plan` followed by your message to switch the chat to Plan mode and send the message in one step. Codex chats do the same with `/default`. (#63493)
+- 💵 **Today's spend for API-key logins:** Turn on usage tracking in Settings > Stats & Usage and the usage chip shows what today has cost so far for Claude and Codex API-key logins, and for OpenCode without a Go plan. (#62902, #62953)
+- 🧹 **Easier disk cleanup:** The low-disk notice now opens one setup dialog where you review matches, pin workspaces to keep and apply everything at 一次. Apply runs the cleanup 立即 and tells you how much space it freed. When chats from deleted workspaces take up a lot of room, Orca offers to remove them. (#62372, #63426, #62368, #63480, #58174)
+- 🤝 **Answer paired-computer asks from your chat:** When a chat asks a bot on a paired computer, choose Allow 一次, Always allow or Not now right above the composer. (#63830)
+- ✨ **UX polish:** Copy Image in the image viewer's 右键菜单, notebooks up to 128 MB open in the notebook view, Cmd+Shift+V pastes plain text 在聊天中, pasted images upload 在后台 so you can send 立即, worker panes carry a Worker badge, Agent switcher says why switching is unavailable, feedback asks you to update first when a newer version is out, and translations are complete in all 11 languages. (#63464, #63562, #64226, #63446, #63457, #61748, #60545, #63337, #63448, #64085)
+
+#### Recent releases {#v1-4-308-recent-releases}
+
+**[v1.4.306](https://github.com/stablyai/orca/releases/tag/v1.4.306)**
+
+- 🔄 New Codex models show up in the model picker on their own
+- ⏱️ The Codex 模型列表刷新 every 15 minutes 当你 open the picker
+- 🔄 OpenCode model lists refresh 当y get old
+
+**[v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305)**
+
+- ⌨️ Predictive typing for remote terminals on slow SSH and remote hosts
+- 🎬 Notes on video frames in 聊天回复
+- 🦊 GitLab merge requests in 手机 app's PR panel
+
+#### Bug fixes {#v1-4-308-bug-fixes}
+
+- 🪟 **Windows window buttons match the title bar:** The minimize, maximize and close buttons blend into the title bar again, with no solid box over the right sidebar header. On Linux, the window buttons also go back to Orca's own layout for now. (#64648)
+- 🛠️ **Many more from v1.4.307:** Fixes across Linux, Windows and WSL, terminals, chat, agents, bots, 手机 app, the editor and the browser, plus faster background chat saving. See the [v1.4.307 notes](https://github.com/stablyai/orca/releases/tag/v1.4.307) for the full list.
+
+**完整变更对照：** [v1.4.306...v1.4.308](https://github.com/stablyai/orca/compare/v1.4.306...v1.4.308)
 
 ## v1.4.307 A cleaner, easier-to-read phone chat, plus Orca … {#v1-4-307}
 
