@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.310",
+    "date": "2026-12-14",
+    "dateLabel": "2026年12月14日",
+    "title": "Multi-window is here 🪟! Plus Antigravity's new …",
+    "highlights": [
+      "Orca now runs in multiple windows, so you can spread your work across your screens. Also in this release:",
+      "Plus one tidy list for AI provider accounts, instant video previews on your phone, and hundreds of fixes.",
+      "> Windows ARM64 stays on version 1.4.308 in this release."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.310",
+    "href": "/docs/changelog#v1-4-310"
+  },
+  {
     "tag": "v1.4.309",
     "date": "2026-12-13",
     "dateLabel": "2026年12月13日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.306",
     "href": "/docs/changelog#v1-4-306"
-  },
-  {
-    "tag": "v1.4.305",
-    "date": "2026-12-11",
-    "dateLabel": "2026年12月11日",
-    "title": "app, predictive typing for remote terminals, and…",
-    "highlights": [
-      "Orca is faster across chat lists, history and large workspaces, typing in a remote terminal on a slow link can now show up 立即, and 聊天回复 with video take notes on the exact frame you mean. The phone app also gains GitLab merge requests. Plus agents that can run in WSL 在…时 project stays on C:\\, Antigravity upgrades, and many fixes across WSL, bots and the Explorer.",
-      "⌨️ **Predictive typing for remote terminals:** Turn on Remote predictive local echo in Settings > Terminal (Auto or Always) to see what you type 立即 on slow SSH and remote hosts. Set it for every remote host or just the slow ones, and pick how predicted text looks (Underline, Dim or None). It stays off until you turn it on.",
-      "🎬 **Notes on video frames:** Open a video linked in a chat reply, pause on the moment you mean, drop a numbered pin or drag a box, and write what is wrong. Each noted moment goes to Agent as its own picture of that frame, named with its time."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.305",
-    "href": "/docs/changelog#v1-4-305"
   }
 ];
 
