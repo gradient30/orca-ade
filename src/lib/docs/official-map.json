@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-14",
+  "capturedAt": "2026-12-15",
   "officialRef": "main",
-  "docsTreeSha": "01998ccf7d7a4e99e0c6e6d63ed89fb0ca124601",
+  "docsTreeSha": "525c36d8b2c9c8380ad2bc4255a95a4bf78941d1",
   "docs": [
     {
       "slug": "activity",
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 28795,
-      "lastSeenSha": "47f0177ac1cd8461ef77073231907750f1c0144a",
+      "size": 29336,
+      "lastSeenSha": "964c9558e3619344f85ffd795dc069f33dbbe174",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -134,8 +134,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/overview.mdx",
-      "size": 10439,
-      "lastSeenSha": "fedda354720625e0cf41099ac8490b8c7d449d25",
+      "size": 10538,
+      "lastSeenSha": "e7e95184a42e72231979594607aae2ece6d74ce0",
       "translatedAtSha": "5edb40f296299ba354e8cbf8dff65d24be786a6e"
     },
     {
@@ -161,8 +161,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/computer-use.mdx",
-      "size": 12305,
-      "lastSeenSha": "2472bf0eeffb7b1991949e93616fca56a222d645",
+      "size": 12350,
+      "lastSeenSha": "727e1bc644a8777bbf5f74cfa49f66e6637de6c7",
       "translatedAtSha": "f6ff8fdf8c29d6e0527415a635635cf68c1f6560"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 41547,
-      "lastSeenSha": "4bbaf1cb5b5a99a9691b80bbcca516e50bf9996a",
+      "size": 41553,
+      "lastSeenSha": "e651d4a716388058df2ac8f67da3cd14b78687ec",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -197,8 +197,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/skills.mdx",
-      "size": 12705,
-      "lastSeenSha": "c2719ef06119bbbd58c65d6e09405d331a3f582e",
+      "size": 12805,
+      "lastSeenSha": "3d5de75ec098642976ee3732c48196b75b02e18a",
       "translatedAtSha": "30e07bf2fa35872d474b930fd277779a62f2e75f"
     },
     {
@@ -305,8 +305,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/orca-yaml.mdx",
-      "size": 17479,
-      "lastSeenSha": "1f666f2ef8132a528ebac459dcad1617af0719f9",
+      "size": 17656,
+      "lastSeenSha": "6b202722a7b8da041f41093e055ad2d06f0d61da",
       "translatedAtSha": "0cc790121b2f113388c3ceca75967a0899cf784e"
     },
     {
@@ -332,8 +332,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/tabs-panes-splits.mdx",
-      "size": 3368,
-      "lastSeenSha": "c4dfcfefa99b62321f2180046f147554dc8ee3e0",
+      "size": 3735,
+      "lastSeenSha": "9bb9ea32144b4c114b2d0332581737045348198e",
       "translatedAtSha": "b7cb69a531e9debbc5419b90156d7b4fe346d6f0"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 30986,
-      "lastSeenSha": "d7f610f6caa682a23083b831b6ffe0c815e0795c",
+      "size": 30943,
+      "lastSeenSha": "dd7374adaa5dc73133e21cb29e91cb459534883b",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -503,8 +503,8 @@
       "section": "terminal",
       "kind": "official",
       "officialPath": "docs/site/content/docs/terminal.mdx",
-      "size": 19967,
-      "lastSeenSha": "849a9820f0f19de3cc05a7c317268320595e9480",
+      "size": 20209,
+      "lastSeenSha": "2ff73d82891399215ae8055407cf3fad9e2c356b",
       "translatedAtSha": "f76e7a172dc1971830ba7ca704fb4146b50ea130"
     },
     {
@@ -548,8 +548,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/hermes.mdx",
-      "size": 4342,
-      "lastSeenSha": "b0790973df39451e2ff86763297d670f72e3230f",
+      "size": 4747,
+      "lastSeenSha": "2d2d3591cda70db60434091437d7ca6207be6de2",
       "translatedAtSha": "262c42ea71819716fd7c74fd70737b651cc9725c"
     },
     {
@@ -566,8 +566,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/managed-configuration.mdx",
-      "size": 3539,
-      "lastSeenSha": "ecb7a725cd6ef0708217be4e82923cee48c87499",
+      "size": 3669,
+      "lastSeenSha": "a74217b4c720cc42eeada8a78f39f8a5d1e7ac6d",
       "translatedAtSha": null
     },
     {
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 10753,
-      "lastSeenSha": "231f73135e3db826adb5cb6680b67d06a364ee2d",
+      "size": 12107,
+      "lastSeenSha": "2bfc18a1d44ac49da2ba7f294b00c8e2843ba161",
       "translatedAtSha": null
     },
     {
@@ -611,8 +611,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/import.mdx",
-      "size": 4108,
-      "lastSeenSha": "332da893dc5f6460c0ca10544609bca435316522",
+      "size": 4096,
+      "lastSeenSha": "f2075ae5c9f0f6aa7e1b8a82d92b5d1a4e55fced",
       "translatedAtSha": null
     },
     {
@@ -650,13 +650,40 @@
       "size": 14080,
       "lastSeenSha": "b3cf1cb6d0fd68d15a6c2adecd72368260ca1a5c",
       "translatedAtSha": null
+    },
+    {
+      "slug": "plugins/catalogs",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/plugins/catalogs.mdx",
+      "size": 4666,
+      "lastSeenSha": "3cd04d7a3f98d7cd064a06797bbc79d53bfe3e84",
+      "translatedAtSha": null
+    },
+    {
+      "slug": "plugins/overview",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/plugins/overview.mdx",
+      "size": 4817,
+      "lastSeenSha": "4681e48f0cff857ca2b7dd73ca97b21f9afed055",
+      "translatedAtSha": null
+    },
+    {
+      "slug": "plugins/publish",
+      "section": "other",
+      "kind": "official",
+      "officialPath": "docs/site/content/docs/plugins/publish.mdx",
+      "size": 7171,
+      "lastSeenSha": "55fab71b685b504cf5b739190c64d430094bb058",
+      "translatedAtSha": null
     }
   ],
   "releases": [
     {
       "tag": "v1.4.310",
       "publishedAt": "2026-12-14",
-      "lastSeenBodySha": "d5f77fd17e5c",
+      "lastSeenBodySha": "3c9530f7f355",
       "translatedAtBodySha": null,
       "yanked": false
     },
