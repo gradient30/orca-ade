@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.311",
+    "date": "2026-12-15",
+    "dateLabel": "2026年12月15日",
+    "title": "Drag tabs and workspaces into their own windows …",
+    "highlights": [
+      "You can now drag almost anything in Orca out into its own window. Also in this release:",
+      "Plus bots that take your follow-ups 立即, faster chats and app startup, a bots introduction for new users, and hundreds of fixes.",
+      "> Windows ARM64 stays on version 1.4.308 in this release."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.311",
+    "href": "/docs/changelog#v1-4-311"
+  },
+  {
     "tag": "v1.4.310",
     "date": "2026-12-14",
     "dateLabel": "2026年12月14日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.307",
     "href": "/docs/changelog#v1-4-307"
-  },
-  {
-    "tag": "v1.4.306",
-    "date": "2026-12-11",
-    "dateLabel": "2026年12月11日",
-    "title": "New Codex models show up on their own 🔄",
-    "highlights": [
-      "A quick fix on top of [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305). Orca used to take up to 6 hours to show a new model like 6.3-Astra. This version refreshes the model catalog more often, so newly released Codex and OpenCode models appear in the model picker within minutes.",
-      "You don't need this release to use 6.3-Astra. On any version, open Codex in a terminal and pick the model in its model picker; that also refreshes the model list in the chat UI.",
-      "🔄 **New Codex models appear in the model picker:** Orca used to take up to 6 hours to pick up a new model like 6.3-Astra. It now refreshes the Codex model list every 15 minutes 当你 open the picker, so a newly released model shows up without running codex in a terminal or pressing Refresh. (#64564)"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.306",
-    "href": "/docs/changelog#v1-4-306"
   }
 ];
 

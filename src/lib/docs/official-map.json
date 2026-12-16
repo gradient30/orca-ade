@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-15",
+  "capturedAt": "2026-12-16",
   "officialRef": "main",
-  "docsTreeSha": "525c36d8b2c9c8380ad2bc4255a95a4bf78941d1",
+  "docsTreeSha": "83783e26343c6034ed66c808958d692104da431c",
   "docs": [
     {
       "slug": "activity",
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 8257,
-      "lastSeenSha": "ce24528273de0fc516e1f3d6822e5e9e73bf2bbe",
+      "size": 8413,
+      "lastSeenSha": "aef254e4719f10fd68f5a32ba071450c301a949b",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -278,8 +278,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "docs/site/content/docs/install.mdx",
-      "size": 10791,
-      "lastSeenSha": "a65d3fa1dd221345879958e05d5ea4113106ea3c",
+      "size": 10783,
+      "lastSeenSha": "1fbaa5b9e1d10ae8a90fcf9c8e578d2875b0c45b",
       "translatedAtSha": "71e60e3a610e51d03b23a2a7c1f0e62370faf27b"
     },
     {
@@ -449,8 +449,8 @@
       "section": "review",
       "kind": "official",
       "officialPath": "docs/site/content/docs/review/github.mdx",
-      "size": 8613,
-      "lastSeenSha": "7bfaaec4c136ee6e9561a09c5129509145e6c1e9",
+      "size": 8814,
+      "lastSeenSha": "a939198ac210163d617c9ec049ac5456dbceb497",
       "translatedAtSha": "d7f1dca862d8daa6ce9da1de7870a141d556e8cf"
     },
     {
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 12107,
-      "lastSeenSha": "2bfc18a1d44ac49da2ba7f294b00c8e2843ba161",
+      "size": 14252,
+      "lastSeenSha": "5347b69fb0d5f239b21a918766e51538cebe14d6",
       "translatedAtSha": null
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 10608,
-      "lastSeenSha": "3f705fc431246150d64cfd9524cd77c2531bcd9a",
+      "size": 11091,
+      "lastSeenSha": "ce914e34cbba232a855cff3f7183e26f8c776595",
       "translatedAtSha": null
     },
     {
@@ -680,6 +680,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.311",
+      "publishedAt": "2026-12-15",
+      "lastSeenBodySha": "e165a63c023e",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.310",
       "publishedAt": "2026-12-14",
@@ -762,7 +769,7 @@
       "publishedAt": "2026-12-08",
       "lastSeenBodySha": "8bf370fd58ff",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.297",
