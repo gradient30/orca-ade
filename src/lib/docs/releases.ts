@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.312",
+    "date": "2026-12-16",
+    "dateLabel": "2026年12月16日",
+    "title": "Try out the App rail and Activity Center 🧭 if y…",
+    "highlights": [
+      "If you haven't enabled the App rail and Activity Center, try them out in your own workspace before you decide to keep them. Also in this release:",
+      "Plus Linear due dates, easier Antigravity sign-in, chats that keep going on your other saved accounts, a faster start, and many fixes.",
+      "> Windows ARM64 stays on version 1.4.308 in this release."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.312",
+    "href": "/docs/changelog#v1-4-312"
+  },
+  {
     "tag": "v1.4.311",
     "date": "2026-12-15",
     "dateLabel": "2026年12月15日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.308",
     "href": "/docs/changelog#v1-4-308"
-  },
-  {
-    "tag": "v1.4.307",
-    "date": "2026-12-12",
-    "dateLabel": "2026年12月12日",
-    "title": "A cleaner, easier-to-read phone chat, plus Orca …",
-    "highlights": [
-      "The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home 在 Linux 上, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser 当你 reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.",
-      "📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed 已配对服务器, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to 手机 app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)",
-      "🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma, and the window buttons follow the side and layout your desktop uses. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64648, #64048, #64013, #64639, #64026)"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.307",
-    "href": "/docs/changelog#v1-4-307"
   }
 ];
 
