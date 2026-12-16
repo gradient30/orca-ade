@@ -14,7 +14,7 @@ export const RELEASES: ReleaseNote[] = [
     "tag": "v1.4.312",
     "date": "2026-12-16",
     "dateLabel": "2026年12月16日",
-    "title": "Try out the App rail and Activity Center 🧭 if y…",
+    "title": "Meet the App rail and Activity Center 🧭! Plus /…",
     "highlights": [
       "If you haven't enabled the App rail and Activity Center, try them out in your own workspace before you decide to keep them. Also in this release:",
       "Plus Linear due dates, easier Antigravity sign-in, chats that keep going on your other saved accounts, a faster start, and many fixes.",

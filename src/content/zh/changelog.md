@@ -8,7 +8,7 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
-| [v1.4.312](#v1-4-312) | 2026年12月16日 | Try out the App rail and Activity Center 🧭 if y… |
+| [v1.4.312](#v1-4-312) | 2026年12月16日 | Meet the App rail and Activity Center 🧭! Plus /… |
 | [v1.4.311](#v1-4-311) | 2026年12月15日 | Drag tabs and workspaces into their own windows … |
 | [v1.4.310](#v1-4-310) | 2026年12月14日 | Multi-window is here 🪟! Plus Antigravity's new … |
 | [v1.4.309](#v1-4-309) | 2026年12月13日 | Bigger, easier-to-read phone chat, plus code nav… |
@@ -99,11 +99,11 @@
 
 ## 完整中文日志 {#full-notes}
 
-## v1.4.312 Try out the App rail and Activity Center 🧭 if y… {#v1-4-312}
+## v1.4.312 Meet the App rail and Activity Center 🧭! Plus /… {#v1-4-312}
 
 2026年12月16日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.312)
 
-### Try out the App rail and Activity Center 🧭 if you haven't enabled them yet! Plus usage in Claude and Antigravity chats, a new plugin marketplace view and cross-machine folder workspaces {#v1-4-312-try-out-the-app-rail-and-activity-center-if-you-haven-t-enabled-them-yet-plus-usage-in-claude-and-antigravity-chats-a-new-plugin-marketplace-view-and-cross-machine-folder-workspaces}
+### Meet the App rail and Activity Center 🧭! Plus /usage 在聊天中, a plugin marketplace and cross-machine folders {#v1-4-312-meet-the-app-rail-and-activity-center-plus-usage-a-plugin-marketplace-and-cross-machine-folders}
 
 If you haven't enabled the App rail and Activity Center, try them out in your own workspace before you decide to keep them. Also in this release:
 
