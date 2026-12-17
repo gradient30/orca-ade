@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-17",
   "officialRef": "main",
-  "docsTreeSha": "000be877f3ae6af22f5f4eeca182fe5222b84da0",
+  "docsTreeSha": "a57e398850bf1f8b2287e016a2a5d119e3c9b2a9",
   "docs": [
     {
       "slug": "activity",
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 17779,
-      "lastSeenSha": "570b259d54f257fcc54622b2d80f8f552a248a80",
+      "size": 18074,
+      "lastSeenSha": "7e183f2d7a13747e322798f32f1376052d4ae275",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 41971,
-      "lastSeenSha": "e7a5fb3f91bbef254c1f48bca59c092531ffe42b",
+      "size": 42379,
+      "lastSeenSha": "cc2cc0e465266f1359e8fcc095a7d138b49e42cc",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -251,8 +251,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "docs/site/content/docs/first-session.mdx",
-      "size": 3581,
-      "lastSeenSha": "a44578a50406e5b15afd796bae1d66e91c4859e2",
+      "size": 3634,
+      "lastSeenSha": "782ed1042c985529afcd17af6a8e31af63680bb0",
       "translatedAtSha": "d9f9df3cfdf2cfeb5f17e254e9f18c195644a1cc"
     },
     {
@@ -314,8 +314,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/quick-open.mdx",
-      "size": 5377,
-      "lastSeenSha": "8dbe0132b8de3e5ecc395d1498b7cab65bd1d7a5",
+      "size": 5663,
+      "lastSeenSha": "20fdeed00401c69494a2f9a79f2fc74f02247f8e",
       "translatedAtSha": "3db536e10e46774025db4830e351358cf3ba1097"
     },
     {
@@ -341,8 +341,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/worktrees.mdx",
-      "size": 20097,
-      "lastSeenSha": "856ec9fcc87f142157164cf72f9d8fd9ed418e87",
+      "size": 20034,
+      "lastSeenSha": "250806921d9870d748ef51db2be68203c64503f4",
       "translatedAtSha": "039ace59984400b05c45654ca07413c7c85dc66e"
     },
     {
@@ -368,8 +368,8 @@
       "section": "recipes",
       "kind": "official",
       "officialPath": "docs/site/content/docs/recipes/jump-worktrees.mdx",
-      "size": 1050,
-      "lastSeenSha": "aabca0cdb4ac8ff649df2608eba45de6a849df97",
+      "size": 1132,
+      "lastSeenSha": "a6eab0c4fab4406d393d205eec5b767bef9b4282",
       "translatedAtSha": "e6c2559e21843dc1043086b70ab60a24a4094350"
     },
     {
@@ -377,8 +377,8 @@
       "section": "recipes",
       "kind": "official",
       "officialPath": "docs/site/content/docs/recipes/parallel-agents.mdx",
-      "size": 1272,
-      "lastSeenSha": "9a593a61d6f9d70a3175c6f854501d89d1680e49",
+      "size": 1325,
+      "lastSeenSha": "7fbf58b008c043cf5f5a447ff66190b31e929919",
       "translatedAtSha": "311da3d261cb30df8fe57319c7f4a495d442ba83"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 27547,
-      "lastSeenSha": "893569e8371349a2f299c5fb93aa6ad88bad1e34",
+      "size": 27749,
+      "lastSeenSha": "c9fcad4add48e3ac9f9e9fd199aad7115ca07507",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 30943,
-      "lastSeenSha": "dd7374adaa5dc73133e21cb29e91cb459534883b",
+      "size": 31460,
+      "lastSeenSha": "8dbf84da4521969f16dc50fa3c966bf77e453cf0",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -681,6 +681,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.313",
+      "publishedAt": "2026-12-17",
+      "lastSeenBodySha": "9cf58e2db6b2",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.312",
       "publishedAt": "2026-12-16",
       "lastSeenBodySha": "d94dffd2118f",
@@ -762,7 +769,7 @@
       "publishedAt": "2026-12-09",
       "lastSeenBodySha": "ffa572bbade3",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.299",
