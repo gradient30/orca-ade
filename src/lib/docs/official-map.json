@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-16",
+  "capturedAt": "2026-12-17",
   "officialRef": "main",
-  "docsTreeSha": "dae04fdf1b0d0c7563deda67ed6ad6e4e2254245",
+  "docsTreeSha": "000be877f3ae6af22f5f4eeca182fe5222b84da0",
   "docs": [
     {
       "slug": "activity",
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 29336,
-      "lastSeenSha": "964c9558e3619344f85ffd795dc069f33dbbe174",
+      "size": 29406,
+      "lastSeenSha": "b754624c5b74f254a3a3587fc5b5565628337d84",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
