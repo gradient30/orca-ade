@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-17",
+  "capturedAt": "2026-12-18",
   "officialRef": "main",
-  "docsTreeSha": "a57e398850bf1f8b2287e016a2a5d119e3c9b2a9",
+  "docsTreeSha": "2676dfc72b4b465ea2c28ec1e48566ed0e883d5f",
   "docs": [
     {
       "slug": "activity",
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 8413,
-      "lastSeenSha": "aef254e4719f10fd68f5a32ba071450c301a949b",
+      "size": 8648,
+      "lastSeenSha": "b1f4bb83e0c761596ee12cae82fb765cebe9643e",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 18074,
-      "lastSeenSha": "7e183f2d7a13747e322798f32f1376052d4ae275",
+      "size": 18186,
+      "lastSeenSha": "56c9b5eb64e8be16d9b327a726e0665dc403fdf6",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -575,8 +575,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
-      "size": 5853,
-      "lastSeenSha": "30d5270c948926d282b7076c76ef103adc9332e3",
+      "size": 6220,
+      "lastSeenSha": "a30fbf10998ba06ca700831058feebcffb58a053",
       "translatedAtSha": null
     },
     {
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 14252,
-      "lastSeenSha": "5347b69fb0d5f239b21a918766e51538cebe14d6",
+      "size": 15811,
+      "lastSeenSha": "11d21f26cada3e3bedde8c1503aef9f2ee472705",
       "translatedAtSha": null
     },
     {
