@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-18",
   "officialRef": "main",
-  "docsTreeSha": "baa1b5548303d90866ab36fde91fa2e77c255fb7",
+  "docsTreeSha": "8a36036f43fb85dab2bbb5e4496617c5a996d872",
   "docs": [
     {
       "slug": "activity",
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 27749,
-      "lastSeenSha": "c9fcad4add48e3ac9f9e9fd199aad7115ca07507",
+      "size": 27928,
+      "lastSeenSha": "c39796caba00ee2d65f42d712a127634bd57c8b3",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -683,7 +683,7 @@
     {
       "tag": "v1.4.314",
       "publishedAt": "2026-12-18",
-      "lastSeenBodySha": "b2de653b5919",
+      "lastSeenBodySha": "09fd8a8aedcf",
       "translatedAtBodySha": null,
       "yanked": false
     },
