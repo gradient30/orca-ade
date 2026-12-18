@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-18",
   "officialRef": "main",
-  "docsTreeSha": "2676dfc72b4b465ea2c28ec1e48566ed0e883d5f",
+  "docsTreeSha": "baa1b5548303d90866ab36fde91fa2e77c255fb7",
   "docs": [
     {
       "slug": "activity",
@@ -278,8 +278,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "docs/site/content/docs/install.mdx",
-      "size": 10783,
-      "lastSeenSha": "1fbaa5b9e1d10ae8a90fcf9c8e578d2875b0c45b",
+      "size": 10778,
+      "lastSeenSha": "fa75dcc98e4acec8cf3593fea2e1e3011be26edb",
       "translatedAtSha": "71e60e3a610e51d03b23a2a7c1f0e62370faf27b"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 31460,
-      "lastSeenSha": "8dbf84da4521969f16dc50fa3c966bf77e453cf0",
+      "size": 31455,
+      "lastSeenSha": "d97ca76eb7a662ffc654f76bfa98edac465c60c6",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
