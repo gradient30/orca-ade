@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-18",
+  "capturedAt": "2026-12-19",
   "officialRef": "main",
-  "docsTreeSha": "8a36036f43fb85dab2bbb5e4496617c5a996d872",
+  "docsTreeSha": "40d3355487524f8cac87c13e6fed8f6d7ff8da5f",
   "docs": [
     {
       "slug": "activity",
@@ -143,8 +143,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/profiles.mdx",
-      "size": 4662,
-      "lastSeenSha": "4e8bbcb3f00609926a1e8e55f552625eb5a9bd21",
+      "size": 5772,
+      "lastSeenSha": "5e453f35e149502a7ec3e0205ca5ca38ff400431",
       "translatedAtSha": "ad1e7570b2e0c78b55eefc4184387a77b0771973"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 42379,
-      "lastSeenSha": "cc2cc0e465266f1359e8fcc095a7d138b49e42cc",
+      "size": 42807,
+      "lastSeenSha": "cce87708414bcb4c1139792695ce2f8075acf667",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 24977,
-      "lastSeenSha": "45932df0dfa8b44894694ae58864bf286ef9bf6c",
+      "size": 25529,
+      "lastSeenSha": "2f42c59cdb484173172e2fcf2b4a3c3feeb6d073",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 31455,
-      "lastSeenSha": "d97ca76eb7a662ffc654f76bfa98edac465c60c6",
+      "size": 31651,
+      "lastSeenSha": "db09851f252f350fa7f24d92bc1bf232201ef6f7",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
