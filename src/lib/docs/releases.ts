@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.316",
+    "date": "2026-12-20",
+    "dateLabel": "2026年12月20日",
+    "title": "Polished bot folders 📁, dependable WSL reconnec…",
+    "highlights": [
+      "Drag bots between folders and drop them before, after or inside a folder, and sign in to Claude straight from a bot chat. On Windows, Reconnect brings your WSL 宿主 back 一经 it's available. Try the new experimental Threads view 当你 just want a quick conversation from the left sidebar, no project or bot needed. Also in this release:",
+      "Plus: a clearer 源码管理, a prompt-first agent launcher and many fixes.",
+      "🤖 **Bots, Claude and Codex:** Bot folders look more polished, and you can drag bots between folders and drop them before, after or inside a folder, with bots and folders sharing one Manual order. Signing in to Claude from a bot chat starts 立即, deleting a bot finishes quickly, and the **+** menu explains when a group chat needs another bot."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.316",
+    "href": "/docs/changelog#v1-4-316"
+  },
+  {
     "tag": "v1.4.315",
     "date": "2026-12-19",
     "dateLabel": "2026年12月19日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.312",
     "href": "/docs/changelog#v1-4-312"
-  },
-  {
-    "tag": "v1.4.311",
-    "date": "2026-12-15",
-    "dateLabel": "2026年12月15日",
-    "title": "Drag tabs and workspaces into their own windows …",
-    "highlights": [
-      "You can now drag almost anything in Orca out into its own window. Also in this release:",
-      "Plus bots that take your follow-ups 立即, faster chats and app startup, a bots introduction for new users, and hundreds of fixes.",
-      "> Windows ARM64 stays on version 1.4.308 in this release."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.311",
-    "href": "/docs/changelog#v1-4-311"
   }
 ];
 
