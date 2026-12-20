@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-19",
+  "capturedAt": "2026-12-20",
   "officialRef": "main",
-  "docsTreeSha": "40d3355487524f8cac87c13e6fed8f6d7ff8da5f",
+  "docsTreeSha": "ee99b1d4528b6ddf266e519f9d22ad64674c62ab",
   "docs": [
     {
       "slug": "activity",
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 29406,
-      "lastSeenSha": "b754624c5b74f254a3a3587fc5b5565628337d84",
+      "size": 29439,
+      "lastSeenSha": "838aa2089a65ec2088c283cc27c5a5ba13f6f334",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -215,8 +215,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/file-explorer.mdx",
-      "size": 3835,
-      "lastSeenSha": "44b93ff8565c22f1027d795bee070e1096b31fa3",
+      "size": 3955,
+      "lastSeenSha": "707b70399bac4153c374a047f42737701ffb6a5a",
       "translatedAtSha": "170711513b3529e0e0c3797a3afda5bd0cf88c87"
     },
     {
@@ -242,8 +242,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/viewers.mdx",
-      "size": 5805,
-      "lastSeenSha": "2f11d749a653d3de9767c188fb18c3fc3e1de985",
+      "size": 6081,
+      "lastSeenSha": "d0a0cf2e36938dade27375a0dbe5f4248df47e8d",
       "translatedAtSha": "6d55ca37a3eb3de2a67b4b680c49deec56c88750"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 25529,
-      "lastSeenSha": "2f42c59cdb484173172e2fcf2b4a3c3feeb6d073",
+      "size": 26404,
+      "lastSeenSha": "28e8b0500ed3c02b16f0edaac44624ddd0a1dbeb",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 11091,
-      "lastSeenSha": "ce914e34cbba232a855cff3f7183e26f8c776595",
+      "size": 11627,
+      "lastSeenSha": "373e8f01724d79ab732cb141b930ef4addff86a3",
       "translatedAtSha": null
     },
     {
