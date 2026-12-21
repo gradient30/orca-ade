@@ -8,13 +8,14 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.317](#v1-4-317) | 2026年12月21日 | Answer your bots right from Items 💬, plus Check… |
 | [v1.4.316](#v1-4-316) | 2026年12月20日 | Polished bot folders 📁, dependable WSL reconnec… |
 | [v1.4.315](#v1-4-315) | 2026年12月19日 | Meet Bot Folders 📁! Plus video notes you can se… |
 | [v1.4.314](#v1-4-314) | 2026年12月18日 | Spin up workspaces up to 22x faster ⚡! Plus back… |
 | [v1.4.313](#v1-4-313) | 2026年12月17日 | Files from your bots, right in Telegram, Feishu/… |
-| [v1.4.312](#v1-4-312) | 2026年12月16日 | Meet the App rail and Activity Center 🧭! Plus /… |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.312](#v1-4-312) | — | Meet the App rail and Activity Center 🧭! Plus /… |
 | [v1.4.311](#v1-4-311) | — | Drag tabs and workspaces into their own windows … |
 | [v1.4.310](#v1-4-310) | — | Multi-window is here 🪟! Plus Antigravity's new … |
 | [v1.4.309](#v1-4-309) | — | Bigger, easier-to-read phone chat, plus code nav… |
@@ -102,6 +103,564 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.317 Answer your bots right from Items 💬, plus Check… {#v1-4-317}
+
+2026年12月21日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.317)
+
+### Answer your bots right from Items 💬, plus Checks for Bitbucket, Azure DevOps and Gitea {#v1-4-317-answer-your-bots-right-from-items-plus-checks-for-bitbucket-azure-devops-and-gitea}
+
+Hover a **Needs you** item in the Items panel to answer your bot right in its card, and press Cmd+F / Ctrl+F to search your items. Also in this release:
+
+- See Bitbucket, Azure DevOps and Gitea pull requests in the Checks tab
+- Stopped WSL 发行版s stay asleep until you open a project or press Refresh
+- The 聊天历史 rail is easier to scroll, search and jump back from
+
+Plus: Codex Sign in again, a Mistral Vibe budget meter, Feishu/Lark through your own gateway and many fixes.
+
+#### New in this release {#v1-4-317-new-in-this-release}
+
+- 🤖 **Bots and Items:** Hover a **Needs you** item to answer right in its card, hover any other item to preview its description, and press Cmd+F / Ctrl+F to search the Items panel. Rename a bot's tool from its Connectors page, and press Backspace to remove a "Replying to" tag.
+- 🔀 **GitHub and 源码管理:** The Checks tab shows Bitbucket, Azure DevOps and Gitea pull requests you create in Orca, a rejected push shows the server's reason, and a paused cherry-pick or revert shows as in progress. New branches publish to your only remote, even 当它 isn't named origin.
+- 🐧 **WSL:** A WSL 发行版 you've stopped stays asleep while Orca checks Git, Tasks, GitHub and GitLab 在后台. Opening the project, Refresh or Retry starts it 当你 need it.
+- 🔎 **Chat history rail:** The marks at the right edge of a chat are easier to use. Scroll through earlier prompts with the wheel or arrow keys, search in the same preview and jump straight to a message. Short messages take less room, and hovering the selected card shows how long ago you sent it.
+- 🧵 **Threads and workspace:** **New thread** in the experimental Threads view opens the chat in the main tab strip; the Threads UI is still early, so we'd love your feedback. Files you open sit beside a focused agent chat, and folder links 在聊天中 open in the Files panel.
+- 🔑 **Agent sign-in and usage:** A signed-out Codex account shows **Sign in again** in **Settings → AI Provider Accounts**, and your chats pick up the new sign-in 立即; Antigravity 账户 load as signed out when `agy` leaves an empty sign-in. Mistral Vibe now has a usage meter in the 状态栏 and accounts, and Claude chats show Fable usage limits on their own.
+- 📱 **Phone:** Model choices stay readable in the picker, review notes are marked stale 当 diff changes, the reviewer sheet offers Retry, and your phone terminal keeps its size when a preview opens on the desktop. These arrive over the air with this update. Home also gets an **Activity** tab with its unread count, with Usage one tap away in **More**. **That Home change needs a mobile app update and is not delivered over the air; updating Orca on your computer is not enough.** The Android APK (https://orca.dev/download/android) has it 立即, while App Store and Google Play updates wait on Apple and Google review and may take 1-2 days.
+
+#### Recent releases {#v1-4-317-recent-releases}
+
+**[v1.4.316](https://github.com/stablyai/orca/releases/tag/v1.4.316)**
+
+- 📁 Polished bot folders with drag and drop
+- 🐧 Reconnect brings your WSL 宿主 back 一经 it's available
+- 🧵 An experimental Threads view for quick conversations from 侧栏
+
+**[v1.4.315](https://github.com/stablyai/orca/releases/tag/v1.4.315)**
+
+- 📁 Organize bots and group chats into folders
+- 🎬 Mark up a paused video and send your notes straight to your agent
+- 📨 Send all your 排队消息 at 一次, even while your agent works
+
+#### Bug fixes {#v1-4-317-bug-fixes}
+
+- 🤖 **Agents and chats:** Reopened long chats load quickly, the model and effort picker stays steady while a change applies, Codex replies that finish while you are away appear 当你 return, restored Codex subagent replies stay with their retry, a Codex steer with other settings waits in the queue, emoji stay whole when typed while /plan sends, ACP plan cards show as checklists, the reply before a /goal check-in stays visible, tool output 在聊天中 drops terminal color codes, unreadable images show "Preview unavailable", and completed Codex and compatible-agent turns stay in Activity. Plus OpenCode subagents stop cleanly, qoder-cn launches by its alias, OMP reads MCP configs saved with a BOM, Kiro reports its hook status, Windows agent CLIs stay discoverable with a long PATH, Stats & Usage counts compressed Codex sessions, and the Claude share card counts cached tokens.
+- ✈️ **Bots and connectors:** Group chats reopen on your last thread, local project 聊天回复 go to the bot that asked, bot permission changes reach group sessions, long bot descriptions show a short preview, item text folds only 当re's more to show, Discord sign-in status shows in bot settings, Telegram and Feishu/Lark appear in linked places, and Google account details fit narrow Bots settings. Feishu/Lark progress cards show one live status line and can connect through your own gateway, and open Slack question cards stay current.
+- 🔀 **Source control, editor and files:** Rerun workflows show the selected job's steps and logs, review notes lock while saving, new PRs start with a fresh draft, .gitignore suggestions skip already ignored folders, GitHub Projects number fields keep decimals and refill assignee and label slots, and replies put an @mention on its own line before Markdown blocks. Markdown #top and non-ASCII footnote links work, paths with $ stay out of math, bare URLs end before CJK text, the rich editor keeps spaced *, _ and ~ and leaves names like README.md as text, CSV selection resets on reload, file tree range selection covers compact folders, tab titles keep dots, and Open in editor understands ~/ paths.
+- 🖥️ **Terminals and remote hosts:** Link previews stay open while you hold modifiers, Nim, Python tracemalloc and Windows `\\?\` paths are clickable, later IME commits arrive as typed, zsh keeps a root ZDOTDIR, paired clients copy with OSC 52, the new-tab menu stays open when a paired terminal is ready, Orca Web follows terminal restarts, and SSH setup moves on from stalled downloads. WSL projects get clearer offline, Remove and Convert options.
+- 🗂️ **Tasks and integrations:** GitLab recognizes rate limits and sign-out and shows todo errors, automations accept weekday ranges ending in Sunday, keep your project choice and hold Run Now while a run starts, and the Tasks filter keeps text with a colon.
+- 🌍 **Built-in browser:** Type addresses like devbox:3000 to open them, links keep their referrer, a restored secondary window keeps its server tabs, and Orca keeps running when an extension stops.
+- 🧩 **Plugins:** The marketplace loads even when preview images are slow, and a plugin's own shortcut takes priority.
+- 🎙️ **Dictation:** Japanese and Chinese "heard as" phrases match the longest phrase first.
+- 🌐 **Translations:** Durations follow your 界面语言, and Korean, Japanese, Simplified and Traditional Chinese read more naturally.
+- 📱 **Phone (over the air):** Checklists and nested lists in notes keep their layout, the mic hides Agent stop button while you dictate, drafts retry 当 page hides, review note notices persist across tabs, 源码管理 and Tasks wake 已停止的 WSL 发行版 当你 tap, and sleeping recipe workspaces are listed. **With the mobile app update:** Home settles smoothly 当你 return on iOS, 聊天标签s switch 立即, Feed's Active follows computers that are connected, and host badges are translated.
+- 🛠️ **Many more:** Toast and notice close buttons sit in the top-right corner, Activity cards show read and unread at a glance, 侧栏 fills a wider left column and stays draggable, folded bots stay folded while you cycle workspaces, the pet stays below the title bar, locked worktrees stay out of reclaimable storage, `orca 工作区清理 rules` turns cleanup rules on and off from the CLI, and fixes across MCP, automations, session history and the CLI.
+
+### 本版本改动 {#v1-4-317-changed}
+
+- 性能（sidebar）：stop redrawing static stale review icons（[@nwparker](https://github.com/nwparker)，[#74762](https://github.com/stablyai/orca/pull/74762)）
+- 修复（cli）：print --environment local in worker-start --on timeout recovery hint（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74633](https://github.com/stablyai/orca/pull/74633)）
+- 修复（hosted-review）：keep stale base-branch rows unselectable while a search is pending（[@Pr1p](https://github.com/Pr1p)，[#74650](https://github.com/stablyai/orca/pull/74650)）
+- 修复（orchestration）：warn on held replies and arm the stranded-mail bounce（[@nwparker](https://github.com/nwparker)，[#74761](https://github.com/stablyai/orca/pull/74761)）
+- 新增（runtime）：prefer bundled Bun AOT runtime in CLI launchers and relocate Windows AOT daemons（[@nwparker](https://github.com/nwparker)，[#74755](https://github.com/stablyai/orca/pull/74755)）
+- 修复（wsl）：convert drive projects past other-host siblings, and name local ones that split（[@nwparker](https://github.com/nwparker)，[#74670](https://github.com/stablyai/orca/pull/74670)）
+- Refine Threads sidebar ordering, chat close behavior and history recovery（[@AmethystLiang](https://github.com/AmethystLiang)，[#74764](https://github.com/stablyai/orca/pull/74764)）
+- Fix terminal preview URL filtering and keyboard access（[@nwparker](https://github.com/nwparker)，[#74763](https://github.com/stablyai/orca/pull/74763)）
+- 修复（pet）：keep the pet below the title bar and window controls（[@Pr1p](https://github.com/Pr1p)，[#74678](https://github.com/stablyai/orca/pull/74678)）
+- 修复（setup）：restore desktop approval for changed workspace commands（[@nwparker](https://github.com/nwparker)，[#74413](https://github.com/stablyai/orca/pull/74413)）
+- 修复（projects）：restore folder setup re-runs and the Git option, and make cross-host folder links retryable（[@AmethystLiang](https://github.com/AmethystLiang)，[#71131](https://github.com/stablyai/orca/pull/71131)）
+- 修复（runtime）：treat OpenCode native titles as live-agent proof for opencode2 PTYs（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74667](https://github.com/stablyai/orca/pull/74667)）
+- 修复（mcp）：wait for the previous shared MCP process exit before restarting（[@Pr1p](https://github.com/Pr1p)，[#74637](https://github.com/stablyai/orca/pull/74637)）
+- 性能（terminal）：reuse known GitHub routes on link hover（[@AmethystLiang](https://github.com/AmethystLiang)，[#74781](https://github.com/stablyai/orca/pull/74781)）
+- 修复（codex）：use approval_policy=on-request in read-only app-server probes（[@dordieux](https://github.com/dordieux)，[#74733](https://github.com/stablyai/orca/pull/74733)）
+- Allow bots and folders to share a manual sidebar order（[@AmethystLiang](https://github.com/AmethystLiang)，[#74777](https://github.com/stablyai/orca/pull/74777)）
+- Keep settings confirmations and form errors inline across Orca（[@nwparker](https://github.com/nwparker)，[#74735](https://github.com/stablyai/orca/pull/74735)）
+- 修复（bots）：name open peer questions/handoffs in side-chat handover notices（[@Jackzigen](https://github.com/Jackzigen)，[#74518](https://github.com/stablyai/orca/pull/74518)）
+- 性能（ci）：keep only verified Windows launcher outputs in the shared cache（[@nwparker](https://github.com/nwparker)，[#74795](https://github.com/stablyai/orca/pull/74795)）
+- 修复（native-chat）：keep an emoji whole when typed while /plan is still sending（[@yohangwak](https://github.com/yohangwak)，[#74714](https://github.com/stablyai/orca/pull/74714)）
+- 性能（mobile）：release finished web animations while views stay mounted（[@nwparker](https://github.com/nwparker)，[#74803](https://github.com/stablyai/orca/pull/74803)）
+- 新增（runtime）：wire Bun AOT staged rollout, failure circuit breaker, bundled binary resolver, and policy publisher（[@nwparker](https://github.com/nwparker)，[#74801](https://github.com/stablyai/orca/pull/74801)）
+- 修复（review）：lock review note composers while a save is in flight（[@moolmin](https://github.com/moolmin)，[#74728](https://github.com/stablyai/orca/pull/74728)）
+- 修复（ai-vault）：follow Codex folder changes on resume（[@nwparker](https://github.com/nwparker)，[#74804](https://github.com/stablyai/orca/pull/74804)）
+- 性能（ci）：overlap package and WSL checkout with dependency setup（[@nwparker](https://github.com/nwparker)，[#74802](https://github.com/stablyai/orca/pull/74802)）
+- 修复（github）：show the selected job's steps and logs after a workflow rerun（[@Pr1p](https://github.com/Pr1p)，[#74718](https://github.com/stablyai/orca/pull/74718)）
+- 性能（renderer）：release canceled background animations during long dialogs（[@nwparker](https://github.com/nwparker)，[#74822](https://github.com/stablyai/orca/pull/74822)）
+- 修复（mobile）：stop a still-dialing computer holding Feed's Active（[@nwparker](https://github.com/nwparker)，[#74800](https://github.com/stablyai/orca/pull/74800)）
+- 修复（terminal）：keep 链接预览 open while holding modifiers（[@nwparker](https://github.com/nwparker)，[#74827](https://github.com/stablyai/orca/pull/74827)）
+- Show Sign in again on signed-out Codex accounts in Settings（[@nwparker](https://github.com/nwparker)，[#74830](https://github.com/stablyai/orca/pull/74830)）
+- 修复（wsl）：git username enrichment never boots a stopped runtime distro (E9)（[@nwparker](https://github.com/nwparker)，[#74679](https://github.com/stablyai/orca/pull/74679)）
+- 修复（bots）：keep the Google account email visible in narrow Bots settings（[@AmethystLiang](https://github.com/AmethystLiang)，[#71137](https://github.com/stablyai/orca/pull/71137)）
+- 修复（plugins）：only strip JS comments inside HTML <script> bodies during host-call validation（[@yohangwak](https://github.com/yohangwak)，[#74690](https://github.com/stablyai/orca/pull/74690)）
+- 修复（bots）：detect text direction in the new folder name field（[@AmethystLiang](https://github.com/AmethystLiang)，[#74673](https://github.com/stablyai/orca/pull/74673)）
+- 修复（projects）：check the destination folder before pinning the source of a folder link（[@AmethystLiang](https://github.com/AmethystLiang)，[#74796](https://github.com/stablyai/orca/pull/74796)）
+- 修复（i18n）：fix Korean mistranslations in cookie import, workspace/host lib（[@yohangwak](https://github.com/yohangwak)，[#74720](https://github.com/stablyai/orca/pull/74720)）
+- 性能（ci）：overlap Windows addon preparation and server template assembly（[@nwparker](https://github.com/nwparker)，[#74825](https://github.com/stablyai/orca/pull/74825)）
+- 修复（i18n）：fix Korean mistranslations in stats panes and feature tips（[@yohangwak](https://github.com/yohangwak)，[#74723](https://github.com/stablyai/orca/pull/74723)）
+- 修复（i18n）：fix Korean mistranslations in tab bar, mobile pairing, and activity（[@yohangwak](https://github.com/yohangwak)，[#74725](https://github.com/stablyai/orca/pull/74725)）
+- 修复（runtime）：remove the empty Bun CLI probe root after channel pruning（[@nwparker](https://github.com/nwparker)，[#74848](https://github.com/stablyai/orca/pull/74848)）
+- 新增（packaging）：bundle Bun AOT orca-runtime inside desktop installers（[@nwparker](https://github.com/nwparker)，[#74837](https://github.com/stablyai/orca/pull/74837)）
+- 性能（chat）：release the thumbnail canvas after WebP encoding（[@nwparker](https://github.com/nwparker)，[#74851](https://github.com/stablyai/orca/pull/74851)）
+- 修复（i18n）：fix Korean mistranslations in agent workflows, CLI updates, and settings metadata（[@yohangwak](https://github.com/yohangwak)，[#74727](https://github.com/stablyai/orca/pull/74727)）
+- 修复（activity）：make read and unread Activity cards easier to tell apart by @orca-remote-automation[bot]（[#74844](https://github.com/stablyai/orca/pull/74844)）
+- 性能（mobile）：release closed sheets while preserving reload protection（[@nwparker](https://github.com/nwparker)，[#74857](https://github.com/stablyai/orca/pull/74857)）
+- 性能（editor）：index viewport token types by language（[@nwparker](https://github.com/nwparker)，[#74869](https://github.com/stablyai/orca/pull/74869)）
+- 性能（terminal）：skip console error detection on ineligible streams（[@nwparker](https://github.com/nwparker)，[#74877](https://github.com/stablyai/orca/pull/74877)）
+- 性能（ci）：overlap Intel Mac server checkout with dependency setup（[@nwparker](https://github.com/nwparker)，[#74867](https://github.com/stablyai/orca/pull/74867)）
+- 修复（cli）：keep flags and the target plugin in plugin approval rerun commands（[@yohangwak](https://github.com/yohangwak)，[#74743](https://github.com/stablyai/orca/pull/74743)）
+- Show missing AI cleanup requirements inline in Voice settings（[@nwparker](https://github.com/nwparker)，[#74832](https://github.com/stablyai/orca/pull/74832)）
+- 性能（terminal）：release app state after pane initialization（[@nwparker](https://github.com/nwparker)，[#74879](https://github.com/stablyai/orca/pull/74879)）
+- 测试（ci）：finish warm-up memory processing before editing bot files（[@nwparker](https://github.com/nwparker)，[#74880](https://github.com/stablyai/orca/pull/74880)）
+- 修复（claude）：give proxied usage GETs the regular 10s API timeout（[@XiangyuDev](https://github.com/XiangyuDev)，[#74749](https://github.com/stablyai/orca/pull/74749)）
+- 性能（threads）：look up bot and group homes 而不是 scanning them for each row（[@AmethystLiang](https://github.com/AmethystLiang)，[#74854](https://github.com/stablyai/orca/pull/74854)）
+- 修复（wsl）：pre-check Git against the project's runtime distro, not only the path（[@nwparker](https://github.com/nwparker)，[#74702](https://github.com/stablyai/orca/pull/74702)）
+- 修复（ssh）：abort stalled remote Node curl downloads on half-open proxies（[@decent-yu](https://github.com/decent-yu)，[#74705](https://github.com/stablyai/orca/pull/74705)）
+- 修复（native-chat）：keep a typed-answer question card whole in a short pane by @orca-remote-automation[bot]（[#74887](https://github.com/stablyai/orca/pull/74887)）
+- 性能（agent-launch）：read launch state 每…一次 store write during agent discovery（[@AmethystLiang](https://github.com/AmethystLiang)，[#74845](https://github.com/stablyai/orca/pull/74845)）
+- 修复（bots）：wrap long Google account button labels in narrow Bots settings（[@AmethystLiang](https://github.com/AmethystLiang)，[#74855](https://github.com/stablyai/orca/pull/74855)）
+- 修复（source-control）：run Force Push without a confirmation dialog by @orca-remote-automation[bot]（[#74585](https://github.com/stablyai/orca/pull/74585)）
+- 修复（ci）：make the shared chat retry cadence test deterministic（[@nwparker](https://github.com/nwparker)，[#74892](https://github.com/stablyai/orca/pull/74892)）
+- 性能（ci）：cut desktop install time and overlap Windows 与 Linux runtime builds（[@nwparker](https://github.com/nwparker)，[#74894](https://github.com/stablyai/orca/pull/74894)）
+- 修复（external-editors）：expand ~/ launcher paths before spawning Open in editors（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#74769](https://github.com/stablyai/orca/pull/74769)）
+- 修复（native-chat）：don't report failed Claude/Codex turns as completed in agent read（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#74774](https://github.com/stablyai/orca/pull/74774)）
+- 修复（i18n）：drop the web-only shared-settings check from language selection（[@AmethystLiang](https://github.com/AmethystLiang)，[#74192](https://github.com/stablyai/orca/pull/74192)）
+- 新增（runtime）：serve Bun AOT rollout policy from raw.githubusercontent.com and remove policy release tags（[@nwparker](https://github.com/nwparker)，[#74896](https://github.com/stablyai/orca/pull/74896)）
+- 性能（ci）：cache native runtime files and skip duplicate Mac development builds（[@nwparker](https://github.com/nwparker)，[#74902](https://github.com/stablyai/orca/pull/74902)）
+- 修复（plugins）：reject CLI plugin updates whose source now has a different plugin id（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#74776](https://github.com/stablyai/orca/pull/74776)）
+- 修复（notifications）：honor the none sound for bot owner notices 在 Windows 上 与 Linux（[@Bensonbenyi](https://github.com/Bensonbenyi)，[#74793](https://github.com/stablyai/orca/pull/74793)）
+- 性能（ci）：overlap Linux AppImage startup and shutdown checks（[@nwparker](https://github.com/nwparker)，[#74915](https://github.com/stablyai/orca/pull/74915)）
+- 修复（automations）：keep the user's later project choice when Add project finishes（[@Pr1p](https://github.com/Pr1p)，[#74797](https://github.com/stablyai/orca/pull/74797)）
+- 回退：修复（wsl）： git username enrichment never boots a stopped runtime distro (E9) (#74679)（[@brennanb2025](https://github.com/brennanb2025)，[#74913](https://github.com/stablyai/orca/pull/74913)）
+- 修复（wsl）：keep unasked provider reads 避免启动已停止的 WSL 发行版时（[@nwparker](https://github.com/nwparker)，[#74737](https://github.com/stablyai/orca/pull/74737)）
+- 性能（ci）：limit development release ref checks to the required Git history（[@nwparker](https://github.com/nwparker)，[#74919](https://github.com/stablyai/orca/pull/74919)）
+- Make bot folder hover clearer and remove the grab cursor and tooltip（[@AmethystLiang](https://github.com/AmethystLiang)，[#74921](https://github.com/stablyai/orca/pull/74921)）
+- 修复（sidebar）：make the workspace list fill a titlebar-widened left column（[@nwparker](https://github.com/nwparker)，[#74923](https://github.com/stablyai/orca/pull/74923)）
+- 性能（terminal）：reduce scrollback memory by sharing formatting arrays（[@nwparker](https://github.com/nwparker)，[#74910](https://github.com/stablyai/orca/pull/74910)）
+- Avoid copying the renderer store during scoped agent discovery（[@AmethystLiang](https://github.com/AmethystLiang)，[#74933](https://github.com/stablyai/orca/pull/74933)）
+- 修复（hosted-review）：keep the previous draft out of new PRs after a workspace switch（[@Pr1p](https://github.com/Pr1p)，[#74807](https://github.com/stablyai/orca/pull/74807)）
+- 性能（ci）：warm Windows hook test dependencies and trim the package cache（[@nwparker](https://github.com/nwparker)，[#74926](https://github.com/stablyai/orca/pull/74926)）
+- Show Activity fourth 默认 在移动端 and move Usage to More（[@AmethystLiang](https://github.com/AmethystLiang)，[#74956](https://github.com/stablyai/orca/pull/74956)）
+- 修复（bots）：cancel pending skill syncs when a bot is removed（[@nwparker](https://github.com/nwparker)，[#74906](https://github.com/stablyai/orca/pull/74906)）
+- 修复（bots）：move the group-needs-two hint into a tooltip on the + menu by @orca-remote-automation[bot]（[#74925](https://github.com/stablyai/orca/pull/74925)）
+- 性能（ci）：cache native Rust dependencies and share test builds（[@nwparker](https://github.com/nwparker)，[#74945](https://github.com/stablyai/orca/pull/74945)）
+- 修复（codex）：keep restored subagent replies with the retry that 启动它们的（[@Pr1p](https://github.com/Pr1p)，[#74815](https://github.com/stablyai/orca/pull/74815)）
+- 修复（files）：打开的聊天 folder links in the Files panel（[@AmethystLiang](https://github.com/AmethystLiang)，[#74874](https://github.com/stablyai/orca/pull/74874)）
+- 修复（agent-hooks）：refresh stale managed hook scripts when status hooks are off（[@nwparker](https://github.com/nwparker)，[#74974](https://github.com/stablyai/orca/pull/74974)）
+- 测试：wait for a new paired-server session after reconnecting（[@nwparker](https://github.com/nwparker)，[#74978](https://github.com/stablyai/orca/pull/74978)）
+- 性能（ci）：reuse main Rust helpers for Windows development builds（[@nwparker](https://github.com/nwparker)，[#74972](https://github.com/stablyai/orca/pull/74972)）
+- 性能（ci）：reuse a single bounded transform archive across PR shards（[@nwparker](https://github.com/nwparker)，[#74970](https://github.com/stablyai/orca/pull/74970)）
+- 修复（mobile）：show Home bots as one list with your desktop folders（[@AmethystLiang](https://github.com/AmethystLiang)，[#74895](https://github.com/stablyai/orca/pull/74895)）
+- 修复（wsl）：keep unasked terminal restores 避免启动已停止的 WSL 发行版时（[@nwparker](https://github.com/nwparker)，[#74751](https://github.com/stablyai/orca/pull/74751)）
+- 修复（ci）：isolate concurrent Windows cache action downloads（[@nwparker](https://github.com/nwparker)，[#74983](https://github.com/stablyai/orca/pull/74983)）
+- 修复（wsl）：recheck status when reconnect joins a failing probe（[@AmethystLiang](https://github.com/AmethystLiang)，[#74982](https://github.com/stablyai/orca/pull/74982)）
+- 修复（mcp）：mark local agent terminals stale when relayed MCP servers change（[@Pr1p](https://github.com/Pr1p)，[#74549](https://github.com/stablyai/orca/pull/74549)）
+- 修复（wsl）：treat a pane restored from the launch session as a passive start（[@nwparker](https://github.com/nwparker)，[#74850](https://github.com/stablyai/orca/pull/74850)）
+- 修复（test）：isolate updater sockets from staged handover checks（[@nwparker](https://github.com/nwparker)，[#74992](https://github.com/stablyai/orca/pull/74992)）
+- 修复（plugins）：load the marketplace when preview images time out（[@Pr1p](https://github.com/Pr1p)，[#74784](https://github.com/stablyai/orca/pull/74784)）
+- 性能（ci）：prepare server JavaScript during native and mobile setup（[@nwparker](https://github.com/nwparker)，[#74990](https://github.com/stablyai/orca/pull/74990)）
+- 性能（ci）：start the PR matrix sooner on Ubuntu ARM（[@nwparker](https://github.com/nwparker)，[#74999](https://github.com/stablyai/orca/pull/74999)）
+- 修复（wsl）：git username enrichment never boots a stopped runtime distro (re-land)（[@nwparker](https://github.com/nwparker)，[#74935](https://github.com/stablyai/orca/pull/74935)）
+- 性能（runtime）：eliminate Bun AOT policy startup I/O when disabled and sync refresh reads (STA-31298)（[@nwparker](https://github.com/nwparker)，[#74991](https://github.com/stablyai/orca/pull/74991)）
+- 性能（ci）：defer full server checkout until import tracing（[@nwparker](https://github.com/nwparker)，[#75001](https://github.com/stablyai/orca/pull/75001)）
+- 修复（chat）：keep model and effort steady while a picker change applies（[@AmethystLiang](https://github.com/AmethystLiang)，[#74989](https://github.com/stablyai/orca/pull/74989)）
+- 修复（tab-bar）：keep 侧栏 header draggable while tabs are scrolled（[@kiendle](https://github.com/kiendle)，[#74903](https://github.com/stablyai/orca/pull/74903)）
+- 修复（ci）：follow the original watchdog stall through recovery（[@nwparker](https://github.com/nwparker)，[#75004](https://github.com/stablyai/orca/pull/75004)）
+- 修复（claude-hooks）：ignore late turn ends from a superseded Claude prompt or /clear session（[@Pr1p](https://github.com/Pr1p)，[#74782](https://github.com/stablyai/orca/pull/74782)）
+- 新增（mobile）：show desktop folder icons and colours on Home bots（[@AmethystLiang](https://github.com/AmethystLiang)，[#74984](https://github.com/stablyai/orca/pull/74984)）
+- 修复（web）：show Waiting bot items as Waiting in Orca Web（[@moolmin](https://github.com/moolmin)，[#74920](https://github.com/stablyai/orca/pull/74920)）
+- 性能（search）：refresh stale FTS estimates in the Bun AOT scanner（[@nwparker](https://github.com/nwparker)，[#74988](https://github.com/stablyai/orca/pull/74988)）
+- 性能（ci）：keep the bot panel out of shared fixture imports（[@nwparker](https://github.com/nwparker)，[#75015](https://github.com/stablyai/orca/pull/75015)）
+- 修复（i18n）：add 30 missing Simplified Chinese translations（[@lhui](https://github.com/lhui)，[#74932](https://github.com/stablyai/orca/pull/74932)）
+- 修复（editor）：open files beside a focused agent chat or room（[@yo-goto](https://github.com/yo-goto)，[#74928](https://github.com/stablyai/orca/pull/74928)）
+- 修复（mobile-relay）：clear too-large servers' held rows, gate the capability, cap retries（[@AmethystLiang](https://github.com/AmethystLiang)，[#64438](https://github.com/stablyai/orca/pull/64438)）
+- 修复（ci）：fetch pinned release helpers explicitly before checkout（[@nwparker](https://github.com/nwparker)，[#75028](https://github.com/stablyai/orca/pull/75028)）
+- 修复（source-control）：show a paused cherry-pick or revert sequence as in progress（[@RickyYii](https://github.com/RickyYii)，[#74951](https://github.com/stablyai/orca/pull/74951)）
+- 修复（wsl）：let an offline project with a same-id host twin show offline and convert（[@nwparker](https://github.com/nwparker)，[#74823](https://github.com/stablyai/orca/pull/74823)）
+- 性能（ci）：overlap Azure twin Windows setup with release inputs（[@nwparker](https://github.com/nwparker)，[#75037](https://github.com/stablyai/orca/pull/75037)）
+- 修复（emulator）：prefer available and booted iOS simulators when resolving by name（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74964](https://github.com/stablyai/orca/pull/74964)）
+- 性能（ci）：start long server artifact tests first（[@nwparker](https://github.com/nwparker)，[#75044](https://github.com/stablyai/orca/pull/75044)）
+- 修复（codex）：bridge compressed .jsonl.zst system rollouts into the managed Codex home（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74836](https://github.com/stablyai/orca/pull/74836)）
+- 性能（ci）：rebalance unit shards using shared transform timings（[@nwparker](https://github.com/nwparker)，[#75042](https://github.com/stablyai/orca/pull/75042)）
+- 修复（codex）：restore replies completed while Orca was away（[@Pr1p](https://github.com/Pr1p)，[#74843](https://github.com/stablyai/orca/pull/74843)）
+- 修复（native-chat）：show "Preview unavailable" when a viewed image can no longer be read（[@Jackzigen](https://github.com/Jackzigen)，[#74866](https://github.com/stablyai/orca/pull/74866)）
+- 修复（wsl）：probe the distro home through /bin/sh（[@nwparker](https://github.com/nwparker)，[#74876](https://github.com/stablyai/orca/pull/74876)）
+- 测试：measure work and yields in the history catch-up performance contract（[@nwparker](https://github.com/nwparker)，[#75063](https://github.com/stablyai/orca/pull/75063)）
+- 性能（ci）：overlap checkout with setup in four more PR workflows（[@nwparker](https://github.com/nwparker)，[#75055](https://github.com/stablyai/orca/pull/75055)）
+- 性能（ci）：overlap PR E2E checkout and layout setup（[@nwparker](https://github.com/nwparker)，[#75077](https://github.com/stablyai/orca/pull/75077)）
+- 修复（source-control）：show the server's reason when a push 被拒绝（[@RickyYii](https://github.com/RickyYii)，[#74944](https://github.com/stablyai/orca/pull/74944)）
+- 性能（ci）：batch Cloud history inputs and trim the build checkout（[@nwparker](https://github.com/nwparker)，[#75090](https://github.com/stablyai/orca/pull/75090)）
+- 性能（ci）：trim first checkout and overlap preflight and mobile installs（[@nwparker](https://github.com/nwparker)，[#75093](https://github.com/stablyai/orca/pull/75093)）
+- 性能（ci）：reuse Vitest transforms within each Windows performance job（[@nwparker](https://github.com/nwparker)，[#75094](https://github.com/stablyai/orca/pull/75094)）
+- 修复（mobile）：keep a checklist with plain items in one list when a phone note saves（[@RickyYii](https://github.com/RickyYii)，[#74942](https://github.com/stablyai/orca/pull/74942)）
+- 性能（ci）：overlap native smoke setup and independent desktop builds（[@nwparker](https://github.com/nwparker)，[#75098](https://github.com/stablyai/orca/pull/75098)）
+- 修复（codex-usage）：include compressed .jsonl.zst rollouts in Stats & Usage（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74908](https://github.com/stablyai/orca/pull/74908)）
+- 性能（ci）：warm common transforms when imported test policy changes（[@nwparker](https://github.com/nwparker)，[#75102](https://github.com/stablyai/orca/pull/75102)）
+- 性能（ci）：trim Pi and computer benchmark source transfers（[@nwparker](https://github.com/nwparker)，[#75111](https://github.com/stablyai/orca/pull/75111)）
+- 修复（browser）：keep Orca running when an extension worker stops with native ports open（[@Pr1p](https://github.com/Pr1p)，[#75031](https://github.com/stablyai/orca/pull/75031)）
+- 测试（acp）：wait for the earlier run’s folder removal（[@nwparker](https://github.com/nwparker)，[#75120](https://github.com/stablyai/orca/pull/75120)）
+- 修复（markdown-preview）：scroll to the top for #top links and follow non-ASCII footnote links（[@RickyYii](https://github.com/RickyYii)，[#74947](https://github.com/stablyai/orca/pull/74947)）
+- 修复（shell）：preserve a root ZDOTDIR across zsh startup（[@Jamesrobertsonldn](https://github.com/Jamesrobertsonldn)，[#75008](https://github.com/stablyai/orca/pull/75008)）
+- 性能（ci）：shorten mobile fingerprint and dependency checkout on PRs（[@nwparker](https://github.com/nwparker)，[#75121](https://github.com/stablyai/orca/pull/75121)）
+- 修复（bots）：list Telegram and Feishu/Lark connectors in bot roster linked places（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74997](https://github.com/stablyai/orca/pull/74997)）
+- 修复（terminal-links）：open Nim stack trace and instantiation locations at their line（[@vaibhavdabas16](https://github.com/vaibhavdabas16)，[#74995](https://github.com/stablyai/orca/pull/74995)）
+- 修复（plugins）：resolve extensionless relative imports with dots in basenames（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#75013](https://github.com/stablyai/orca/pull/75013)）
+- 性能（test）：load the session runtime only for host fixtures（[@nwparker](https://github.com/nwparker)，[#75131](https://github.com/stablyai/orca/pull/75131)）
+- 修复（i18n）：localize desktop settings and mobile crash tests in seven languages（[@AmethystLiang](https://github.com/AmethystLiang)，[#75134](https://github.com/stablyai/orca/pull/75134)）
+- 性能（ci）：overlap server artifact preparation 与 Linux container checks（[@nwparker](https://github.com/nwparker)，[#75133](https://github.com/stablyai/orca/pull/75133)）
+- 性能（ci）：prepare Mac release builds during the JavaScript build（[@nwparker](https://github.com/nwparker)，[#75118](https://github.com/stablyai/orca/pull/75118)）
+- 修复（test）：wait for the CLI updater in the mobile compatibility check（[@nwparker](https://github.com/nwparker)，[#75142](https://github.com/stablyai/orca/pull/75142)）
+- 性能（ci）：save the Windows fallback cache during installer approval（[@nwparker](https://github.com/nwparker)，[#75140](https://github.com/stablyai/orca/pull/75140)）
+- 性能（ci）：reuse exact Windows downloads and isolate architecture fallbacks（[@nwparker](https://github.com/nwparker)，[#75146](https://github.com/stablyai/orca/pull/75146)）
+- 修复（codex）：backfill compressed .jsonl.zst rollouts into the system Codex home（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#74853](https://github.com/stablyai/orca/pull/74853)）
+- 性能（ci）：reuse the initial Mac helper cache key during cleanup（[@nwparker](https://github.com/nwparker)，[#75152](https://github.com/stablyai/orca/pull/75152)）
+- 修复（mobile）：keep long model choices readable in the picker（[@nwparker](https://github.com/nwparker)，[#75161](https://github.com/stablyai/orca/pull/75161)）
+- 性能（ci）：skip IDE indexing when building Mac provider tests（[@nwparker](https://github.com/nwparker)，[#75163](https://github.com/stablyai/orca/pull/75163)）
+- 修复（automations）：keep Run Now disabled in list menus while a row's request is pending（[@Pr1p](https://github.com/Pr1p)，[#75017](https://github.com/stablyai/orca/pull/75017)）
+- 性能（ci）：build the Mac owner-loss benchmark inputs together（[@nwparker](https://github.com/nwparker)，[#75173](https://github.com/stablyai/orca/pull/75173)）
+- 性能（ci）：build Windows process-table addons during mobile export（[@nwparker](https://github.com/nwparker)，[#75174](https://github.com/stablyai/orca/pull/75174)）
+- 修复（web）：advertise bot item activity, persistent needs-you, and skill install v2 capabilities（[@og-response](https://github.com/og-response)，[#75062](https://github.com/stablyai/orca/pull/75062)）
+- 性能（ci）：prepare Node headers during Mac runtime builds（[@nwparker](https://github.com/nwparker)，[#75179](https://github.com/stablyai/orca/pull/75179)）
+- 修复（google）：stop a repeated Connect Google from looping on the import answer（[@nwparker](https://github.com/nwparker)，[#75138](https://github.com/stablyai/orca/pull/75138)）
+- 修复（plugins）：refuse a changed local plugin folder before publishing it（[@kuldeeprajput-dev](https://github.com/kuldeeprajput-dev)，[#75033](https://github.com/stablyai/orca/pull/75033)）
+- 修复（claude）：resume a transcript written before the first turn committed a handle（[@fawaikuangtuzhangfei](https://github.com/fawaikuangtuzhangfei)，[#74931](https://github.com/stablyai/orca/pull/74931)）
+- 修复（file-explorer）：range-select across every compact folder segment in tree order（[@kuldeeprajput-dev](https://github.com/kuldeeprajput-dev)，[#75039](https://github.com/stablyai/orca/pull/75039)）
+- 修复（orcad）：reject Node builds that truncate SQLite replay keys（[@nwparker](https://github.com/nwparker)，[#75192](https://github.com/stablyai/orca/pull/75192)）
+- 修复（orchestration）：hold an ask's unanswered notice until the coordinator turn that read it（[@sajdakabir](https://github.com/sajdakabir)，[#74977](https://github.com/stablyai/orca/pull/74977)）
+- 性能（ci）：speed up private app copies for packaged CLI checks（[@nwparker](https://github.com/nwparker)，[#75204](https://github.com/stablyai/orca/pull/75204)）
+- 文档（development）：note that macOS builds need full Xcode for universal Swift helpers（[@TeFuirnever](https://github.com/TeFuirnever)，[#75143](https://github.com/stablyai/orca/pull/75143)）
+- 修复（kiro）：report standalone V3 hooks path, presence, and missing script in status（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#75127](https://github.com/stablyai/orca/pull/75127)）
+- 修复（agent-completion）：dedupe Pi-compatible title and hook completion identities（[@Pr1p](https://github.com/Pr1p)，[#75150](https://github.com/stablyai/orca/pull/75150)）
+- 修复（github）：save decimal values in GitHub Projects number fields（[@Pr1p](https://github.com/Pr1p)，[#75145](https://github.com/stablyai/orca/pull/75145)）
+- 性能（ci）：prefetch hourly Linux artifacts during Mac manifest checks（[@nwparker](https://github.com/nwparker)，[#75229](https://github.com/stablyai/orca/pull/75229)）
+- 修复（automations）：accept named cron weekday ranges ending in Sunday（[@MARKST-47](https://github.com/MARKST-47)，[#75167](https://github.com/stablyai/orca/pull/75167)）
+- 修复（terminal-links）：open Python tracemalloc lineno frames at their line（[@vaibhavdabas16](https://github.com/vaibhavdabas16)，[#75196](https://github.com/stablyai/orca/pull/75196)）
+- 性能（ci）：use more unit shards when PRs skip desktop packaging（[@nwparker](https://github.com/nwparker)，[#75249](https://github.com/stablyai/orca/pull/75249)）
+- 修复（chat）：avoid scanning the whole journal for each turn（[@nwparker](https://github.com/nwparker)，[#75248](https://github.com/stablyai/orca/pull/75248)）
+- 修复（markdown）：keep file links and paths with $ route parameters out of inline math（[@Pr1p](https://github.com/Pr1p)，[#75122](https://github.com/stablyai/orca/pull/75122)）
+- 修复（layout）：sync main-recorded closed terminal tabs to desktop windows so released workers are not resumed（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#74976](https://github.com/stablyai/orca/pull/74976)）
+- 修复（mcp-skills）：skip unauthenticated probes for Claude OAuth MCP servers and cache 401/403（[@yhdhaidong](https://github.com/yhdhaidong)，[#75197](https://github.com/stablyai/orca/pull/75197)）
+- 修复（cli）：accept orca_session_id: and copied 聊天标签 IDs 在聊天中 rename --session（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#75158](https://github.com/stablyai/orca/pull/75158)）
+- 修复（bots）：hold comment Send 在…时 open item's host is offline（[@Deiced](https://github.com/Deiced)，[#75159](https://github.com/stablyai/orca/pull/75159)）
+- CI：stop sibling unit shards 一次 one PR shard fails by @orca-remote-automation[bot]（[#72918](https://github.com/stablyai/orca/pull/72918)）
+- 测试（acp）：run 1000 relay orderings 默认 so x86 CI finishes in time by @orca-remote-automation[bot]（[#72925](https://github.com/stablyai/orca/pull/72925)）
+- 修复（bots）：deliver local project 聊天回复 to the bot group member that asked（[@nwparker](https://github.com/nwparker)，[#75274](https://github.com/stablyai/orca/pull/75274)）
+- 性能（ci）：keep 40 unit shards when fork PRs lack runner settings（[@nwparker](https://github.com/nwparker)，[#75276](https://github.com/stablyai/orca/pull/75276)）
+- 修复（plugins）：prefix all-digit frame keys so plugin webview URLs parse in Chromium（[@nwparker](https://github.com/nwparker)，[#75280](https://github.com/stablyai/orca/pull/75280)）
+- 修复（editor）：keep spaced asterisks, underscores and tildes as typed in the rich editor（[@Arnobrizwan](https://github.com/Arnobrizwan)，[#75246](https://github.com/stablyai/orca/pull/75246)）
+- 修复（mobile）：hide agent stop beside the mic during chat dictation（[@ai-zen-future](https://github.com/ai-zen-future)，[#75262](https://github.com/stablyai/orca/pull/75262)）
+- 新增（lark）：support optional API and WS endpoint base URL overrides（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75295](https://github.com/stablyai/orca/pull/75295)）
+- 修复（terminal）：deliver later IME commits after a keypress-only commit（[@Pr1p](https://github.com/Pr1p)，[#75240](https://github.com/stablyai/orca/pull/75240)）
+- 修复（qoder-cn）：resolve qoderclicn to the qodercn alias on terminal launch（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#75114](https://github.com/stablyai/orca/pull/75114)）
+- 修复（bots）：release pending composer focus before sidebar test teardown（[@nwparker](https://github.com/nwparker)，[#75337](https://github.com/stablyai/orca/pull/75337)）
+- 修复（opencode）：settle stop acknowledgments for OpenCode subagents（[@nwparker](https://github.com/nwparker)，[#75334](https://github.com/stablyai/orca/pull/75334)）
+- 修复（ci）：clean up composer focus listeners on the original document（[@nwparker](https://github.com/nwparker)，[#75338](https://github.com/stablyai/orca/pull/75338)）
+- 修复（mobile）：mark unstaged review notes stale 当 diff content changes（[@kuldeeprajput-dev](https://github.com/kuldeeprajput-dev)，[#75136](https://github.com/stablyai/orca/pull/75136)）
+- 修复（ci）：restore mobile RPC change reports after browser fixture edits（[@nwparker](https://github.com/nwparker)，[#75343](https://github.com/stablyai/orca/pull/75343)）
+- 修复（i18n）：scope Korean "New" override and keep reviewed labels in catalog repair（[@KING-1-dev](https://github.com/KING-1-dev)，[#75286](https://github.com/stablyai/orca/pull/75286)）
+- 性能（ci）：run mobile test typechecks alongside Vitest on a separate ARM runner（[@nwparker](https://github.com/nwparker)，[#75345](https://github.com/stablyai/orca/pull/75345)）
+- 修复（ci）：isolate the startup test that installs process-wide usage callbacks（[@nwparker](https://github.com/nwparker)，[#75349](https://github.com/stablyai/orca/pull/75349)）
+- Fix backend-mode settings and quit deadlocks and send explicit backend stop（[@brennanb2025](https://github.com/brennanb2025)，[#74522](https://github.com/stablyai/orca/pull/74522)）
+- 修复（native-chat）：block continue-in-chat on active worker terminals（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#73421](https://github.com/stablyai/orca/pull/73421)）
+- 修复（codex）：recycle stale app-servers after notSignedIn（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#73441](https://github.com/stablyai/orca/pull/73441)）
+- 修复（remote）：keep the new-tab menu open when a paired terminal becomes ready（[@nwparker](https://github.com/nwparker)，[#75353](https://github.com/stablyai/orca/pull/75353)）
+- 修复（accounts）：hide Linked accounts while this host has bots off（[@Jackzigen](https://github.com/Jackzigen)，[#75260](https://github.com/stablyai/orca/pull/75260)）
+- 修复（editor）：link only GFM autolinks 边输入边 so file names like README.md stay text（[@Arnobrizwan](https://github.com/Arnobrizwan)，[#75245](https://github.com/stablyai/orca/pull/75245)）
+- 修复（lark）：simplify progress card to single live status line and inline plan（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75301](https://github.com/stablyai/orca/pull/75301)）
+- 修复（source-control）：keep PR generation from tearing down when eligibility is missing（[@nwparker](https://github.com/nwparker)，[#75358](https://github.com/stablyai/orca/pull/75358)）
+- 修复（bots）：route owner standing rules to SOUL.md 而不是 MEMORY.md（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75355](https://github.com/stablyai/orca/pull/75355)）
+- 修复（i18n）：show chat, tool and Stats durations 按界面语言（[@holychann](https://github.com/holychann)，[#75292](https://github.com/stablyai/orca/pull/75292)）
+- 修复（source-control）：stop suggesting already ignored folders that have tracked children（[@dancvv](https://github.com/dancvv)，[#75328](https://github.com/stablyai/orca/pull/75328)）
+- 修复（csv）：clear stale grid selection 当 file is reloaded with new content（[@kuldeeprajput-dev](https://github.com/kuldeeprajput-dev)，[#75332](https://github.com/stablyai/orca/pull/75332)）
+- 性能（chat）：avoid per-node allocations when finding math in Markdown（[@nwparker](https://github.com/nwparker)，[#75378](https://github.com/stablyai/orca/pull/75378)）
+- 性能（terminal）：skip copies of completed output without possible URLs（[@nwparker](https://github.com/nwparker)，[#75379](https://github.com/stablyai/orca/pull/75379)）
+- 新增（bots）：allow editing tools from Connectors（[@BrOrlandi](https://github.com/BrOrlandi)，[#70663](https://github.com/stablyai/orca/pull/70663)）
+- 性能（renderer）：narrow the active dialog lookup during pointer recovery（[@nwparker](https://github.com/nwparker)，[#75376](https://github.com/stablyai/orca/pull/75376)）
+- 修复（browser）：read backslash-escaped quotes in orca exec commands（[@vaibhavdabas16](https://github.com/vaibhavdabas16)，[#75304](https://github.com/stablyai/orca/pull/75304)）
+- 修复（wsl）：opening the new-workspace dialog never starts a stopped distro（[@nwparker](https://github.com/nwparker)，[#74900](https://github.com/stablyai/orca/pull/74900)）
+- 修复（lark）：retry a rejected live card update（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75380](https://github.com/stablyai/orca/pull/75380)）
+- 修复（items）：keep item thread pinned to bottom when windowed clamped rows remount（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75385](https://github.com/stablyai/orca/pull/75385)）
+- 修复（git）：publish new branches to the sole remote 当它 isn't origin（[@nwparker](https://github.com/nwparker)，[#75392](https://github.com/stablyai/orca/pull/75392)）
+- 修复（i18n）：add missing zh-Hant strings for Bun AOT, terminal link clicks, secret providers and the mobile crash test（[@Minidoracat](https://github.com/Minidoracat)，[#75089](https://github.com/stablyai/orca/pull/75089)）
+- 文档：balance the README hero framing and slim 手机 frame（[@AmethystLiang](https://github.com/AmethystLiang)，[#75393](https://github.com/stablyai/orca/pull/75393)）
+- 修复（chat）：keep a Codex steer with other settings queued 而不是 drawing it as sent（[@ihusay](https://github.com/ihusay)，[#75250](https://github.com/stablyai/orca/pull/75250)）
+- 修复（bots）：scope BotGroupChat Reply mention to the group's host bots（[@MARKST-47](https://github.com/MARKST-47)，[#75375](https://github.com/stablyai/orca/pull/75375)）
+- 测试（wsl）：exercise the passive home read on retired-name collision keys（[@nwparker](https://github.com/nwparker)，[#75396](https://github.com/stablyai/orca/pull/75396)）
+- 修复（wsl）：keep startup and scheduled background jobs 避免启动已停止的 WSL 发行版时（[@nwparker](https://github.com/nwparker)，[#74744](https://github.com/stablyai/orca/pull/74744)）
+- 修复（imessage）：send approval prompts as plain text without markdown fences（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#75105](https://github.com/stablyai/orca/pull/75105)）
+- 修复（web）：let Orca Web viewers follow host terminal pane respawns（[@og-response](https://github.com/og-response)，[#75083](https://github.com/stablyai/orca/pull/75083)）
+- 性能（speech）：cache repeated dictation word matches（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75407](https://github.com/stablyai/orca/pull/75407)）
+- 修复（wsl）：cleanup lists only workspaces a stopped distro alone holds（[@nwparker](https://github.com/nwparker)，[#75408](https://github.com/stablyai/orca/pull/75408)）
+- 修复（bots）：send only changed chat and work lists in Bot Home（[@jianify](https://github.com/jianify)，[#72057](https://github.com/stablyai/orca/pull/72057)）
+- 修复（cli）：show the last reported platform for 已配对服务器 in host list（[@nwparker](https://github.com/nwparker)，[#75405](https://github.com/stablyai/orca/pull/75405)）
+- 文档：show seven bots and voice input 在手机上 in the README hero（[@AmethystLiang](https://github.com/AmethystLiang)，[#75400](https://github.com/stablyai/orca/pull/75400)）
+- 修复（bots）：remove item number and chat title from item header meta line（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75399](https://github.com/stablyai/orca/pull/75399)）
+- 修复（mobile）：retry failed drafts 当 page hides（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75421](https://github.com/stablyai/orca/pull/75421)）
+- 修复（opencode-usage）：keep mixed-location sessions in Orca scope（[@xiaoyuCR7](https://github.com/xiaoyuCR7)，[#75052](https://github.com/stablyai/orca/pull/75052)）
+- 修复（session-tabs）：ignore hidden detached activeGroupId on implicit chat opens（[@nwparker](https://github.com/nwparker)，[#75427](https://github.com/stablyai/orca/pull/75427)）
+- 修复（wsl）：match offline bridge projects across \\wsl$ and \\wsl.localhost（[@nwparker](https://github.com/nwparker)，[#75435](https://github.com/stablyai/orca/pull/75435)）
+- 修复（clipboard）：enable OSC 52 forwarding on host-local terminals when paired 远程客户端 exist（[@nwparker](https://github.com/nwparker)，[#75434](https://github.com/stablyai/orca/pull/75434)）
+- 修复（wsl）：gate runtime RPC provider reads on 已停止的 WSL 发行版（[@nwparker](https://github.com/nwparker)，[#74799](https://github.com/stablyai/orca/pull/74799)）
+- Keep completed Codex terminal turns in Activity after a queued resume（[@AmethystLiang](https://github.com/AmethystLiang)，[#74998](https://github.com/stablyai/orca/pull/74998)）
+- 修复（bots）：show the full device name in narrow access summaries（[@AmethystLiang](https://github.com/AmethystLiang)，[#75336](https://github.com/stablyai/orca/pull/75336)）
+- 修复（wsl）：tell the editor an offline project's watch is paused（[@nwparker](https://github.com/nwparker)，[#75442](https://github.com/stablyai/orca/pull/75442)）
+- Reuse Windows agent discovery context across workspace selections（[@AmethystLiang](https://github.com/AmethystLiang)，[#75456](https://github.com/stablyai/orca/pull/75456)）
+- 修复（mobile）：keep a paragraph after a nested list inside its list item（[@RickyYii](https://github.com/RickyYii)，[#74949](https://github.com/stablyai/orca/pull/74949)）
+- 修复（bots）：wire host execution state into BotGroupSessionReader model catalog（[@nwparker](https://github.com/nwparker)，[#75457](https://github.com/stablyai/orca/pull/75457)）
+- 修复（terminal-config-import）：ignore already cleared color overrides in import preview（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#74465](https://github.com/stablyai/orca/pull/74465)）
+- 修复（settings）：report failed saves in project trust, fork sync and shared-path controls（[@Pr1p](https://github.com/Pr1p)，[#75389](https://github.com/stablyai/orca/pull/75389)）
+- 修复（docs）：link angle-bracket Markdown destinations in Docs appends（[@Pr1p](https://github.com/Pr1p)，[#73299](https://github.com/stablyai/orca/pull/73299)）
+- 修复（mobile-relay）：list sleeping recipe workspaces 在移动端（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#73621](https://github.com/stablyai/orca/pull/73621)）
+- 修复（i18n）：fix Japanese mistranslations and broken grammar in Automations and Bots（[@yohangwak](https://github.com/yohangwak)，[#75464](https://github.com/stablyai/orca/pull/75464)）
+- 修复（i18n）：fix Japanese mistranslations in Right Sidebar（[@yohangwak](https://github.com/yohangwak)，[#75462](https://github.com/stablyai/orca/pull/75462)）
+- 修复（i18n）：fix Japanese mistranslations in PR, Task, GitHub Projects, and Linear（[@yohangwak](https://github.com/yohangwak)，[#75460](https://github.com/stablyai/orca/pull/75460)）
+- 修复（agent-launch）：remove the + file picker from the launch prompt（[@AmethystLiang](https://github.com/AmethystLiang)，[#75450](https://github.com/stablyai/orca/pull/75450)）
+- 修复（mobile）：show late webhook secret copy failure toast（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75471](https://github.com/stablyai/orca/pull/75471)）
+- Browse and search 聊天历史 with a cursor-anchored message wheel（[@nwparker](https://github.com/nwparker)，[#75474](https://github.com/stablyai/orca/pull/75474)）
+- 修复（plugins）：blank HTML style bodies during host-call validation（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75472](https://github.com/stablyai/orca/pull/75472)）
+- 修复（ai-vault）：fall back to cached title when transcript read fails（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75476](https://github.com/stablyai/orca/pull/75476)）
+- 修复（antigravity）：skip Windows daemon verification when refreshing scripts with status hooks disabled（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75478](https://github.com/stablyai/orca/pull/75478)）
+- 修复（native-chat）：place media viewer notes panel beside fitted image by @orca-remote-automation[bot]（[#75481](https://github.com/stablyai/orca/pull/75481)）
+- 文档：refresh guide pages — v1.4.315 → v1.4.316（[@AmethystLiang](https://github.com/AmethystLiang)，[#75487](https://github.com/stablyai/orca/pull/75487)）
+- 修复（mobile）：keep review-note announcement across tab switches（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75480](https://github.com/stablyai/orca/pull/75480)）
+- 修复（plugins）：resolve trailing-slash imports only as directory indexes（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75482](https://github.com/stablyai/orca/pull/75482)）
+- 性能（mcp-skills）：index Claude OAuth MCP identities per refresh（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75494](https://github.com/stablyai/orca/pull/75494)）
+- 修复（macos）：fall back to system TCC.db for Full Disk Access probe and add browse EPERM diagnostics（[@nwparker](https://github.com/nwparker)，[#75493](https://github.com/stablyai/orca/pull/75493)）
+- 修复（wsl）：GitLab lists, todos and pickers never start a stopped distro unless the user acts（[@nwparker](https://github.com/nwparker)，[#74954](https://github.com/stablyai/orca/pull/74954)）
+- 修复（wsl）：refuse offline bridge Git before the read-environment probe runs wsl.exe（[@nwparker](https://github.com/nwparker)，[#75490](https://github.com/stablyai/orca/pull/75490)）
+- 修复（plugins）：drop missing catalog images on preview fetch timeout（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75499](https://github.com/stablyai/orca/pull/75499)）
+- 修复（wsl）：refuse safe-auto fork sync on a stopped distro 而不是 starting it（[@nwparker](https://github.com/nwparker)，[#75496](https://github.com/stablyai/orca/pull/75496)）
+- 性能（codex）：cache shared lease relay view across streaming deltas（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75477](https://github.com/stablyai/orca/pull/75477)）
+- 性能（kiro）：build install status in memory 而不是 rechecking disk（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75507](https://github.com/stablyai/orca/pull/75507)）
+- 修复（terminal）：keep 链接预览 open across xterm redraws（[@nwparker](https://github.com/nwparker)，[#75511](https://github.com/stablyai/orca/pull/75511)）
+- 修复（claude）：limit WSL UNC fresh-launch transcript probes to cwd buckets（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75509](https://github.com/stablyai/orca/pull/75509)）
+- 性能（codex）：diff managed session dirs async in bridge pass（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75505](https://github.com/stablyai/orca/pull/75505)）
+- 修复（server-updates）：stop offering server updates that have no server build（[@brennanb2025](https://github.com/brennanb2025)，[#73429](https://github.com/stablyai/orca/pull/73429)）
+- 修复（browser）：reject unclosed quotes in raw exec commands（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75514](https://github.com/stablyai/orca/pull/75514)）
+- 修复（mobile）：wake 已停止的 WSL 发行版 when opening PR check details（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75516](https://github.com/stablyai/orca/pull/75516)）
+- 回退「修复（macos）：fall back to system TCC.db for Full Disk Access probe and add browse EPERM diagnostics (#75493)」（[@nwparker](https://github.com/nwparker)，[#75517](https://github.com/stablyai/orca/pull/75517)）
+- 修复（codex）：preserve running background commands on same-account retry after sign-out（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75515](https://github.com/stablyai/orca/pull/75515)）
+- 新增（items）：interactive hover-card quick answers and description previews（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75440](https://github.com/stablyai/orca/pull/75440)）
+- 文档（cli）：explain how to check for rate-limited requests on a stuck page（[@AmethystLiang](https://github.com/AmethystLiang)，[#75513](https://github.com/stablyai/orca/pull/75513)）
+- 修复（mobile）：do not cache refused or failed origin slug lookups in workspace drawer（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75522](https://github.com/stablyai/orca/pull/75522)）
+- 修复（browser）：preserve HTTP referrer when opening links in Orca tabs（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75521](https://github.com/stablyai/orca/pull/75521)）
+- 修复（wsl）：refuse offline bridge fetch and pull before the fetch-head lock reads the project（[@nwparker](https://github.com/nwparker)，[#75512](https://github.com/stablyai/orca/pull/75512)）
+- 修复（mobile）：calm Home on iOS resume and switch known 聊天标签s immediately（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#73597](https://github.com/stablyai/orca/pull/73597)）
+- 修复（mobile）：pass wakeWslDistro on Tasks Retry and Refresh（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75518](https://github.com/stablyai/orca/pull/75518)）
+- 修复（wsl）：GitHub PR file contents and label/assignee lists never start a stopped distro unless the user acts（[@nwparker](https://github.com/nwparker)，[#74967](https://github.com/stablyai/orca/pull/74967)）
+- 修复（minimax）：stop splitting quoted storage-export cookies at embedded equals signs（[@yohangwak](https://github.com/yohangwak)，[#75439](https://github.com/stablyai/orca/pull/75439)）
+- 修复（markdown）：end bare URLs before CJK prose（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75428](https://github.com/stablyai/orca/pull/75428)）
+- 修复（source-control）：append an effective .gitignore rule when a negation re-includes 文件夹（[@Pr1p](https://github.com/Pr1p)，[#75325](https://github.com/stablyai/orca/pull/75325)）
+- 修复（wsl）：a paired client's git.status never boots a stopped distro（[@nwparker](https://github.com/nwparker)，[#75447](https://github.com/stablyai/orca/pull/75447)）
+- 修复（codex）：require specific command invocation match before reusing sign-in terminal（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75526](https://github.com/stablyai/orca/pull/75526)）
+- 新增（connector）：refresh open Slack question cards and send close metadata（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75503](https://github.com/stablyai/orca/pull/75503)）
+- 新增（usage）：show Mistral Vibe monthly budget in the 状态栏 and accounts（[@Amoralchik](https://github.com/Amoralchik)，[#47180](https://github.com/stablyai/orca/pull/47180)）
+- 修复（wsl）：gate GitHub item details reads on a stopped distro（[@nwparker](https://github.com/nwparker)，[#74973](https://github.com/stablyai/orca/pull/74973)）
+- 修复（bots）：keep folder dialog layout frozen while saving（[@brennanb2025](https://github.com/brennanb2025)，[#75437](https://github.com/stablyai/orca/pull/75437)）
+- 修复（wsl）：GitHub Tasks wakes a one-repo list only on the user's act（[@nwparker](https://github.com/nwparker)，[#74993](https://github.com/stablyai/orca/pull/74993)）
+- 修复（e2e）：retain the Electron process before a restart can quit（[@nwparker](https://github.com/nwparker)，[#75557](https://github.com/stablyai/orca/pull/75557)）
+- 修复（wsl）：gate GitHub item reads on a stopped distro（[@nwparker](https://github.com/nwparker)，[#74979](https://github.com/stablyai/orca/pull/74979)）
+- 修复（browser）：keep server tabs when restoring a secondary window（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75414](https://github.com/stablyai/orca/pull/75414)）
+- 修复（bots）：restore the last thread when reopening a group（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75426](https://github.com/stablyai/orca/pull/75426)）
+- 修复（mobile）：mark 源码管理's user-act Git reads as WSL wakes（[@nwparker](https://github.com/nwparker)，[#75467](https://github.com/stablyai/orca/pull/75467)）
+- 修复（wsl）：gate paired clients' polled Git reads on a stopped distro（[@nwparker](https://github.com/nwparker)，[#75458](https://github.com/stablyai/orca/pull/75458)）
+- 修复（github-project）：refill freed assignee and label slots on full Project rows（[@yohangwak](https://github.com/yohangwak)，[#75453](https://github.com/stablyai/orca/pull/75453)）
+- 修复（web）：keep web-git-api under max-lines after concurrent merges（[@nwparker](https://github.com/nwparker)，[#75576](https://github.com/stablyai/orca/pull/75576)）
+- 修复（mobile）：reuse unchanged media and large HTML previews by stat（[@nwparker](https://github.com/nwparker)，[#75569](https://github.com/stablyai/orca/pull/75569)）
+- 修复（wsl）：gate the gitlab.todos RPC on a stopped distro (E9)（[@nwparker](https://github.com/nwparker)，[#75573](https://github.com/stablyai/orca/pull/75573)）
+- 修复（gitlab）：classify the 429 body glab prints with exit 0 as a rate limit（[@nwparker](https://github.com/nwparker)，[#75592](https://github.com/stablyai/orca/pull/75592)）
+- 修复（mobile）：localize desktop host reach badges（[@AmethystLiang](https://github.com/AmethystLiang)，[#59892](https://github.com/stablyai/orca/pull/59892)）
+- 修复（wsl）：run paired clients' Git mutations as WSL user acts（[@nwparker](https://github.com/nwparker)，[#75470](https://github.com/stablyai/orca/pull/75470)）
+- 修复（gitlab）：read a glab auth status that exits 0 with no host logged in as signed out（[@nwparker](https://github.com/nwparker)，[#75594](https://github.com/stablyai/orca/pull/75594)）
+- 修复（gitlab）：a failed todos read reports its error 而不是 an empty inbox（[@nwparker](https://github.com/nwparker)，[#75559](https://github.com/stablyai/orca/pull/75559)）
+- 修复（i18n）：fix Japanese mistranslations in Sidebar and Workspace flows（[@yohangwak](https://github.com/yohangwak)，[#75584](https://github.com/stablyai/orca/pull/75584)）
+- 修复（i18n）：fix Japanese mistranslations in Terminal and Editor views（[@yohangwak](https://github.com/yohangwak)，[#75580](https://github.com/stablyai/orca/pull/75580)）
+- 修复（i18n）：fix Japanese mistranslations in Native Chat and New Workspace Composer（[@yohangwak](https://github.com/yohangwak)，[#75578](https://github.com/stablyai/orca/pull/75578)）
+- 修复（wsl）：parse the namespaced \\?\UNC\ spelling of a WSL share (E9)（[@nwparker](https://github.com/nwparker)，[#75558](https://github.com/stablyai/orca/pull/75558)）
+- 修复（wsl）：Task Folder status polls skip stopped member distros; member commit and push are user acts（[@nwparker](https://github.com/nwparker)，[#75525](https://github.com/stablyai/orca/pull/75525)）
+- 修复（wsl）：gate the GitLab list RPCs on a stopped distro (E9)（[@nwparker](https://github.com/nwparker)，[#75586](https://github.com/stablyai/orca/pull/75586)）
+- 修复（native-chat）：keep notes panel clear of dock and video playback bar by @orca-remote-automation[bot]（[#75501](https://github.com/stablyai/orca/pull/75501)）
+- 修复（gitlab）：gate the label and reviewer picker RPCs on 已停止的 WSL 发行版（[@nwparker](https://github.com/nwparker)，[#75603](https://github.com/stablyai/orca/pull/75603)）
+- 修复（git）：resolve the core.worktree main checkout 当 gitdir is separated（[@nwparker](https://github.com/nwparker)，[#75611](https://github.com/stablyai/orca/pull/75611)）
+- 修复（usage）：settle omitted older remote provider snapshots as unavailable（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75616](https://github.com/stablyai/orca/pull/75616)）
+- 修复（native-chat）：draw ACP plan cards as checklists so running steps don't show [~]（[@CocoaBeans](https://github.com/CocoaBeans)，[#75308](https://github.com/stablyai/orca/pull/75308)）
+- 性能（cache）：evict in one pass and omit unused byte maps（[@nwparker](https://github.com/nwparker)，[#75498](https://github.com/stablyai/orca/pull/75498)）
+- 修复（terminal）：release disposed selections while frames are suspended（[@nwparker](https://github.com/nwparker)，[#75523](https://github.com/stablyai/orca/pull/75523)）
+- 性能（bots）：read installation identity without rebuilding 宿主 map（[@nwparker](https://github.com/nwparker)，[#75542](https://github.com/stablyai/orca/pull/75542)）
+- Fit 聊天历史 previews to the selected message and show its age on hover（[@nwparker](https://github.com/nwparker)，[#75640](https://github.com/stablyai/orca/pull/75640)）
+- 性能（quick-open）：skip unused camel-case scans in streaming search（[@nwparker](https://github.com/nwparker)，[#75502](https://github.com/stablyai/orca/pull/75502)）
+- 性能（layout）：collect terminal pane fields in one pass when saving（[@nwparker](https://github.com/nwparker)，[#75491](https://github.com/stablyai/orca/pull/75491)）
+- 性能（chat）：avoid full-history scratch arrays in transcript Find（[@nwparker](https://github.com/nwparker)，[#75492](https://github.com/stablyai/orca/pull/75492)）
+- 性能（chat）：defer history copies until a page changes rows（[@nwparker](https://github.com/nwparker)，[#75539](https://github.com/stablyai/orca/pull/75539)）
+- 性能（automations）：skip catalog sorting on cached listings（[@nwparker](https://github.com/nwparker)，[#75538](https://github.com/stablyai/orca/pull/75538)）
+- 性能（history）：skip character assembly for normalized titles and previews（[@nwparker](https://github.com/nwparker)，[#75495](https://github.com/stablyai/orca/pull/75495)）
+- 性能（chat）：reuse tool output when indexing native transcripts（[@nwparker](https://github.com/nwparker)，[#75544](https://github.com/stablyai/orca/pull/75544)）
+- 性能（agents）：compact normalized status text in bounded batches（[@nwparker](https://github.com/nwparker)，[#75537](https://github.com/stablyai/orca/pull/75537)）
+- 性能（bots）：avoid parsing unrelated groups during session lookup（[@nwparker](https://github.com/nwparker)，[#75534](https://github.com/stablyai/orca/pull/75534)）
+- 性能（bots）：share automation history reads across side chats（[@nwparker](https://github.com/nwparker)，[#75535](https://github.com/stablyai/orca/pull/75535)）
+- 性能（sidebar）：release old worktree catalogs from agent cards（[@nwparker](https://github.com/nwparker)，[#75541](https://github.com/stablyai/orca/pull/75541)）
+- 修复（agent-hooks）：keep completed compatible-agent turns in Activity after a spooled resume（[@Pr1p](https://github.com/Pr1p)，[#75543](https://github.com/stablyai/orca/pull/75543)）
+- 修复（usage）：avoid repeated Mistral Vibe keyring discovery when unconfigured（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75634](https://github.com/stablyai/orca/pull/75634)）
+- 性能（bots）：trim oversized group prompts without serializing every suffix（[@nwparker](https://github.com/nwparker)，[#75531](https://github.com/stablyai/orca/pull/75531)）
+- 性能（terminal）：restart the escape tail scan near the end of redraws（[@nwparker](https://github.com/nwparker)，[#75483](https://github.com/stablyai/orca/pull/75483)）
+- 性能（quick-open）：skip segment allocations for ordinary file paths（[@nwparker](https://github.com/nwparker)，[#75489](https://github.com/stablyai/orca/pull/75489)）
+- 修复（web）：keep 状态栏 toggles compatible with older hosts（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75644](https://github.com/stablyai/orca/pull/75644)）
+- 修复（terminal）：release WebGL cursor redraws on pause and disposal（[@nwparker](https://github.com/nwparker)，[#75528](https://github.com/stablyai/orca/pull/75528)）
+- 性能（ports）：skip allocating Windows connection rows on Main（[@nwparker](https://github.com/nwparker)，[#75417](https://github.com/stablyai/orca/pull/75417)）
+- 修复（windows）：bound child PATH before launching agents（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75429](https://github.com/stablyai/orca/pull/75429)）
+- 修复（search）：refresh stale SQLite estimates during Node scanner imports（[@nwparker](https://github.com/nwparker)，[#75658](https://github.com/stablyai/orca/pull/75658)）
+- 性能（terminal）：bound keyboard and color mode tail searches（[@nwparker](https://github.com/nwparker)，[#75485](https://github.com/stablyai/orca/pull/75485)）
+- 性能（bots）：group worker worktrees 每…一次 sidebar rebuild（[@nwparker](https://github.com/nwparker)，[#75533](https://github.com/stablyai/orca/pull/75533)）
+- 性能（terminal）：skip redundant work on unchanged cells during serialization（[@nwparker](https://github.com/nwparker)，[#75529](https://github.com/stablyai/orca/pull/75529)）
+- 修复（macos）：fall back to system TCC.db when user TCC.db is absent（[@nwparker](https://github.com/nwparker)，[#75668](https://github.com/stablyai/orca/pull/75668)）
+- 修复（opencode）：wait for agents before --effort launch preflight（[@Jackzigen](https://github.com/Jackzigen)，[#75587](https://github.com/stablyai/orca/pull/75587)）
+- 修复（terminal）：drop older prefix rows when a windowed multiline redraw trims leading rows（[@yohangwak](https://github.com/yohangwak)，[#75583](https://github.com/stablyai/orca/pull/75583)）
+- 修复（bots）：reset group questions 当 pending prompt changes（[@nwparker](https://github.com/nwparker)，[#75661](https://github.com/stablyai/orca/pull/75661)）
+- 修复（bots）：defer agent detection for unresolved bot offers（[@nwparker](https://github.com/nwparker)，[#75672](https://github.com/stablyai/orca/pull/75672)）
+- 修复（mobile）：reviewer sheet refusal offers an in-sheet Retry（[@nwparker](https://github.com/nwparker)，[#75663](https://github.com/stablyai/orca/pull/75663)）
+- 性能（ports）：let macOS defer netstat until listener attribution fails（[@nwparker](https://github.com/nwparker)，[#75415](https://github.com/stablyai/orca/pull/75415)）
+- 修复（wsl）：Cmd-J names a stopped distro and its Retry starts it（[@nwparker](https://github.com/nwparker)，[#74929](https://github.com/stablyai/orca/pull/74929)）
+- 性能（claude）：release sent frames while reattached agents wait（[@nwparker](https://github.com/nwparker)，[#75703](https://github.com/stablyai/orca/pull/75703)）
+- 性能（codex）：release startup replies after session catch-up（[@nwparker](https://github.com/nwparker)，[#75705](https://github.com/stablyai/orca/pull/75705)）
+- 性能（daemon）：assemble large provider replies in one buffer（[@nwparker](https://github.com/nwparker)，[#75699](https://github.com/stablyai/orca/pull/75699)）
+- 性能（ports）：read Linux socket links in the existing worker（[@nwparker](https://github.com/nwparker)，[#72856](https://github.com/stablyai/orca/pull/72856)）
+- 修复（checks-panel）：render Bitbucket, Azure DevOps, and Gitea reviews in Checks panel（[@nwparker](https://github.com/nwparker)，[#75697](https://github.com/stablyai/orca/pull/75697)）
+- 修复（orchestration）：read saved worker output for settled workers whose terminal is gone（[@nwparker](https://github.com/nwparker)，[#75701](https://github.com/stablyai/orca/pull/75701)）
+- 修复（usage）：expire cached Mistral Vibe keyring misses（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75707](https://github.com/stablyai/orca/pull/75707)）
+- 性能（git）：scope unstaged line counts to a single edited file（[@nwparker](https://github.com/nwparker)，[#75708](https://github.com/stablyai/orca/pull/75708)）
+- 性能（editor）：let closed drafts leave the model owner cache（[@nwparker](https://github.com/nwparker)，[#75709](https://github.com/stablyai/orca/pull/75709)）
+- 修复（wsl）：key retired 工作区名称s by the mirrored WSL path（[@nwparker](https://github.com/nwparker)，[#75388](https://github.com/stablyai/orca/pull/75388)）
+- 性能（terminal）：copy listener lists only after dispatch shares them（[@nwparker](https://github.com/nwparker)，[#75713](https://github.com/stablyai/orca/pull/75713)）
+- 修复（bots）：sync bot permission changes to group sessions（[@nwparker](https://github.com/nwparker)，[#75711](https://github.com/stablyai/orca/pull/75711)）
+- 性能（editor）：release Monaco diff layout observers and superseded views（[@nwparker](https://github.com/nwparker)，[#75714](https://github.com/stablyai/orca/pull/75714)）
+- 性能（editor）：release clean models when a split diff closes（[@nwparker](https://github.com/nwparker)，[#75716](https://github.com/stablyai/orca/pull/75716)）
+- 修复（cmd-j）：name a WSL repo's distro in failed task sources and list each source 一次（[@nwparker](https://github.com/nwparker)，[#75698](https://github.com/stablyai/orca/pull/75698)）
+- 修复（wsl）：take a Task Folder's root offline with its offline owner（[@nwparker](https://github.com/nwparker)，[#75720](https://github.com/stablyai/orca/pull/75720)）
+- 修复（speech）：match the longest "heard as" phrase first in Japanese and Chinese dictation（[@kitkwok12](https://github.com/kitkwok12)，[#75690](https://github.com/stablyai/orca/pull/75690)）
+- Hide Skills for new users while preserving existing profile access（[@AmethystLiang](https://github.com/AmethystLiang)，[#75738](https://github.com/stablyai/orca/pull/75738)）
+- 修复（plugins）：let a plugin's key win over shortcuts the main process handles（[@michalchmura](https://github.com/michalchmura)，[#75418](https://github.com/stablyai/orca/pull/75418)）
+- 性能（notifications）：reduce allocation when saving mobile alerts（[@nwparker](https://github.com/nwparker)，[#75760](https://github.com/stablyai/orca/pull/75760)）
+- 修复（cli）：state shared setup approval in worker-start help（[@Pr1p](https://github.com/Pr1p)，[#75718](https://github.com/stablyai/orca/pull/75718)）
+- 修复（stats）：count cached tokens in the Claude share card total（[@kitkwok12](https://github.com/kitkwok12)，[#75724](https://github.com/stablyai/orca/pull/75724)）
+- 修复（windows）：canonicalize path casing during folder-to-Git conversion（[@nwparker](https://github.com/nwparker)，[#75775](https://github.com/stablyai/orca/pull/75775)）
+- 新增（agent-hooks）：add read-only local agent hook footprint reader（[@brennanb2025](https://github.com/brennanb2025)，[#73491](https://github.com/stablyai/orca/pull/73491)）
+- 修复（antigravity）：treat private empty oauth token files as signed out（[@blueDaydreaming725](https://github.com/blueDaydreaming725)，[#75673](https://github.com/stablyai/orca/pull/75673)）
+- 修复（github）：put the @mention on its own paragraph when a reply opens with Markdown blocks（[@kitkwok12](https://github.com/kitkwok12)，[#75757](https://github.com/stablyai/orca/pull/75757)）
+- 修复（windows）：keep tail-PATH agent CLIs discoverable under PATH budget（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#75741](https://github.com/stablyai/orca/pull/75741)）
+- 修复（claude）：keep the reply before a deferred /goal check-in visible（[@CocoaBeans](https://github.com/CocoaBeans)，[#75681](https://github.com/stablyai/orca/pull/75681)）
+- 修复（bots）：ignore handles in web links when routing group mentions（[@MARKST-47](https://github.com/MARKST-47)，[#75486](https://github.com/stablyai/orca/pull/75486)）
+- 修复（tabs）：keep dots in file names and versions in generated tab titles（[@kitkwok12](https://github.com/kitkwok12)，[#75779](https://github.com/stablyai/orca/pull/75779)）
+- 修复（wsl）：a Tasks list restored at launch reads passively; only the user's entry wakes（[@nwparker](https://github.com/nwparker)，[#75002](https://github.com/stablyai/orca/pull/75002)）
+- 修复（wsl）：discover skills without requiring Bash（[@nwparker](https://github.com/nwparker)，[#75132](https://github.com/stablyai/orca/pull/75132)）
+- 性能（chat）：keep streaming code with inline backticks incremental（[@nwparker](https://github.com/nwparker)，[#75823](https://github.com/stablyai/orca/pull/75823)）
+- 修复（browser）：let the network relay exit when signalled（[@nwparker](https://github.com/nwparker)，[#75820](https://github.com/stablyai/orca/pull/75820)）
+- 性能（bots）：reuse the fresh room page for settled group replies（[@nwparker](https://github.com/nwparker)，[#75837](https://github.com/stablyai/orca/pull/75837)）
+- 性能（terminal）：reduce CPU for batching and framing output bursts（[@nwparker](https://github.com/nwparker)，[#75839](https://github.com/stablyai/orca/pull/75839)）
+- 修复（dev）：keep dev Electron running 当 parent-process probe returns EPERM（[@Bensonbenyi](https://github.com/Bensonbenyi)，[#75789](https://github.com/stablyai/orca/pull/75789)）
+- 性能（chat）：reuse open code blocks after a trailing space is trimmed（[@nwparker](https://github.com/nwparker)，[#75844](https://github.com/stablyai/orca/pull/75844)）
+- 修复（browser）：give each tunnel address 1 s before trying the next（[@nwparker](https://github.com/nwparker)，[#75771](https://github.com/stablyai/orca/pull/75771)）
+- 修复（bots）：clamp long bot descriptions in the empty chat（[@AmethystLiang](https://github.com/AmethystLiang)，[#75856](https://github.com/stablyai/orca/pull/75856)）
+- Revert browser CLI guidance on diagnosing rate-limited requests（[@AmethystLiang](https://github.com/AmethystLiang)，[#75851](https://github.com/stablyai/orca/pull/75851)）
+- 修复（wsl）：mark a drive project's workspace inside WSL offline, and stop pointing it at Move（[@nwparker](https://github.com/nwparker)，[#75740](https://github.com/stablyai/orca/pull/75740)）
+- 修复（wsl）：a Task Folder member diff wakes its distro only for the user's open or Retry（[@nwparker](https://github.com/nwparker)，[#75609](https://github.com/stablyai/orca/pull/75609)）
+- 修复（terminal）：link Windows verbatim paths (\\?\C:\...) that Rust tools print（[@vaibhavdabas16](https://github.com/vaibhavdabas16)，[#75798](https://github.com/stablyai/orca/pull/75798)）
+- 修复（browser）：open typed one-word host:port addresses like devbox:3000（[@vaibhavdabas16](https://github.com/vaibhavdabas16)，[#75792](https://github.com/stablyai/orca/pull/75792)）
+- 修复（wsl）：Task Folder Refresh and Retry wake stopped member distros and end the stopped hold（[@nwparker](https://github.com/nwparker)，[#75632](https://github.com/stablyai/orca/pull/75632)）
+- 修复（wsl）：leaving Tasks always spends its open entry（[@nwparker](https://github.com/nwparker)，[#75049](https://github.com/stablyai/orca/pull/75049)）
+- 修复（native-chat）：strip terminal color codes from tool output 在聊天中（[@kitkwok12](https://github.com/kitkwok12)，[#75800](https://github.com/stablyai/orca/pull/75800)）
+- 修复（i18n）：correct Japanese mistranslations in Settings, terminal, and search keywords（[@yohangwak](https://github.com/yohangwak)，[#75802](https://github.com/stablyai/orca/pull/75802)）
+- 修复（mobile）：scope a Task Folder diff tap's wake to its file（[@nwparker](https://github.com/nwparker)，[#75682](https://github.com/stablyai/orca/pull/75682)）
+- 修复（i18n）：fix Japanese mistranslations in Stats, Feature Wall/Tips, Linear filters, and Onboarding（[@yohangwak](https://github.com/yohangwak)，[#75804](https://github.com/stablyai/orca/pull/75804)）
+- 修复（i18n）：correct Japanese mistranslations in Browser, Project, Agents, and Accounts settings（[@yohangwak](https://github.com/yohangwak)，[#75806](https://github.com/stablyai/orca/pull/75806)）
+- 修复（i18n）：correct Japanese mistranslations in Skills, Status Bar, Tab Bar, Browser overlay and Artifacts（[@yohangwak](https://github.com/yohangwak)，[#75808](https://github.com/stablyai/orca/pull/75808)）
+- Preserve Fable-specific usage limits in Claude chats（[@AmethystLiang](https://github.com/AmethystLiang)，[#75896](https://github.com/stablyai/orca/pull/75896)）
+- 修复（persistence）：keep 编辑器标签s and unsaved drafts when startup merges two spellings of a worktree（[@nwparker](https://github.com/nwparker)，[#75887](https://github.com/stablyai/orca/pull/75887)）
+- 修复（task-folder）：refuse WSL Git members under a Windows-drive task root（[@nwparker](https://github.com/nwparker)，[#75650](https://github.com/stablyai/orca/pull/75650)）
+- Record new-profile hook admission durably and hold early startup writers（[@brennanb2025](https://github.com/brennanb2025)，[#73636](https://github.com/stablyai/orca/pull/73636)）
+- 修复（repos）：canonicalise namespaced create and clone parents（[@nwparker](https://github.com/nwparker)，[#75641](https://github.com/stablyai/orca/pull/75641)）
+- 修复（task-folder）：refuse a Git member on another filesystem than the task root（[@nwparker](https://github.com/nwparker)，[#75677](https://github.com/stablyai/orca/pull/75677)）
+- 修复（terminal）：shrink the inactive headless alternate screen before first use（[@nwparker](https://github.com/nwparker)，[#75717](https://github.com/stablyai/orca/pull/75717)）
+- 性能（usage）：skip the Codex event index on unchanged scans（[@nwparker](https://github.com/nwparker)，[#75917](https://github.com/stablyai/orca/pull/75917)）
+- Release the backend startup stack between account switches（[@nwparker](https://github.com/nwparker)，[#75809](https://github.com/stablyai/orca/pull/75809)）
+- Compare identical worktree IDs before normalizing paths（[@nwparker](https://github.com/nwparker)，[#75815](https://github.com/stablyai/orca/pull/75815)）
+- Skip building OpenCode repairs for absent legacy plugins（[@nwparker](https://github.com/nwparker)，[#75813](https://github.com/stablyai/orca/pull/75813)）
+- Avoid full store copies when selecting tabs in layout frames（[@nwparker](https://github.com/nwparker)，[#75767](https://github.com/stablyai/orca/pull/75767)）
+- Read only the store records needed to close tabs（[@nwparker](https://github.com/nwparker)，[#75876](https://github.com/stablyai/orca/pull/75876)）
+- Assemble ordered workspace tabs without nested temporary arrays（[@nwparker](https://github.com/nwparker)，[#75872](https://github.com/stablyai/orca/pull/75872)）
+- Skip terminal ownership indexing when no legacy rows need reconciliation（[@nwparker](https://github.com/nwparker)，[#75784](https://github.com/stablyai/orca/pull/75784)）
+- Build workspace pane references in one set per load（[@nwparker](https://github.com/nwparker)，[#75785](https://github.com/stablyai/orca/pull/75785)）
+- 性能（terminal）：release evicted phone replay chunks immediately（[@nwparker](https://github.com/nwparker)，[#75667](https://github.com/stablyai/orca/pull/75667)）
+- 性能（terminal）：release WSL output after scanning for shell exit markers（[@nwparker](https://github.com/nwparker)，[#75670](https://github.com/stablyai/orca/pull/75670)）
+- Avoid repeated path splitting when classifying terminal titles（[@nwparker](https://github.com/nwparker)，[#75776](https://github.com/stablyai/orca/pull/75776)）
+- Skip per-line control parsing for plain terminal output（[@nwparker](https://github.com/nwparker)，[#75838](https://github.com/stablyai/orca/pull/75838)）
+- 修复（wsl）：place 新 worktrees 在 Windows 上 在…时 bridge is offline（[@nwparker](https://github.com/nwparker)，[#75732](https://github.com/stablyai/orca/pull/75732)）
+- 修复（tasks）：spend GitLab entries with nothing to read; let GitHub take entries into a hidden source（[@nwparker](https://github.com/nwparker)，[#75848](https://github.com/stablyai/orca/pull/75848)）
+- 性能（notifications）：persist new deliveries without rekeying the entire history（[@nwparker](https://github.com/nwparker)，[#75920](https://github.com/stablyai/orca/pull/75920)）
+- 修复（bots）：show Discord sign-in status in bot settings（[@yuilyoung](https://github.com/yuilyoung)，[#75748](https://github.com/stablyai/orca/pull/75748)）
+- 修复（omp）：load MCP configs saved with a UTF-8 BOM（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#75826](https://github.com/stablyai/orca/pull/75826)）
+- 修复（wsl）：leaving Tasks also ends a GitHub item open its dialog never spent (E9)（[@nwparker](https://github.com/nwparker)，[#75921](https://github.com/stablyai/orca/pull/75921)）
+- 新增（bots）：add search bar to the bot Items panel（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75556](https://github.com/stablyai/orca/pull/75556)）
+- 修复（lint）：bring runtime-local-worktree-create under max-lines after #75732（[@nwparker](https://github.com/nwparker)，[#75932](https://github.com/stablyai/orca/pull/75932)）
+- 性能（usage）：avoid rewriting an unchanged Codex source cache（[@nwparker](https://github.com/nwparker)，[#75927](https://github.com/stablyai/orca/pull/75927)）
+- 性能（sidebar）：scope offline badge updates to changed drive letters（[@nwparker](https://github.com/nwparker)，[#75936](https://github.com/stablyai/orca/pull/75936)）
+- 性能（terminal）：flatten saved scrollback during layout capture（[@nwparker](https://github.com/nwparker)，[#75938](https://github.com/stablyai/orca/pull/75938)）
+- 性能（terminal）：pack scrollback text and reuse released row storage（[@nwparker](https://github.com/nwparker)，[#75719](https://github.com/stablyai/orca/pull/75719)）
+- ui(toasts): move toast and notification card close buttons to the top-right corner by @orca-remote-automation[bot]（[#75615](https://github.com/stablyai/orca/pull/75615)）
+- 修复（persistence）：keep client-hosted browser pages when startup merges two spellings of a worktree（[@nwparker](https://github.com/nwparker)，[#75909](https://github.com/stablyai/orca/pull/75909)）
+- 修复（wsl）：refuse removing an offline Task Folder as offline, before stopping its terminals（[@nwparker](https://github.com/nwparker)，[#75744](https://github.com/stablyai/orca/pull/75744)）
+- 修复（wsl）：refuse removing an offline workspace before reading its files, forced or not（[@nwparker](https://github.com/nwparker)，[#75885](https://github.com/stablyai/orca/pull/75885)）
+- 测试（tasks）：keep the entry a Back/Forward replay of Tasks records from another view（[@nwparker](https://github.com/nwparker)，[#75940](https://github.com/stablyai/orca/pull/75940)）
+- 修复：only collapse item text when at least 3 lines would hide（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75907](https://github.com/stablyai/orca/pull/75907)）
+- 性能（source-control）：avoid discarded Task Folder card work on Refresh（[@nwparker](https://github.com/nwparker)，[#75937](https://github.com/stablyai/orca/pull/75937)）
+- Reuse 终端 scrollbar hide timer during output bursts（[@nwparker](https://github.com/nwparker)，[#75769](https://github.com/stablyai/orca/pull/75769)）
+- 性能（persistence）：encode large session chunks without flattening their JSON（[@nwparker](https://github.com/nwparker)，[#75951](https://github.com/stablyai/orca/pull/75951)）
+- 新增（connectors）：shared chat CLI engine with scoped routing（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75552](https://github.com/stablyai/orca/pull/75552)）
+- 修复（worktrees）：keep a worktree removed from Orca hidden while git still lists it（[@nwparker](https://github.com/nwparker)，[#75870](https://github.com/stablyai/orca/pull/75870)）
+- 修复（workspaces）：exclude locked worktrees from reclaimable storage（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#75834](https://github.com/stablyai/orca/pull/75834)）
+- 修复（sidebar）：keep folded bots folded when cycling workspaces with the keyboard（[@diverHansun](https://github.com/diverHansun)，[#75852](https://github.com/stablyai/orca/pull/75852)）
+- 修复（mobile）：keep the Tasks filter 当 search text has a colon（[@kitkwok12](https://github.com/kitkwok12)，[#75843](https://github.com/stablyai/orca/pull/75843)）
+- 修复（worktrees）：apply an external-worktree import as a change, so a stale copy can't re-add a forgotten checkout（[@nwparker](https://github.com/nwparker)，[#75946](https://github.com/stablyai/orca/pull/75946)）
+- 修复（wsl）：offer Remove from Orca for a workspace inside an offline distro（[@nwparker](https://github.com/nwparker)，[#75882](https://github.com/stablyai/orca/pull/75882)）
+- 修复（mobile）：distinguish Feed from Activity in three languages（[@nwparker](https://github.com/nwparker)，[#74704](https://github.com/stablyai/orca/pull/74704)）
+- 新增（bots）：select and dismiss "Replying to" pill with Backspace（[@brennanb2025](https://github.com/brennanb2025)，[#75473](https://github.com/stablyai/orca/pull/75473)）
+- 修复（drive）：keep shared folder resource keys when listing and searching（[@LeonEvo1103](https://github.com/LeonEvo1103)，[#75828](https://github.com/stablyai/orca/pull/75828)）
+- 修复（workspace-cleanup）：keep Delete finished bot workspaces off on upgraded profiles（[@brennanb2025](https://github.com/brennanb2025)，[#75424](https://github.com/stablyai/orca/pull/75424)）
+- 性能（preamble）：hide wake-only rules when no app connection is configured（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75991](https://github.com/stablyai/orca/pull/75991)）
+- 修复（wsl）：point paired clients at 宿主 to remove an offline workspace, and pin the offline delete guards（[@nwparker](https://github.com/nwparker)，[#75994](https://github.com/stablyai/orca/pull/75994)）
+- 修复（connectors）：keep Slack and Linear connect cards unscoped（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#75945](https://github.com/stablyai/orca/pull/75945)）
+- 修复（worktrees）：show 宿主-refusal text in the fallback delete toast（[@nwparker](https://github.com/nwparker)，[#76008](https://github.com/stablyai/orca/pull/76008)）
+- Honor per-agent status hook choices during setup, Codex launches and cleanup（[@brennanb2025](https://github.com/brennanb2025)，[#73754](https://github.com/stablyai/orca/pull/73754)）
+- 修复（agent-hooks）：recognize pane-guarded Windows hook commands before rollout（[@brennanb2025](https://github.com/brennanb2025)，[#75692](https://github.com/stablyai/orca/pull/75692)）
+- 新增（cli）：read and toggle host 工作区清理 rules（[@brennanb2025](https://github.com/brennanb2025)，[#75441](https://github.com/stablyai/orca/pull/75441)）
+- 修复（tasks）：spend a re-entry into the mounted Tasks page, which runs no list pass（[@nwparker](https://github.com/nwparker)，[#75971](https://github.com/stablyai/orca/pull/75971)）
+- 文档：refresh the WeChat community QR code（[@AmethystLiang](https://github.com/AmethystLiang)，[#76013](https://github.com/stablyai/orca/pull/76013)）
+- 性能（worktrees）：batch forgotten checkout visibility by local repo（[@nwparker](https://github.com/nwparker)，[#76002](https://github.com/stablyai/orca/pull/76002)）
+- 修复（tab-bar）：show New Chat on a blank unnamed 聊天标签 by @orca-remote-automation[bot]（[#75448](https://github.com/stablyai/orca/pull/75448)）
+- 修复（repos）：expand Windows 8.3 short names in the .git marker fallback root（[@nwparker](https://github.com/nwparker)，[#76000](https://github.com/stablyai/orca/pull/76000)）
+- 修复（slack）：update post-connect heading to mention @<name>（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#76015](https://github.com/stablyai/orca/pull/76015)）
+- Open untitled Threads sidebar chats in the main tab strip（[@AmethystLiang](https://github.com/AmethystLiang)，[#76016](https://github.com/stablyai/orca/pull/76016)）
+- 修复（terminal）：keep phone size when a preview opens（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#76128](https://github.com/stablyai/orca/pull/76128)）
+
+### 新贡献者 {#v1-4-317-contributors}
+
+- [@dordieux](https://github.com/dordieux) 首次贡献于 [#74733](https://github.com/stablyai/orca/pull/74733)
+- [@XiangyuDev](https://github.com/XiangyuDev) 首次贡献于 [#74749](https://github.com/stablyai/orca/pull/74749)
+- [@decent-yu](https://github.com/decent-yu) 首次贡献于 [#74705](https://github.com/stablyai/orca/pull/74705)
+- [@Bensonbenyi](https://github.com/Bensonbenyi) 首次贡献于 [#74793](https://github.com/stablyai/orca/pull/74793)
+- [@lhui](https://github.com/lhui) 首次贡献于 [#74932](https://github.com/stablyai/orca/pull/74932)
+- [@yo-goto](https://github.com/yo-goto) 首次贡献于 [#74928](https://github.com/stablyai/orca/pull/74928)
+- [@Jamesrobertsonldn](https://github.com/Jamesrobertsonldn) 首次贡献于 [#75008](https://github.com/stablyai/orca/pull/75008)
+- [@fawaikuangtuzhangfei](https://github.com/fawaikuangtuzhangfei) 首次贡献于 [#74931](https://github.com/stablyai/orca/pull/74931)
+- [@sajdakabir](https://github.com/sajdakabir) 首次贡献于 [#74977](https://github.com/stablyai/orca/pull/74977)
+- [@TeFuirnever](https://github.com/TeFuirnever) 首次贡献于 [#75143](https://github.com/stablyai/orca/pull/75143)
+- [@KING-1-dev](https://github.com/KING-1-dev) 首次贡献于 [#75286](https://github.com/stablyai/orca/pull/75286)
+- [@holychann](https://github.com/holychann) 首次贡献于 [#75292](https://github.com/stablyai/orca/pull/75292)
+- [@BrOrlandi](https://github.com/BrOrlandi) 首次贡献于 [#70663](https://github.com/stablyai/orca/pull/70663)
+- [@jianify](https://github.com/jianify) 首次贡献于 [#72057](https://github.com/stablyai/orca/pull/72057)
+- [@Amoralchik](https://github.com/Amoralchik) 首次贡献于 [#47180](https://github.com/stablyai/orca/pull/47180)
+- [@michalchmura](https://github.com/michalchmura) 首次贡献于 [#75418](https://github.com/stablyai/orca/pull/75418)
+- [@yuilyoung](https://github.com/yuilyoung) 首次贡献于 [#75748](https://github.com/stablyai/orca/pull/75748)
+- [@diverHansun](https://github.com/diverHansun) 首次贡献于 [#75852](https://github.com/stablyai/orca/pull/75852)
+
+**完整变更对照：** [v1.4.316...v1.4.317](https://github.com/stablyai/orca/compare/v1.4.316...v1.4.317)
 
 ## v1.4.316 Polished bot folders 📁, dependable WSL reconnec… {#v1-4-316}
 
