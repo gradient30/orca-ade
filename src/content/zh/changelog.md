@@ -112,6 +112,8 @@
 
 ### Agent auto updates, experimental threads {#v1-4-319-agent-auto-updates-experimental-threads}
 
+> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.
+
 Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.
 
 🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问.

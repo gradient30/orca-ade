@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-22",
   "officialRef": "main",
-  "docsTreeSha": "b768dc57fd0971c554f7fb089e0898ac60822230",
+  "docsTreeSha": "14d01866ddf63c3d46f2fe0a9814ec2a93242777",
   "docs": [
     {
       "slug": "activity",
@@ -26,8 +26,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/codex-hot-swap.mdx",
-      "size": 3866,
-      "lastSeenSha": "89e8cbd99272c7761d31969039e3c0206ec72428",
+      "size": 3674,
+      "lastSeenSha": "836670d74d2bfca25cab4efa6ec821583bf208f3",
       "translatedAtSha": "bc66a56940961eb81774698852c0a1d48a2dfd1b"
     },
     {
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 8648,
-      "lastSeenSha": "b1f4bb83e0c761596ee12cae82fb765cebe9643e",
+      "size": 8618,
+      "lastSeenSha": "c149e2da63171cf86fc5044966dd3e3278d54c1d",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 26441,
-      "lastSeenSha": "75e9c98d0c520b0a6f5957f92c2cea5f81607393",
+      "size": 26275,
+      "lastSeenSha": "7dc147e32958fd3ad09a78068c59d1562c0ad28f",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 31651,
-      "lastSeenSha": "db09851f252f350fa7f24d92bc1bf232201ef6f7",
+      "size": 32040,
+      "lastSeenSha": "79c038b63a4b22982b11aeaf431aa167653dbdfc",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -683,7 +683,7 @@
     {
       "tag": "v1.4.319",
       "publishedAt": "2026-12-22",
-      "lastSeenBodySha": "522cfa7c5091",
+      "lastSeenBodySha": "6d24680cced1",
       "translatedAtBodySha": null,
       "yanked": false
     },

@@ -16,9 +16,9 @@ export const RELEASES: ReleaseNote[] = [
     "dateLabel": "2026年12月22日",
     "title": "Agent auto updates, experimental threads",
     "highlights": [
+      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.",
       "Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.",
-      "🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问.",
-      "Plus: bot picture previews, keyboard navigation in Items search, and fixes across chat, settings and mobile."
+      "🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问."
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.319",
     "href": "/docs/changelog#v1-4-319"
