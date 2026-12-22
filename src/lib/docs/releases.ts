@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.318",
+    "date": "2026-12-22",
+    "dateLabel": "2026年12月22日",
+    "title": "Redesigned mobile chat 📱, queued bot messages o…",
+    "highlights": [
+      "Chats on your phone are easier to read: one clear type scale, fewer boxes, and a card at the end of each turn listing the files it changed. It arrives over the air, nothing to install. Also in this release:",
+      "Plus: shared Codex servers 在 Windows 上, Shift+Enter in PowerShell, 新聊天 tools for Telegram and Feishu/Lark bots, and many fixes.",
+      "> Windows ARM64 stays on version 1.4.317 in this release."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.318",
+    "href": "/docs/changelog#v1-4-318"
+  },
+  {
     "tag": "v1.4.317",
     "date": "2026-12-21",
     "dateLabel": "2026年12月21日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.314",
     "href": "/docs/changelog#v1-4-314"
-  },
-  {
-    "tag": "v1.4.313",
-    "date": "2026-12-17",
-    "dateLabel": "2026年12月17日",
-    "title": "Files from your bots, right in Telegram, Feishu/…",
-    "highlights": [
-      "Your bots can now send workspace images and files straight into your Telegram, Feishu/Lark and iMessage chats. Also in this release:",
-      "Plus: update any agent CLI from Orca, Telegram topics, Feishu/Lark groups, hardware SSH keys and many fixes.",
-      "> Windows ARM64 stays on version 1.4.308 for this release."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.313",
-    "href": "/docs/changelog#v1-4-313"
   }
 ];
 
