@@ -8,13 +8,14 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.319](#v1-4-319) | 2026年12月22日 | Agent auto updates, experimental threads |
 | [v1.4.318](#v1-4-318) | 2026年12月22日 | Redesigned mobile chat 📱, queued bot messages o… |
 | [v1.4.317](#v1-4-317) | 2026年12月21日 | Answer your bots right from Items 💬, plus Check… |
 | [v1.4.316](#v1-4-316) | 2026年12月20日 | Polished bot folders 📁, dependable WSL reconnec… |
 | [v1.4.315](#v1-4-315) | 2026年12月19日 | Meet Bot Folders 📁! Plus video notes you can se… |
-| [v1.4.314](#v1-4-314) | 2026年12月18日 | Spin up workspaces up to 22x faster ⚡! Plus back… |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.314](#v1-4-314) | — | Spin up workspaces up to 22x faster ⚡! Plus back… |
 | [v1.4.313](#v1-4-313) | — | Files from your bots, right in Telegram, Feishu/… |
 | [v1.4.312](#v1-4-312) | — | Meet the App rail and Activity Center 🧭! Plus /… |
 | [v1.4.311](#v1-4-311) | — | Drag tabs and workspaces into their own windows … |
@@ -104,6 +105,97 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.319 Agent auto updates, experimental threads {#v1-4-319}
+
+2026年12月22日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.319)
+
+### Agent auto updates, experimental threads {#v1-4-319-agent-auto-updates-experimental-threads}
+
+Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.
+
+🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问.
+
+Plus: bot picture previews, keyboard navigation in Items search, and fixes across chat, settings and mobile.
+
+> Windows ARM64 stays on version 1.4.317 in this release.
+
+#### New in this release {#v1-4-319-new-in-this-release}
+
+- 🔄 **Agent CLI auto-updates 默认开启:** Orca installs Claude Code updates while Claude is idle, for native installs 在 macOS 上 与 Linux, and reminds you about other agents and installs. Your saved choice and team policy still apply, and a small card lets you switch back to reminders.
+- 🧵 **Threads (experimental):** Start a quick conversation from the left sidebar and see agent conversations from all your workspaces in one list. To turn it on, search for **Threads** in Settings. It's still early, so we'd love your feedback.
+- 🖼️ **Bot picture previews:** Generated bot pictures now wait in the picker so you can review them with **Use**, **Discard** or **Try again** before saving. You can close the picker while a picture generates and return 当 ready notice appears.
+- ⌨️ **Items search keyboard navigation:** Press the Up and Down arrow keys in the Items panel search to step through matches across status groups, and press Enter to open the highlighted item.
+- ✈️ **Telegram group media:** Telegram bots retain placeholders for earlier photos and files shared in group chats and forum topics, and can download them on demand with `orca telegram read --download`.
+
+#### Recent releases {#v1-4-319-recent-releases}
+
+**[v1.4.318](https://github.com/stablyai/orca/releases/tag/v1.4.318)**
+
+- 📱 Redesigned phone chats with one clear type scale and a changed-files card
+- ✈️ Queued bot messages send 一经 your quota resets, plus `orca telegram` and `orca lark` tools
+- 🔀 Repository picker in 源码管理 for task folders
+
+**[v1.4.317](https://github.com/stablyai/orca/releases/tag/v1.4.317)**
+
+- 💬 Answer your bots right from the Items hover card
+- 🔀 Checks for Bitbucket, Azure DevOps and Gitea pull requests
+- 🐧 Stopped WSL 发行版s stay asleep until you need them
+
+#### Bug fixes {#v1-4-319-bug-fixes}
+
+- 🔑 **DeepSeek Harness (DSH) permissions:** Saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问. Older chats keep their saved sandbox, and a one-time notice explains how that works. For work without the sandbox, start a 新聊天.
+- 🤖 **Agents and chats:** Saved Claude accounts no longer use a custom API address that has no key or token of its own. To keep using one, add it again in that account's settings. Claude account setup and settings refresh run smoothly in WSL, and chat messages display self-closing HTML tags such as `<div />` as text.
+- 🗂️ **Sidebar, windows and settings:** The main window's sidebar header stays labeled **Projects**, **Threads view** shows an **Experimental** badge on the **Experimental** settings page, and deleting or forgetting the last workspace in a popped-out window closes that window cleanly.
+- 🌐 **Translations:** Japanese labels, dialogs and messages across the Bots UI read more consistently.
+- 📱 **Phone:** Workspace options on your phone show only the settings that apply to mobile rows, and Simple workspace lists refresh only when an item's displayed time or inactivity group changes. **Needs a mobile app update and is not delivered over the air; updating Orca on your computer is not enough.** The Android APK (https://orca.dev/download/android) is available 立即, while App Store and Google Play updates wait on Apple and Google review and may take 1-2 days.
+
+### 本版本改动 {#v1-4-319-changed}
+
+#### 🤖 Agents & chats {#v1-4-319--agents-chats}
+
+Default agent CLI auto-updates, Claude and DeepSeek Harness account and session updates, and chat HTML rendering.
+
+- 新增（agents）：turn on agent CLI auto-updates 默认, with a card to opt out（[@AmethystLiang](https://github.com/AmethystLiang)，[#77090](https://github.com/stablyai/orca/pull/77090)）
+- 修复（dsh）：reopen older 已保存的聊天 under 完全访问（[@nwparker](https://github.com/nwparker)，[#77097](https://github.com/stablyai/orca/pull/77097)）
+- Restore Claude account setup and settings refresh in WSL（[@brennanb2025](https://github.com/brennanb2025)，[#77215](https://github.com/stablyai/orca/pull/77215)）
+- Use a direct connection for saved Claude accounts whose custom API address has no key（[@brennanb2025](https://github.com/brennanb2025)，[#77051](https://github.com/stablyai/orca/pull/77051)）
+- Prepare private account profiles and verify sign-ins before saving（[@brennanb2025](https://github.com/brennanb2025)，[#74438](https://github.com/stablyai/orca/pull/74438)）
+- 修复（chat）：show self-closing HTML tags like `<div />` as text 而不是 dropping them（[@Jackzigen](https://github.com/Jackzigen)，[#76352](https://github.com/stablyai/orca/pull/76352)）
+
+#### ✈️ Bots & connectors {#v1-4-319--bots-connectors}
+
+Bot picture previews, keyboard navigation in Items search, Telegram group media downloads, and Japanese Bots UI copy.
+
+- 新增（bots）：preview a generated picture before saving it（[@AmethystLiang](https://github.com/AmethystLiang)，[#74325](https://github.com/stablyai/orca/pull/74325)）
+- Add arrow-key and Enter navigation to Items panel search（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#76525](https://github.com/stablyai/orca/pull/76525)）
+- Keep earlier Telegram group media placeholders and support on-demand download（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#76515](https://github.com/stablyai/orca/pull/76515)）
+- 修复（i18n）：correct Japanese copy across the Bots UI（[@yohangwak](https://github.com/yohangwak)，[#76216](https://github.com/stablyai/orca/pull/76216)）
+
+#### 🗂️ Workspace, sidebar & settings {#v1-4-319--workspace-sidebar-settings}
+
+Consistent Projects sidebar header, Experimental badge on Threads view, and window cleanup when removing workspaces.
+
+- 修复（sidebar）：call the project section Projects in the main window（[@AmethystLiang](https://github.com/AmethystLiang)，[#77108](https://github.com/stablyai/orca/pull/77108)）
+- 修复（settings）：mark Threads as experimental（[@AmethystLiang](https://github.com/AmethystLiang)，[#77331](https://github.com/stablyai/orca/pull/77331)）
+- 修复（window-ownership）：release workspace claims on worktree metadata removal（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#76559](https://github.com/stablyai/orca/pull/76559)）
+
+#### 📱 Phone & paired devices {#v1-4-319--phone-paired-devices}
+
+Cleaner mobile workspace options, lighter Simple workspace list updates, and connector contract message shapes.
+
+- 修复（mobile）：hide unused card layout, properties, and display options（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#76582](https://github.com/stablyai/orca/pull/76582)）
+- 修复（mobile）：avoid 30 s row redraws and 60 s fold rebuilds in Simple workspace lists（[@AmoabaKelvin](https://github.com/AmoabaKelvin)，[#76583](https://github.com/stablyai/orca/pull/76583)）
+- 新增（connector）：add message shapes for a phone signed in to Orca（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#76566](https://github.com/stablyai/orca/pull/76566)）
+
+#### 🧪 Tests & docs {#v1-4-319--tests-docs}
+
+SSH test reliability and guide page updates.
+
+- 测试（ssh）：stop a malformed host key from failing the remote exec test（[@nwparker](https://github.com/nwparker)，[#76591](https://github.com/stablyai/orca/pull/76591)）
+- 文档：refresh guide pages (v1.4.316 to v1.4.317)（[@AmethystLiang](https://github.com/AmethystLiang)，[#76595](https://github.com/stablyai/orca/pull/76595)）
+
+**完整变更对照：** [v1.4.318...v1.4.319](https://github.com/stablyai/orca/compare/v1.4.318...v1.4.319)
 
 ## v1.4.318 Redesigned mobile chat 📱, queued bot messages o… {#v1-4-318}
 

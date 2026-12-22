@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-22",
   "officialRef": "main",
-  "docsTreeSha": "1084c9169a1b872cb1e6ac87e1a38760af10f758",
+  "docsTreeSha": "b768dc57fd0971c554f7fb089e0898ac60822230",
   "docs": [
     {
       "slug": "activity",
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 15811,
-      "lastSeenSha": "11d21f26cada3e3bedde8c1503aef9f2ee472705",
+      "size": 15858,
+      "lastSeenSha": "d4318bfdb76d2e71c918aef2dd71c6b4905b7b01",
       "translatedAtSha": null
     },
     {
@@ -680,6 +680,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.319",
+      "publishedAt": "2026-12-22",
+      "lastSeenBodySha": "522cfa7c5091",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.318",
       "publishedAt": "2026-12-22",
@@ -762,7 +769,7 @@
       "publishedAt": "2026-12-12",
       "lastSeenBodySha": "1f2fe3aa2a8d",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.306",

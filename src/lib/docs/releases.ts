@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.319",
+    "date": "2026-12-22",
+    "dateLabel": "2026年12月22日",
+    "title": "Agent auto updates, experimental threads",
+    "highlights": [
+      "Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.",
+      "🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问.",
+      "Plus: bot picture previews, keyboard navigation in Items search, and fixes across chat, settings and mobile."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.319",
+    "href": "/docs/changelog#v1-4-319"
+  },
+  {
     "tag": "v1.4.318",
     "date": "2026-12-22",
     "dateLabel": "2026年12月22日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.315",
     "href": "/docs/changelog#v1-4-315"
-  },
-  {
-    "tag": "v1.4.314",
-    "date": "2026-12-18",
-    "dateLabel": "2026年12月18日",
-    "title": "Spin up workspaces up to 22x faster ⚡! Plus back…",
-    "highlights": [
-      "New workspaces in large projects are ready in a flash and take far less disk space. Also in this release:",
-      "Plus: sign-in links you can open in any 浏览器配置, a Keep the screen on switch, Feishu/Lark notifications for final answers and many fixes.",
-      "⚡ **Faster workspaces:** New workspaces in large projects are ready up to 22x faster and use about 95% less disk space on Mac and 在 Linux 上 Btrfs or XFS. Switching between workspaces feels quicker too."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.314",
-    "href": "/docs/changelog#v1-4-314"
   }
 ];
 
