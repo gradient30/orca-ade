@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.320",
+    "date": "2026-12-23",
+    "dateLabel": "2026年12月23日",
+    "title": "Customizable sidebar sections, draggable termina…",
+    "highlights": [
+      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.",
+      "Choose which sections appear in your left sidebar, and drag **Bots** or **Threads** taller to give them more room. You can also drag a live terminal pane into another tab and keep its session, chat, and draft.",
+      "Plus: 用量限制ed chats can continue after you switch accounts, pinch-to-zoom in browser tabs, and updated phone chats, Tasks, and Home."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.320",
+    "href": "/docs/changelog#v1-4-320"
+  },
+  {
     "tag": "v1.4.319",
     "date": "2026-12-22",
     "dateLabel": "2026年12月22日",
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.316",
     "href": "/docs/changelog#v1-4-316"
-  },
-  {
-    "tag": "v1.4.315",
-    "date": "2026-12-19",
-    "dateLabel": "2026年12月19日",
-    "title": "Meet Bot Folders 📁! Plus video notes you can se…",
-    "highlights": [
-      "Sort your bots and group chats into folders to keep a busy sidebar tidy. Also in this release:",
-      "Plus: a smoother start 在 Windows 上, My Workspace for new profiles, compact folders in the Explorer and many fixes.",
-      "📁 **Bot Folders:** Organize your bots and group chats into folders. How to use them:"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.315",
-    "href": "/docs/changelog#v1-4-315"
   }
 ];
 

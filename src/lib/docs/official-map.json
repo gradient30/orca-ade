@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-22",
+  "capturedAt": "2026-12-23",
   "officialRef": "main",
-  "docsTreeSha": "14d01866ddf63c3d46f2fe0a9814ec2a93242777",
+  "docsTreeSha": "569dad1416ae41a45c39650c8e537f4709c23f45",
   "docs": [
     {
       "slug": "activity",
@@ -215,8 +215,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/file-explorer.mdx",
-      "size": 3955,
-      "lastSeenSha": "707b70399bac4153c374a047f42737701ffb6a5a",
+      "size": 4042,
+      "lastSeenSha": "5029ee3c4399055bb99b4bc33c12bd19f8fd1701",
       "translatedAtSha": "170711513b3529e0e0c3797a3afda5bd0cf88c87"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 32040,
-      "lastSeenSha": "79c038b63a4b22982b11aeaf431aa167653dbdfc",
+      "size": 32334,
+      "lastSeenSha": "c7208871b48ec6bccdc62ac2499713c67157865b",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -575,8 +575,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
-      "size": 6220,
-      "lastSeenSha": "a30fbf10998ba06ca700831058feebcffb58a053",
+      "size": 5672,
+      "lastSeenSha": "4e37dd8bb0f7fb33088ca908e2e2fd9ec46d7a21",
       "translatedAtSha": null
     },
     {
@@ -681,6 +681,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.320",
+      "publishedAt": "2026-12-23",
+      "lastSeenBodySha": "9adbb105973e",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.319",
       "publishedAt": "2026-12-22",
       "lastSeenBodySha": "6d24680cced1",
@@ -762,7 +769,7 @@
       "publishedAt": "2026-12-12",
       "lastSeenBodySha": "e608478b3c39",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.307",
