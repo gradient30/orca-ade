@@ -1,15 +1,15 @@
 {
   "capturedAt": "2026-12-23",
   "officialRef": "main",
-  "docsTreeSha": "569dad1416ae41a45c39650c8e537f4709c23f45",
+  "docsTreeSha": "b9119b2df597fc6e4800a86463b8475cb907339c",
   "docs": [
     {
       "slug": "activity",
       "section": "notify",
       "kind": "official",
       "officialPath": "docs/site/content/docs/activity.mdx",
-      "size": 3136,
-      "lastSeenSha": "121893a800cce7c1dead2adbc78e1b8fc4064b64",
+      "size": 3352,
+      "lastSeenSha": "8744c971ad8f9262a291203beff1a9f42fed940e",
       "translatedAtSha": "8a622c06ef8af321717514007a7e3bd0346beb27"
     },
     {
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 29439,
-      "lastSeenSha": "838aa2089a65ec2088c283cc27c5a5ba13f6f334",
+      "size": 29763,
+      "lastSeenSha": "8f168a823ff421a0abda467093618c48ca0a0238",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -125,8 +125,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/design-mode.mdx",
-      "size": 2517,
-      "lastSeenSha": "c5e93ec2e60484e4b4119dcf690dfd36a198dce6",
+      "size": 2525,
+      "lastSeenSha": "0e86e44fa065ecc92db48416fd288467b1159ab8",
       "translatedAtSha": "2bd8318db6305517d23b5addb39da86416c7e6f1"
     },
     {
@@ -134,8 +134,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/overview.mdx",
-      "size": 10538,
-      "lastSeenSha": "e7e95184a42e72231979594607aae2ece6d74ce0",
+      "size": 10562,
+      "lastSeenSha": "c7f266cc722d53c9b98a814850b49dd795c0aac7",
       "translatedAtSha": "5edb40f296299ba354e8cbf8dff65d24be786a6e"
     },
     {
@@ -143,8 +143,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/profiles.mdx",
-      "size": 5781,
-      "lastSeenSha": "8fae05add828a2d1ca0859376720af1659103ed4",
+      "size": 5829,
+      "lastSeenSha": "aec02c17d4764f01bc88297cf9a9365c2682c553",
       "translatedAtSha": "ad1e7570b2e0c78b55eefc4184387a77b0771973"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 18186,
-      "lastSeenSha": "56c9b5eb64e8be16d9b327a726e0665dc403fdf6",
+      "size": 18634,
+      "lastSeenSha": "4d78eabb4f03223faf35ddf90d0f1accf80f68e5",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -179,8 +179,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/overview.mdx",
-      "size": 5791,
-      "lastSeenSha": "531f104d97fcb881f52977fd5f5e03fc9add8e0d",
+      "size": 5863,
+      "lastSeenSha": "e668f296b5a79c48cd494f5688ff848462ba9e91",
       "translatedAtSha": "55a1f6640e60a0570d545b439bbb40b56fedec85"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 43238,
-      "lastSeenSha": "be2945d6043a4a4125a3e57fce1bfd3edf00c25d",
+      "size": 43602,
+      "lastSeenSha": "64f77b97b979c00bce0a1264f19b38c4b32b2c4a",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -305,8 +305,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/orca-yaml.mdx",
-      "size": 17656,
-      "lastSeenSha": "6b202722a7b8da041f41093e055ad2d06f0d61da",
+      "size": 18770,
+      "lastSeenSha": "2566d0eef6021a13c2e456442a9ae15e0d0e170a",
       "translatedAtSha": "0cc790121b2f113388c3ceca75967a0899cf784e"
     },
     {
@@ -512,8 +512,8 @@
       "section": "trouble",
       "kind": "official",
       "officialPath": "docs/site/content/docs/troubleshooting.mdx",
-      "size": 7732,
-      "lastSeenSha": "3f5212e0881ba541ec9c4507728039048ab66a53",
+      "size": 7740,
+      "lastSeenSha": "6476096b76193c1d20aa7adf3aaa9427457a1861",
       "translatedAtSha": "18e4c2a4d9843e42da7830a45c17e8f95dd70af2"
     },
     {
@@ -575,8 +575,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
-      "size": 5672,
-      "lastSeenSha": "4e37dd8bb0f7fb33088ca908e2e2fd9ec46d7a21",
+      "size": 6236,
+      "lastSeenSha": "bea515a0e0207705ef6633fce615488f028553b4",
       "translatedAtSha": null
     },
     {
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 15858,
-      "lastSeenSha": "d4318bfdb76d2e71c918aef2dd71c6b4905b7b01",
+      "size": 15975,
+      "lastSeenSha": "2ed2a4296e78a1f79a72870dac67ae1f52a4c44f",
       "translatedAtSha": null
     },
     {
@@ -681,9 +681,16 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.321",
+      "publishedAt": "2026-12-23",
+      "lastSeenBodySha": "aa0c430932d2",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.320",
       "publishedAt": "2026-12-23",
-      "lastSeenBodySha": "9adbb105973e",
+      "lastSeenBodySha": "cee53bc7a3e5",
       "translatedAtBodySha": null,
       "yanked": false
     },
@@ -762,7 +769,7 @@
       "publishedAt": "2026-12-13",
       "lastSeenBodySha": "c7bcf17656b4",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.308",

@@ -11,14 +11,27 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.321",
+    "date": "2026-12-23",
+    "dateLabel": "2026年12月23日",
+    "title": "Customizable sidebar sections, draggable termina…",
+    "highlights": [
+      "This patch includes everything from [v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320), including the option to show or hide sidebar sections and drag terminal panes between tabs without losing your session.",
+      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal.",
+      "> 🪟 **Windows ARM64** stays on version 1.4.317 in this release."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.321",
+    "href": "/docs/changelog#v1-4-321"
+  },
+  {
     "tag": "v1.4.320",
     "date": "2026-12-23",
     "dateLabel": "2026年12月23日",
     "title": "Customizable sidebar sections, draggable termina…",
     "highlights": [
-      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.",
-      "Choose which sections appear in your left sidebar, and drag **Bots** or **Threads** taller to give them more room. You can also drag a live terminal pane into another tab and keep its session, chat, and draft.",
-      "Plus: 用量限制ed chats can continue after you switch accounts, pinch-to-zoom in browser tabs, and updated phone chats, Tasks, and Home."
+      "Choose which sections your left sidebar shows, and drag terminal panes between tabs without losing your session.",
+      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal.",
+      "> 🪟 **Windows ARM64** stays on version 1.4.317 in this release."
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.320",
     "href": "/docs/changelog#v1-4-320"
@@ -61,19 +74,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.317",
     "href": "/docs/changelog#v1-4-317"
-  },
-  {
-    "tag": "v1.4.316",
-    "date": "2026-12-20",
-    "dateLabel": "2026年12月20日",
-    "title": "Polished bot folders 📁, dependable WSL reconnec…",
-    "highlights": [
-      "Drag bots between folders and drop them before, after or inside a folder, and sign in to Claude straight from a bot chat. On Windows, Reconnect brings your WSL 宿主 back 一经 it's available. Try the new experimental Threads view 当你 just want a quick conversation from the left sidebar, no project or bot needed. Also in this release:",
-      "Plus: a clearer 源码管理, a prompt-first agent launcher and many fixes.",
-      "🤖 **Bots, Claude and Codex:** Bot folders look more polished, and you can drag bots between folders and drop them before, after or inside a folder, with bots and folders sharing one Manual order. Signing in to Claude from a bot chat starts 立即, deleting a bot finishes quickly, and the **+** menu explains when a group chat needs another bot."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.316",
-    "href": "/docs/changelog#v1-4-316"
   }
 ];
 

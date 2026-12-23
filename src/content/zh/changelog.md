@@ -8,13 +8,14 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.321](#v1-4-321) | 2026年12月23日 | Customizable sidebar sections, draggable termina… |
 | [v1.4.320](#v1-4-320) | 2026年12月23日 | Customizable sidebar sections, draggable termina… |
 | [v1.4.319](#v1-4-319) | 2026年12月22日 | Agent auto updates, experimental threads |
 | [v1.4.318](#v1-4-318) | 2026年12月22日 | Redesigned mobile chat 📱, queued bot messages o… |
 | [v1.4.317](#v1-4-317) | 2026年12月21日 | Answer your bots right from Items 💬, plus Check… |
-| [v1.4.316](#v1-4-316) | 2026年12月20日 | Polished bot folders 📁, dependable WSL reconnec… |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.316](#v1-4-316) | — | Polished bot folders 📁, dependable WSL reconnec… |
 | [v1.4.315](#v1-4-315) | — | Meet Bot Folders 📁! Plus video notes you can se… |
 | [v1.4.314](#v1-4-314) | — | Spin up workspaces up to 22x faster ⚡! Plus back… |
 | [v1.4.313](#v1-4-313) | — | Files from your bots, right in Telegram, Feishu/… |
@@ -107,19 +108,76 @@
 
 ## 完整中文日志 {#full-notes}
 
+## v1.4.321 Customizable sidebar sections, draggable termina… {#v1-4-321}
+
+2026年12月23日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.321)
+
+### Customizable sidebar sections, draggable terminal panes {#v1-4-321-customizable-sidebar-sections-draggable-terminal-panes}
+
+This patch includes everything from [v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320), including the option to show or hide sidebar sections and drag terminal panes between tabs without losing your session.
+
+> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal.
+>
+> 🪟 **Windows ARM64** stays on version 1.4.317 in this release.
+
+#### New in v1.4.321 {#v1-4-321-new-in-v1-4-321}
+
+- 💬 **Close bot side chats from the command line:** Run `orca bot chats close <chat-id>...`, or ask a bot to clean up, to close up to 100 side chats at 一次. Chats still in use stay open, history is kept, and `orca bot chats open <chat-id>` brings one back. Desktop and phone chat lists also put 打开的聊天s first and closed ones last; 手机 change arrives over the air, with nothing to install on your phone.
+- 🤖 **Agent logos on worker rows:** Workers under an assistant 在侧栏中 show the logo of Agent they run, such as Claude, Codex, or Antigravity, right before their name.
+
+#### Recent releases {#v1-4-321-recent-releases}
+
+**[v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320)**
+
+- 🗂️ Customizable left sidebar sections (**Projects**, **Bots**, and **Threads**) you can show, hide, and resize
+- 🪟 Drag live terminal panes between tabs while keeping your session, chat, and draft intact
+- 🔄 Continue 用量限制ed chats and terminals in place after switching host accounts
+
+**[v1.4.319](https://github.com/stablyai/orca/releases/tag/v1.4.319)**
+
+- 🔄 Agent CLI auto-updates 默认开启 for Claude Code, with reminders for other agents
+- 🖼️ Preview generated bot pictures before saving
+- ⌨️ Arrow-key and Enter navigation in Items search
+
+#### Bug fixes {#v1-4-321-bug-fixes}
+
+- 🗂️ **Sidebar:** Folded assistant rows show **Needs you**, **Working**, or their time, with failed workers marked on their own rows. The fold arrow sits in the same place on every row.
+- 🔀 **源码管理:** The detached HEAD tooltip is one short line.
+
+### 本版本改动 {#v1-4-321-changed}
+
+#### ✈️ Bots & chats {#v1-4-321--bots-chats}
+
+Command-line closing for bot side chats and shared open-first chat ordering across desktop and phone.
+
+- 新增（bots）：close side chats from the command line（[@bainos](https://github.com/bainos)，[#73447](https://github.com/stablyai/orca/pull/73447)）
+
+#### 🗂️ Sidebar & 源码管理 {#v1-4-321--sidebar-}
+
+Agent logos on worker rows, calmer folded assistant rows, consistent fold-arrow placement, and a concise detached HEAD tooltip.
+
+- 新增（sidebar）：show which agent a worker runs on its row（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#78805](https://github.com/stablyai/orca/pull/78805)）
+- Stop marking a folded assistant row as failed（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#78428](https://github.com/stablyai/orca/pull/78428)）
+- Keep 侧栏 fold arrow in one place on every row（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#78445](https://github.com/stablyai/orca/pull/78445)）
+- 修复（sidebar）：shorten the detached HEAD tooltip（[@Jinwoo-H](https://github.com/Jinwoo-H)，[#78771](https://github.com/stablyai/orca/pull/78771)）
+
+### 新贡献者 {#v1-4-321-contributors}
+
+- [@bainos](https://github.com/bainos) 首次贡献于 [#73447](https://github.com/stablyai/orca/pull/73447)
+
+**完整变更对照：** [v1.4.320...v1.4.321](https://github.com/stablyai/orca/compare/v1.4.320...v1.4.321)
+
 ## v1.4.320 Customizable sidebar sections, draggable termina… {#v1-4-320}
 
 2026年12月23日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.320)
 
 ### Customizable sidebar sections, draggable terminal panes {#v1-4-320-customizable-sidebar-sections-draggable-terminal-panes}
 
-> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.
+Choose which sections your left sidebar shows, and drag terminal panes between tabs without losing your session.
 
-Choose which sections appear in your left sidebar, and drag **Bots** or **Threads** taller to give them more room. You can also drag a live terminal pane into another tab and keep its session, chat, and draft.
-
-Plus: 用量限制ed chats can continue after you switch accounts, pinch-to-zoom in browser tabs, and updated phone chats, Tasks, and Home.
-
-> Windows ARM64 stays on version 1.4.317 in this release.
+> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal.
+>
+> 🪟 **Windows ARM64** stays on version 1.4.317 in this release.
 
 #### New in this release {#v1-4-320-new-in-this-release}
 
@@ -147,6 +205,7 @@ Plus: 用量限制ed chats can continue after you switch accounts, pinch-to-zoom
 
 #### Bug fixes {#v1-4-320-bug-fixes}
 
+- 🍎 **Older macOS versions:** Chats load on Macs running macOS below 14.6. Orca now includes its own copy of SQLite, the database library that reads your chats, with its Bun AOT runtime.
 - 🤖 **Agents and chats:** Chat scroll stays anchored as earlier messages or images resize, and outdated CLI agents appear 在聊天中 and bot pickers with an **Update CLI for chat** note. Claude Enterprise seats show spend without a reported limit, and Antigravity keeps your effort setting across account switches.
 - 🗂️ **Sidebar, terminals and settings:** Sidebar drag reordering and nesting respond 立即, worker rows show their task name and status, and the Items list stays steady when changing filters. Terminal status follows dragged panes, and `git worktree add` checkouts resolve cleanly.
 - ✈️ **Bots and connectors:** Group chats keep going when a member hits a rate limit and show 当它 resets, and group member questions appear in the room dock. Search matches unspaced words in Bots and Items.
