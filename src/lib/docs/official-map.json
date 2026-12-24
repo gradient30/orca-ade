@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-24",
   "officialRef": "main",
-  "docsTreeSha": "3cc19d59dfbac656a942d82569b9e260e8681937",
+  "docsTreeSha": "0d2c5221a0f178b47d6fed5a99487f140b8f1654",
   "docs": [
     {
       "slug": "activity",
@@ -152,8 +152,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/automations.mdx",
-      "size": 9200,
-      "lastSeenSha": "449593f1cbb9b56ae5ee013dd9a90d3ee00e08f3",
+      "size": 9521,
+      "lastSeenSha": "65bb4700eb82245ec3d3d116e53dae6842ad4ffa",
       "translatedAtSha": "c69f367121dc928787d0f83a3709ef86f862cff8"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 18932,
-      "lastSeenSha": "ef45907534f51e20cbf150107c92da5c0a16efda",
+      "size": 19158,
+      "lastSeenSha": "6a55b288d8fd6fe96669599e505e74448c22c14e",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 45279,
-      "lastSeenSha": "59cd8779bb17c824b84135405f57d2c1b415c376",
+      "size": 45755,
+      "lastSeenSha": "3ec9d58554e5c43b224101dade501ce8bb8a495f",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -305,8 +305,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/orca-yaml.mdx",
-      "size": 19648,
-      "lastSeenSha": "e695ffa0a9d7e9313b44f4f40a3468653c2a7727",
+      "size": 19872,
+      "lastSeenSha": "19bcdd635bcf686a19ce250dd463898533131e56",
       "translatedAtSha": "0cc790121b2f113388c3ceca75967a0899cf784e"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 34379,
-      "lastSeenSha": "55fc963e370ef5db376095e6d064c9724efc6e52",
+      "size": 48988,
+      "lastSeenSha": "159c11a8e9c784e9db40801e3288551554933a2c",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -575,8 +575,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
-      "size": 6236,
-      "lastSeenSha": "bea515a0e0207705ef6633fce615488f028553b4",
+      "size": 6727,
+      "lastSeenSha": "d408fd05aa2806f4e470677801c02537ee65a8fa",
       "translatedAtSha": null
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 11939,
-      "lastSeenSha": "fee1e629fa00644633c8bd0ec6b47a2e4abc658f",
+      "size": 12416,
+      "lastSeenSha": "ca3cf24757877f127c1e41648d6ee6811a71454c",
       "translatedAtSha": null
     },
     {
@@ -638,8 +638,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/use-cases.mdx",
-      "size": 13919,
-      "lastSeenSha": "e6c9ef729f2e66f7de18958f48060ba235e77df1",
+      "size": 15717,
+      "lastSeenSha": "b10101b21e947960e79ba4286e653c3f514fe283",
       "translatedAtSha": null
     },
     {
@@ -680,6 +680,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.322",
+      "publishedAt": "2026-12-24",
+      "lastSeenBodySha": "5561d651b361",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.321",
       "publishedAt": "2026-12-23",
@@ -762,7 +769,7 @@
       "publishedAt": "2026-12-14",
       "lastSeenBodySha": "3c9530f7f355",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.309",

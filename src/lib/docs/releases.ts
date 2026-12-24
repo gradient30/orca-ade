@@ -11,6 +11,17 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.322",
+    "date": "2026-12-24",
+    "dateLabel": "2026年12月24日",
+    "title": "Cross-window dragging, reopen closed chats and M…",
+    "highlights": [
+      "详见下方完整中文日志。"
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.322",
+    "href": "/docs/changelog#v1-4-322"
+  },
+  {
     "tag": "v1.4.321",
     "date": "2026-12-23",
     "dateLabel": "2026年12月23日",
@@ -61,19 +72,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.318",
     "href": "/docs/changelog#v1-4-318"
-  },
-  {
-    "tag": "v1.4.317",
-    "date": "2026-12-21",
-    "dateLabel": "2026年12月21日",
-    "title": "Answer your bots right from Items 💬, plus Check…",
-    "highlights": [
-      "Hover a **Needs you** item in the Items panel to answer your bot right in its card, and press Cmd+F / Ctrl+F to search your items. Also in this release:",
-      "Plus: Codex Sign in again, a Mistral Vibe budget meter, Feishu/Lark through your own gateway and many fixes.",
-      "🤖 **Bots and Items:** Hover a **Needs you** item to answer right in its card, hover any other item to preview its description, and press Cmd+F / Ctrl+F to search the Items panel. Rename a bot's tool from its Connectors page, and press Backspace to remove a \"Replying to\" tag."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.317",
-    "href": "/docs/changelog#v1-4-317"
   }
 ];
 
