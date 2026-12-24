@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-23",
+  "capturedAt": "2026-12-24",
   "officialRef": "main",
-  "docsTreeSha": "49039429562a9e93b219bceb236749d9075fe2a8",
+  "docsTreeSha": "be8eb85caab71b3c9f8dc411b19c1bafaa4e41f1",
   "docs": [
     {
       "slug": "activity",
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 29763,
-      "lastSeenSha": "8f168a823ff421a0abda467093618c48ca0a0238",
+      "size": 29898,
+      "lastSeenSha": "d8a0b19e3a949b952914ec64a2777d2afc0991aa",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 43968,
-      "lastSeenSha": "233e47f26adb330df6c8c2f2cabe71a842410f51",
+      "size": 45279,
+      "lastSeenSha": "59cd8779bb17c824b84135405f57d2c1b415c376",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -332,8 +332,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/tabs-panes-splits.mdx",
-      "size": 3735,
-      "lastSeenSha": "9bb9ea32144b4c114b2d0332581737045348198e",
+      "size": 3930,
+      "lastSeenSha": "14bf54ccd418cb2d551e6357cd42944807abbe3b",
       "translatedAtSha": "b7cb69a531e9debbc5419b90156d7b4fe346d6f0"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 34019,
-      "lastSeenSha": "92c2bb1644a9cf201dfd7cfcad4196ead7e68a42",
+      "size": 34339,
+      "lastSeenSha": "bc633e6826390170c693d7bb5db99c0548b667c6",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -485,8 +485,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/ssh.mdx",
-      "size": 22916,
-      "lastSeenSha": "933a7be7d9f55ecf076c987281aebe5e8f343036",
+      "size": 23093,
+      "lastSeenSha": "1fc660b1a4cbdfa35795af4c1018efe56efc81d6",
       "translatedAtSha": "1d2fbbca59700146f2f6e61acdac6b11f7a6353a"
     },
     {
@@ -593,8 +593,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/wsl-hosts.mdx",
-      "size": 4186,
-      "lastSeenSha": "f4ea03e05c4cb8865063d1cf381bf0e951e69e5f",
+      "size": 4235,
+      "lastSeenSha": "5790c130be7c908a553c9ec5f75455d2fc13768a",
       "translatedAtSha": null
     },
     {
