@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-24",
+  "capturedAt": "2026-12-25",
   "officialRef": "main",
-  "docsTreeSha": "0d2c5221a0f178b47d6fed5a99487f140b8f1654",
+  "docsTreeSha": "c81e49de9b1c4922920f73b9ccfb55bbca35b7b0",
   "docs": [
     {
       "slug": "activity",
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 19158,
-      "lastSeenSha": "6a55b288d8fd6fe96669599e505e74448c22c14e",
+      "size": 19367,
+      "lastSeenSha": "f4beca0d58e02b51a078eb51aa23521e84fc1d58",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 45755,
-      "lastSeenSha": "3ec9d58554e5c43b224101dade501ce8bb8a495f",
+      "size": 45847,
+      "lastSeenSha": "60896918ae67d42edaa1546ef55d3cf3e3070359",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -305,8 +305,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/orca-yaml.mdx",
-      "size": 19872,
-      "lastSeenSha": "19bcdd635bcf686a19ce250dd463898533131e56",
+      "size": 19895,
+      "lastSeenSha": "e511b7808b237ea59d0407169b282ada25a86f2a",
       "translatedAtSha": "0cc790121b2f113388c3ceca75967a0899cf784e"
     },
     {
@@ -332,8 +332,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/tabs-panes-splits.mdx",
-      "size": 3930,
-      "lastSeenSha": "14bf54ccd418cb2d551e6357cd42944807abbe3b",
+      "size": 4381,
+      "lastSeenSha": "67f314864304deb5ef1143e8d71b1fb8d62c5631",
       "translatedAtSha": "b7cb69a531e9debbc5419b90156d7b4fe346d6f0"
     },
     {
@@ -350,8 +350,8 @@
       "section": "notify",
       "kind": "official",
       "officialPath": "docs/site/content/docs/notifications.mdx",
-      "size": 4124,
-      "lastSeenSha": "a77ba1353a66f123b089d0ed3cf57d5ff62996ca",
+      "size": 4217,
+      "lastSeenSha": "59c685b0fadab70571039487568a726c9557fbc7",
       "translatedAtSha": "e3aa8da76c49720ab4920307b2d10b2f506fbedb"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 10822,
-      "lastSeenSha": "9053108f7b2cd168b464bfba73d56b8dccb24bb1",
+      "size": 13101,
+      "lastSeenSha": "fc3986fbe6c44ed089d9b05fef0f0c17542cdd2d",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -602,8 +602,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/connectors.mdx",
-      "size": 16065,
-      "lastSeenSha": "021b5120003c620ce644bc1efa4a79de0965e5dc",
+      "size": 16436,
+      "lastSeenSha": "b1ab3e0f38a0ac5449514820c9652a0371ec14d0",
       "translatedAtSha": null
     },
     {
