@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.323",
+    "date": "2026-12-25",
+    "dateLabel": "2026年12月25日",
+    "title": "Pinned bots, clearer “Needs You” badges, Claude …",
+    "highlights": [
+      "Pin your favorite bots, see which ones need you and track Claude subagents in ultramode. Codex chats with large images scroll more smoothly, and remote terminals open faster 当 server is busy.",
+      "> 💡 **Tip** — Press **⌘⇧T** on Mac or **Ctrl+Shift+T** 在 Windows 上 与 Linux to reopen a closed chat.",
+      "> **Missing Claude Opus 5.6?** Run `claude update` in a terminal."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.323",
+    "href": "/docs/changelog#v1-4-323"
+  },
+  {
     "tag": "v1.4.322",
     "date": "2026-12-24",
     "dateLabel": "2026年12月24日",
@@ -59,19 +72,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.319",
     "href": "/docs/changelog#v1-4-319"
-  },
-  {
-    "tag": "v1.4.318",
-    "date": "2026-12-22",
-    "dateLabel": "2026年12月22日",
-    "title": "Redesigned mobile chat 📱, queued bot messages o…",
-    "highlights": [
-      "Chats on your phone are easier to read: one clear type scale, fewer boxes, and a card at the end of each turn listing the files it changed. It arrives over the air, nothing to install. Also in this release:",
-      "Plus: shared Codex servers 在 Windows 上, Shift+Enter in PowerShell, 新聊天 tools for Telegram and Feishu/Lark bots, and many fixes.",
-      "> Windows ARM64 stays on version 1.4.317 in this release."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.318",
-    "href": "/docs/changelog#v1-4-318"
   }
 ];
 

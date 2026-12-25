@@ -1,15 +1,15 @@
 {
   "capturedAt": "2026-12-25",
   "officialRef": "main",
-  "docsTreeSha": "aeb003c4cf3441d9598d5e83d78c58670dad4763",
+  "docsTreeSha": "a119cf0f17ec727eb571d31f9f133b283ebbe8d0",
   "docs": [
     {
       "slug": "activity",
       "section": "notify",
       "kind": "official",
       "officialPath": "docs/site/content/docs/activity.mdx",
-      "size": 3379,
-      "lastSeenSha": "fb7dee08184e8990e9d3e5810deba8d9ca944982",
+      "size": 3646,
+      "lastSeenSha": "3ea4785db56d3a7d7b03cb5e9a635c78e8788f9c",
       "translatedAtSha": "8a622c06ef8af321717514007a7e3bd0346beb27"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 15027,
-      "lastSeenSha": "dd60a6a1d9da8f07b688d9e1d9bcf1195269a94f",
+      "size": 15220,
+      "lastSeenSha": "c66ec73f8aa020d5b972622e698a14b193cfff7d",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 12416,
-      "lastSeenSha": "ca3cf24757877f127c1e41648d6ee6811a71454c",
+      "size": 12541,
+      "lastSeenSha": "4f47da7342e9c0261cef425dba614fe7801ef59f",
       "translatedAtSha": null
     },
     {
@@ -680,6 +680,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.323",
+      "publishedAt": "2026-12-25",
+      "lastSeenBodySha": "cedc63114b7c",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.322",
       "publishedAt": "2026-12-24",
@@ -748,21 +755,21 @@
       "publishedAt": "2026-12-17",
       "lastSeenBodySha": "9cf58e2db6b2",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.312",
       "publishedAt": "2026-12-16",
       "lastSeenBodySha": "d94dffd2118f",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.311",
       "publishedAt": "2026-12-15",
       "lastSeenBodySha": "e165a63c023e",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.310",
