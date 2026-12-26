@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-25",
+  "capturedAt": "2026-12-26",
   "officialRef": "main",
-  "docsTreeSha": "a119cf0f17ec727eb571d31f9f133b283ebbe8d0",
+  "docsTreeSha": "9d24157335ca6b497eeaf284051059c6abfcb9db",
   "docs": [
     {
       "slug": "activity",
@@ -341,8 +341,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/worktrees.mdx",
-      "size": 20092,
-      "lastSeenSha": "46bc52eaf07c77465056f7c44351cd56e661bfc7",
+      "size": 20105,
+      "lastSeenSha": "b9bdd457e8a3a081ef48be9be13d5e9aec49eb2e",
       "translatedAtSha": "039ace59984400b05c45654ca07413c7c85dc66e"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 27928,
-      "lastSeenSha": "c39796caba00ee2d65f42d712a127634bd57c8b3",
+      "size": 28066,
+      "lastSeenSha": "4cc7b8e17a3a7ded4f79235ee43254b0a96a3c69",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 12541,
-      "lastSeenSha": "4f47da7342e9c0261cef425dba614fe7801ef59f",
+      "size": 12998,
+      "lastSeenSha": "07b2c98b8c6e4c5869b2fdc828de2a7048fd494d",
       "translatedAtSha": null
     },
     {
