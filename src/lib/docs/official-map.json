@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-26",
   "officialRef": "main",
-  "docsTreeSha": "9d24157335ca6b497eeaf284051059c6abfcb9db",
+  "docsTreeSha": "2e1998eafb108e541391384eca4681c8ab700cfa",
   "docs": [
     {
       "slug": "activity",
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 31166,
-      "lastSeenSha": "436a9063389fd4008d87a224f1abb52071cad417",
+      "size": 31681,
+      "lastSeenSha": "9a26ca715828d3c21a7dd8e3282d92602fb21b1e",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -152,8 +152,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/automations.mdx",
-      "size": 9521,
-      "lastSeenSha": "65bb4700eb82245ec3d3d116e53dae6842ad4ffa",
+      "size": 9654,
+      "lastSeenSha": "a306d0c3d263b9c4fee19e52244c312c6ce49a9a",
       "translatedAtSha": "c69f367121dc928787d0f83a3709ef86f862cff8"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 19367,
-      "lastSeenSha": "f4beca0d58e02b51a078eb51aa23521e84fc1d58",
+      "size": 19540,
+      "lastSeenSha": "f979a53aa5bd0e981a1295b8727b7c537dc2b5a3",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 26280,
-      "lastSeenSha": "aa7c5a0aa9ac6df0e086230998d5502d7b38dbfe",
+      "size": 26399,
+      "lastSeenSha": "9b74c790e9ab05e69839966efb5b24ac2f757742",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -485,8 +485,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/ssh.mdx",
-      "size": 23093,
-      "lastSeenSha": "1fc660b1a4cbdfa35795af4c1018efe56efc81d6",
+      "size": 23469,
+      "lastSeenSha": "f85b5c8cdc2f5f9d556decd848bde27aa4043217",
       "translatedAtSha": "1d2fbbca59700146f2f6e61acdac6b11f7a6353a"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 15220,
-      "lastSeenSha": "c66ec73f8aa020d5b972622e698a14b193cfff7d",
+      "size": 16720,
+      "lastSeenSha": "1bf698af85b6c1c2a78af6b1fccb9a3b3dbc0472",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -548,8 +548,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/hermes.mdx",
-      "size": 4747,
-      "lastSeenSha": "2d2d3591cda70db60434091437d7ca6207be6de2",
+      "size": 4849,
+      "lastSeenSha": "cd30ef5ec633c8e303a1e919a63d58a0a85dcc2b",
       "translatedAtSha": "262c42ea71819716fd7c74fd70737b651cc9725c"
     },
     {
@@ -674,8 +674,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/plugins/publish.mdx",
-      "size": 7171,
-      "lastSeenSha": "55fab71b685b504cf5b739190c64d430094bb058",
+      "size": 7320,
+      "lastSeenSha": "0753e9f4a047b5429047b1f6e2c0bfa8d72d409d",
       "translatedAtSha": null
     }
   ],
