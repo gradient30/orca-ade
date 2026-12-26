@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-26",
   "officialRef": "main",
-  "docsTreeSha": "2e1998eafb108e541391384eca4681c8ab700cfa",
+  "docsTreeSha": "39575915fe1f0d54d2d549f8e5aeead9e0c81b90",
   "docs": [
     {
       "slug": "activity",
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 8690,
-      "lastSeenSha": "9011ce274cb2c1fffbcc972170150edff278d033",
+      "size": 9144,
+      "lastSeenSha": "a5e8250857c5691282a6ebdc4f16ad812f465986",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -161,8 +161,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/computer-use.mdx",
-      "size": 12350,
-      "lastSeenSha": "727e1bc644a8777bbf5f74cfa49f66e6637de6c7",
+      "size": 12424,
+      "lastSeenSha": "7a11fa626188d379773159c9b160c687d262dd5d",
       "translatedAtSha": "f6ff8fdf8c29d6e0527415a635635cf68c1f6560"
     },
     {
@@ -179,8 +179,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/overview.mdx",
-      "size": 5863,
-      "lastSeenSha": "e668f296b5a79c48cd494f5688ff848462ba9e91",
+      "size": 5977,
+      "lastSeenSha": "401061edd8e32fc56dafec9618a1be667fe3e530",
       "translatedAtSha": "55a1f6640e60a0570d545b439bbb40b56fedec85"
     },
     {
@@ -197,8 +197,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/skills.mdx",
-      "size": 12805,
-      "lastSeenSha": "3d5de75ec098642976ee3732c48196b75b02e18a",
+      "size": 12909,
+      "lastSeenSha": "00df6218a4fa2336458a39b83b417d2359d5289c",
       "translatedAtSha": "30e07bf2fa35872d474b930fd277779a62f2e75f"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 26399,
-      "lastSeenSha": "9b74c790e9ab05e69839966efb5b24ac2f757742",
+      "size": 26852,
+      "lastSeenSha": "a7803d2ed906451df1b9620b8ff8bc1674679da4",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 28066,
-      "lastSeenSha": "4cc7b8e17a3a7ded4f79235ee43254b0a96a3c69",
+      "size": 28753,
+      "lastSeenSha": "0d9d8df6bd643b580756571df941f7a71aef2867",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 48988,
-      "lastSeenSha": "159c11a8e9c784e9db40801e3288551554933a2c",
+      "size": 49014,
+      "lastSeenSha": "7905321e931462b9a01ebaba38bf66fef1f1111d",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 16720,
-      "lastSeenSha": "1bf698af85b6c1c2a78af6b1fccb9a3b3dbc0472",
+      "size": 17086,
+      "lastSeenSha": "2a3aa696a04d5c7be68c7f6149a83a60a9ccf473",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -530,8 +530,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/antigravity-accounts.mdx",
-      "size": 3043,
-      "lastSeenSha": "8df2d255943b54d717f2afcf9185edfb69cf794c",
+      "size": 3047,
+      "lastSeenSha": "08b81e7acd8559f21eadc946c7e6ad5c2792dcf8",
       "translatedAtSha": "050df5077c31e698e131dcaf36533d695fbc3fa8"
     },
     {
