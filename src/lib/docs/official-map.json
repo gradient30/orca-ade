@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-26",
+  "capturedAt": "2026-12-27",
   "officialRef": "main",
-  "docsTreeSha": "39575915fe1f0d54d2d549f8e5aeead9e0c81b90",
+  "docsTreeSha": "720304c8ed4523d9da0d77ab201ec56180b35c3b",
   "docs": [
     {
       "slug": "activity",
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 17086,
-      "lastSeenSha": "2a3aa696a04d5c7be68c7f6149a83a60a9ccf473",
+      "size": 17511,
+      "lastSeenSha": "ad2ab02f5961921b170aef99dd75c093b8f77c42",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
