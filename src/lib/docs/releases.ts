@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.324",
+    "date": "2026-12-27",
+    "dateLabel": "2026年12月27日",
+    "title": "GitHub tasks to bots, more obvious agent-control…",
+    "highlights": [
+      "Kick off a bot to work on a GitHub issue or pull request straight from the **Tasks** page. You can also spot browser tabs Agent is driving at a glance and save workspace videos to your Android gallery.",
+      "> 💡 **Tip — Speed up terminal typing on 远程服务器:** Open **Settings → Terminal → Terminal interaction** and set **Predict typing in remote terminals** to **Auto**.",
+      "> 💡 **Tip — Let Agent use Orca's browser:** In **Settings → Browser → Agent browser use**, install the **Browser Use skill**. Then ask Agent to open your local app in Orca's browser and test a flow."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.324",
+    "href": "/docs/changelog#v1-4-324"
+  },
+  {
     "tag": "v1.4.323",
     "date": "2026-12-25",
     "dateLabel": "2026年12月25日",
@@ -59,19 +72,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.320",
     "href": "/docs/changelog#v1-4-320"
-  },
-  {
-    "tag": "v1.4.319",
-    "date": "2026-12-22",
-    "dateLabel": "2026年12月22日",
-    "title": "Agent auto updates, experimental threads",
-    "highlights": [
-      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.",
-      "Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.",
-      "🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **完全访问** open and keep working, including chats switched between Ask and 完全访问."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.319",
-    "href": "/docs/changelog#v1-4-319"
   }
 ];
 

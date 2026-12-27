@@ -8,13 +8,14 @@
 
 | 版本 | 日期 | 标题 |
 | --- | --- | --- |
+| [v1.4.324](#v1-4-324) | 2026年12月27日 | GitHub tasks to bots, more obvious agent-control… |
 | [v1.4.323](#v1-4-323) | 2026年12月25日 | Pinned bots, clearer “Needs You” badges, Claude … |
 | [v1.4.322](#v1-4-322) | 2026年12月24日 | Cross-window dragging, reopen closed chats and M… |
 | [v1.4.321](#v1-4-321) | 2026年12月23日 | Customizable sidebar sections, draggable termina… |
 | [v1.4.320](#v1-4-320) | 2026年12月23日 | Customizable sidebar sections, draggable termina… |
-| [v1.4.319](#v1-4-319) | 2026年12月22日 | Agent auto updates, experimental threads |
 
 更早版本（同步时保留，不删除）：
+| [v1.4.319](#v1-4-319) | — | Agent auto updates, experimental threads |
 | [v1.4.318](#v1-4-318) | — | Redesigned mobile chat 📱, queued bot messages o… |
 | [v1.4.317](#v1-4-317) | — | Answer your bots right from Items 💬, plus Check… |
 | [v1.4.316](#v1-4-316) | — | Polished bot folders 📁, dependable WSL reconnec… |
@@ -109,6 +110,1679 @@
 | [v1.4.216](#v1-4-216) | — | 窄窗口里状态栏保持单行 |
 
 ## 完整中文日志 {#full-notes}
+
+## v1.4.324 GitHub tasks to bots, more obvious agent-control… {#v1-4-324}
+
+2026年12月27日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.324)
+
+### GitHub tasks to bots, more obvious agent-controlled browser tabs, saving videos on Android {#v1-4-324-github-tasks-to-bots-more-obvious-agent-controlled-browser-tabs-saving-videos-on-android}
+
+Kick off a bot to work on a GitHub issue or pull request straight from the **Tasks** page. You can also spot browser tabs Agent is driving at a glance and save workspace videos to your Android gallery.
+
+> 💡 **Tip — Speed up terminal typing on 远程服务器:** Open **Settings → Terminal → Terminal interaction** and set **Predict typing in remote terminals** to **Auto**.
+>
+> 💡 **Tip — Let Agent use Orca's browser:** In **Settings → Browser → Agent browser use**, install the **Browser Use skill**. Then ask Agent to open your local app in Orca's browser and test a flow.
+>
+> 🪟 **Windows ARM64** stays on version 1.4.323 in this release.
+
+#### New in this release {#v1-4-324-new-in-this-release}
+
+#### 重点亮点 {#v1-4-324--}
+
+- **Send GitHub tasks to bots.** From any GitHub issue, pull request or project row in **Tasks**, open the menu beside **Start** and choose **Send to bot…** to pick a bot, add a note and start a 新聊天 with the link.
+- **Spot agent-driven browser tabs.** Browser tabs controlled by Agent show a soft violet inner glow and a larger cursor over the site icon in the tab strip.
+- **Save workspace videos to your Android gallery.** On Android 10 or later, choose **Save video** in a workspace video’s preview menu. **Needs a mobile app update** (not delivered over the air); **updating Orca on your computer is not enough**.
+- ✅ **Available now:** [Download the Android APK](https://orca.dev/download/android)
+- ⏳ **Google Play:** pending Google’s review
+- **Paste spreadsheet cells into Orca's Markdown editor.** They become an editable table.
+
+#### Bots and Activity {#v1-4-324-bots-and-activity}
+
+- **View bot files in Orca chat.** When a bot sends a file or image to Slack, Telegram, Feishu / Lark or iMessage while working, it appears directly in its Orca chat 在桌面与手机上. On your phone, these file cards arrive over the air 当你 update Orca on your computer.
+- **Pick up on your last bot item.** Each bot and group panel reopens the item you were viewing after restarting or updating Orca; choose **Back to Home** to return to Home.
+- **Start on Unreads in Activity.** **Activity** defaults to **Unreads** 一次 and remembers whether you prefer **Unreads** or **All**.
+
+#### Claude, agents and chat {#v1-4-324-claude-agents-and-chat}
+
+- **Clearer Claude subagents and workflow runs.** Running helper agents show a spinner, cleaner names and trimmed paths in the list above the message box, and opened subagent chats are clearly labeled **Read-only**.
+- **Automatic updates for more local CLIs.** When agent updates are set to **Auto**, Orca can also update verified local **Codex** npm installs on Apple silicon, **OpenCode 2** native installs 在 macOS 上 与 Linux, and native **Claude Code** app bundles 在 macOS 上 while idle.
+- **Paste files when launching on 已配对服务器.** Paste a copied file or screenshot into the launch card before starting Agent on a paired Orca server so Agent can read it 立即.
+
+#### Settings and workspaces {#v1-4-324-settings-and-workspaces}
+
+- **Dedicated Orca Account page in Settings.** Your Orca profile stays pinned at the bottom of **Settings** to open **Orca Account**, while **Stats & Usage** has its own entry under **Agents**.
+- **Add a WSL 发行版 during Windows setup.** First-run setup 在 Windows 上 offers adding an available WSL 发行版 as a host right from the Windows step (**Add WSL 发行版**).
+
+#### 性能 {#v1-4-324-performance}
+
+- **Lighter when idle and smoother Markdown.** Hidden windows defer background refreshes, idle file watchers sleep to use less CPU, long Markdown files open and scroll smoothly, and **Activity** displays 立即.
+
+#### 移动端 {#v1-4-324-mobile}
+
+- **Smarter Back navigation on your phone.** Pressing **Back** from a bot item’s chat or a chat opened from another chat walks back step by step through the item, list and previous chat, and prompts before discarding unsaved bot profile or memory edits. This arrives over the air 当你 update Orca on your computer.
+
+#### Bug fixes {#v1-4-324-bug-fixes}
+
+- **Browser launches on 已配对服务器.** Launch agents with long pasted text from Orca in the browser on a 已配对服务器.
+- **Agents and terminals.** Keep unsent **Codex** drafts intact in terminals at usage limits, pick an available account directly when continuing after a usage limit, and keep **Claude** replies complete when switching accounts.
+- **Remote hosts and WSL.** Show disconnected SSH servers with a **Connect** button in Remote Hosts when reconnect on launch is off, and offer **Retry** in WSL 终端 while login checks finish.
+- **Editor recovery.** Show a notice with **Open here** when unsaved editor text is waiting for an offline server or WSL 发行版 so you can open it 立即.
+- **Phone · over the air.** Render HTML attachments over 512 KiB as pages, open your default home page in new browser tabs, keep docked panels open after viewing a diff, keep command groups collapsible in opened chat turns, and make the chat prompt suggestion arrow easier to see. These arrive over the air 当你 update Orca on your computer.
+- **Phone · app update.** Smoother focus when returning to Feed on Android. **Needs a mobile app update** (not delivered over the air) — **updating Orca on your computer is not enough**. The Android APK (https://orca.dev/download/android) is available 立即; the Google Play update waits on Google review and may take 1–2 days.
+
+#### Recent releases {#v1-4-324-recent-releases}
+
+**[v1.4.323](https://github.com/stablyai/orca/releases/tag/v1.4.323)**
+
+- Pin favorite bots, group chats and folders 在侧栏中, and see pending requests with orange badges.
+- Drill down into Claude subagents and track their progress in ultramode.
+- Smoother scrolling in Codex chats with large images and faster remote terminal opens.
+
+**[v1.4.322](https://github.com/stablyai/orca/releases/tag/v1.4.322)**
+
+- Drag tabs, bots and workspaces between compatible Orca windows.
+- Reopen a closed chat with **⌘⇧T** on Mac or **Ctrl+Shift+T** 在 Windows 上 与 Linux.
+- Choose Muse Code for chats and bots.
+
+### 本版本改动 {#v1-4-324-changed}
+
+#### Bots, pins & Activity {#v1-4-324-bots-pins-activity}
+
+Send GitHub tasks to bots, view bot-shared files in Orca chat, and keep your place in bot items and Activity.
+
+- Show files an assistant sends to chat app in its Orca chat @Jinwoo-H #85405
+- Comment only on Linear issue Orca checked @nwparker #85355
+- Keep 文件夹 name in work list after a checkout @Jinwoo-H #85318
+- Move existing groups to an assistant's newly saved agent @Jinwoo-H #81722
+- Show the question of a waiting item 一经 it opens @Jinwoo-H #81645
+- Let a sandboxed Claude Look around save its suggestions @nwparker #85224
+- Make workspace card and bot row hover visible in dark mode @egublog #53208
+- Keep a bot's live session when a server reuses one session id @Advaita-G #85122
+- Keep a bot's instructions 当其 reopened chat is compacted @ArcueidMP #85117
+- Title a bot's chats by their own names @nwparker #85101
+- Distinguish quiet markers from code at list and quote boundaries @YichengQiao #85018
+- Preserve emphasis around spaced NO_REPLY examples @YichengQiao #84950
+- Drop a stale unnamed asker from turn the owner typed @nwparker #84969
+- Rank projects and groups by their newest activity under Recent order @rmrfmybrain #48627
+- Keep a chat's prompt open until every question on its item is answered @quangtran88 #79829
+- Keep indented NO_REPLY examples @YichengQiao #84919
+- Keep code examples before a trailing NO_REPLY marker @nwparker #84894
+- Send a GitHub issue or pull request to bot in 新聊天 @brennanb2025 #82635
+- Treat curl --data-raw as literal body text @yohangwak #84702
+- Open a group member's chat in its room on `bot chats open --focus` @impinethanku #84703
+- Key SOUL.md description state by bot home @JaviChulvi #84680
+- Keep a trailing NO_REPLY inside code blocks and inline code @xiaoyuCR7 #84649
+- Keep linking project skills @nwparker #84644
+- Keep a teammate's workspace open 当其 stream only dropped @nwparker #84607
+- Return image notes to item comment draft @YichengQiao #84542
+- Allow empty key placeholders in wrapped URLs @xiaoyuCR7 #84481
+- Keep a paired-server permission ask ahead of a 用量限制 stop @qybaihe #84348
+- Skip bot logins and recover partial GraphQL participant lookups @JaviChulvi #84410
+- Keep workers' open questions @EthanReedLabs #84368
+- Refuse a stale memory edit @nwparker #84482
+- Don't load thread details while hovering row controls @nwparker #84490
+- Put a new bot in its folder @nwparker #84356
+- Stop saying an open item couldn't be read @brennanb2025 #84111
+- Choose which browser opens @brennanb2025 #83981
+- Hide the workspace UUID in labels for folder projects @yohangwak #84266
+- Clear hidden completed child agents with their parent @schoeu #84223
+- Reuse bot room posts when a host refreshes the page @nwparker #84288
+- Point owner-canceled item refusal to owner's status menu @twohappy #84156
+- Normalize line endings in rewrittenPaths @xiaoyuCR7 #84151
+- Reuse unchanged bot group readers across room refreshes @nwparker #84190
+- Open a flagged file on bot's own server from Share bot @xiaoyuCR7 #84118
+- Keep triple-backtick inline code lines in item description previews @yohangwak #84011
+- Highlight the asking chat when Open in bot selects a newly opened split @AmethystLiang #84144
+- Say when a reminder was due @BTForIT #83916
+- Scope, throttle, and single-tx bot item detail reads @brennanb2025 #81681
+- Show a mail-woken reply at the bottom of room @nwparker #80809
+- Transfer the owner when `workspace set` moves a workspace under a bot home @shanchuan1 #82085
+- List the server 一次 when creating a bot in Orca Web @Arnobrizwan #83800
+- Show Activity 立即 the first time you open it @brennanb2025 #82987
+- Keep a bot run and its agent until Claude answers every background result @ArcueidMP #80918
+- Find older www.github.com links @nwparker #83934
+- Show group turns where a bot opened or closed chats @nwparker #83868
+- Open a group room in window that already holds it @impinethanku #80213
+- Keep side chats listed 在…时ir workers are active @erdtsieck #80050
+- Give Orca Account its own page and pin the profile in Settings @AmethystLiang #83887
+- Pin github.com host in PR Watch repo builders @JaviChulvi #83694
+- Remove an answered bot item @nwparker #82800
+- Use the bot's host for Orca Cloud sign-in @kuldeeprajput-dev #82233
+- 防止an answered questionholding a quiet agent under Needs you @nwparker #83711
+- Open a new bot's page after creating it in Orca Web @Arnobrizwan #83545
+- Keep collapsed Agents groups across remounts and restarts @uphy #48939
+- Share one host account read across Connect cards @innocarpe #45494
+- Match www.github.com issue URLs against the GitHub issue cache @xiaoyuCR7 #83409
+- Read gh's sign-in for bot connectors with gh @og-response #83351
+- Open a Needs you item beside the chat that asked it @nwparker #82804
+- Draw the pinned-tab pin as a solid icon @AmethystLiang #83217
+- Alert when a page or the Agents drawer covers the workspace @nwparker #83073
+- List a handed-over workspace under the chat that took it over @nwparker #83052
+- Recognize www.github.com pull requests in item links @My13ad #77256
+- Attribute agents by 宿主 they run on, not a shared workspace id @nwparker #82962
+- Default Activity Unreads filter on 一次 and remember user choice @orca-remote-automation[bot] #82963
+- Keep the Connect Google dialog closed @nwparker #82942
+- Pick the model before agent switch confirm @AmethystLiang #57848
+- Quote the answered question in owner's answer mail @nwparker #82908
+- Keep pending bot cleanup and event hooks @Pr1p #49993
+- Find a wake's turn in one pass @nwparker #82887
+- Load reasoning levels before a cold bot kickoff @xbsheng #82821
+- Report saved turn outcomes 在聊天中 JSON @nwparker #82838
+- Let an undo release a fact from tidy-up re-add guard @dingzhencoding #82785
+- Stop reusing expired open Look around suggestions on re-suggest @dingzhencoding #82709
+- Keep Hindi, Nepali and Thai vowels apart in bot search @rukeshkhatri #82678
+- Keep chat row previews when last reply starts with table @MARKST-47 #82662
+- Reopen the last-viewed bot item after restart @brennanb2025 #81395
+- Read a typed tool address when submitted or its details are opened, not on each keystroke @belastrittmatter #62028
+- Settle dead mail turns 一次 mail is retired @dingzhencoding #82667
+- Forget in-app chat work in orca bot work forget @dingzhencoding #82612
+- Match cached PR links regardless of repo casing @xiaoyuCR7 #82615
+- Give workers in bot's home only its linked skills and Bound Project @azharpratama #74553
+- End the purpose with stop in create offer text @yohangwak #82584
+- Name only the senders a new memory can come from 重启后 @nwparker #82589
+- Project locally abandoned server-owned workers as stopped @AhFu28 #82567
+- Drop code fence language tags from chat row previews @yohangwak #82499
+- Scope host read triggers to chats each bot follows @nwparker #82547
+- Count a repo checked out on several machines @cnsanxs #82273
+- Watch bot host changes only for retained items @nwparker #82474
+- Match collapsed-sidebar shortcuts to open bot window @qybaihe #82236
+- Open an item's side chat @nwparker #82361
+- Simplify folder add picker layout and title @orca-remote-automation[bot] #82075
+- Shorten ActivityInboxEmpty caught-up copy @orca-remote-automation[bot] #82232
+
+#### Chat & workflows {#v1-4-324-chat-workflows}
+
+Clearer Claude subagents and workflow runs, smoother Markdown rendering, and Native Chat fixes.
+
+- Close the image viewer when Done is pressed with no notes @AmethystLiang #85512
+- Recover when an idle chat database writer fails @brennanb2025 #84973
+- Chat tab icon follows the provider @AmethystLiang #69593
+- Hide an unfinished task list after three turns @nwparker #85327
+- Wait for space after # before styling a composer heading @cha2hyun #79960
+- Preserve image corners in full-screen viewer @A1phaCat #79920
+- Ignore a missing SSL_CERT_FILE from Windows shell profile @nwparker #84992
+- Link file paths in sent messages @shu-chen-dot-ca #50794
+- Keep Select all inside the document or chat you are reading @RickyYii #84764
+- Keep earlier steers ahead of a queued message sent now @impinethanku #68691
+- Wait out a journal lock when removing a chat row @nwparker #84718
+- Keep agents running through brief journal locks @Pr1p #84675
+- Stop auto-loading older history @YichengQiao #84596
+- Keep a renamed ignored folder when rewinding files @holychann #84069
+- Open a picked /resume chat of another workspace @0718lol #84589
+- Keep the scrollbar visible on long approval titles @nwparker #84659
+- Skip bare filename detection @nwparker #84662
+- Keep earlier messages when switching agents @nwparker #84645
+- Keep an expanded turn in view @YichengQiao #84325
+- Deliver Deny and send words to running turn @gentslava #80097
+- Leave room for a full thread above Done @YichengQiao #84340
+- Let a notice's button wrap under its text in narrow pane @nwparker #84431
+- Reuse completed list and table rows @nwparker #84470
+- Keep separators in Windows link paths with long folder names @nwparker #84434
+- Show stopped workflow progress 在聊天中 dock pill @AmethystLiang #84285
+- Search a reply's own words 一次 in Find @nwparker #84290
+- Redraw only the thread row whose agent changed @nwparker #84294
+- Strip italic marks ending in punctuation from message previews @yohangwak #84126
+- Try unnamed 用量限制 stops @brennanb2025 #82851
+- Give a message back when 连接断开ped @RickyYii #81557
+- Dispose rewind checkpoints under their new name @nwparker #84168
+- Dispose the checkpoints under their new name @nwparker #84167
+- Back off re-reads of a finished workflow agent's unreadable transcript and offer Retry @nwparker #84021
+- Close an erased reply when replying to resolved thread @nwparker #83780
+- Skip redundant pane parsing for chat and remote status owners @nwparker #84113
+- Keep saved provider keys removable @nwparker #84012
+- Fit the approval line's tool box and show its full text on hover @Arnobrizwan #83976
+- Count a stopped workflow's agents as stopped @nwparker #83966
+- Retry history catch-up when chat is written during the read @thefrikidude #56212
+- Ignore dialog wording above Agent's live composer @nwparker #83430
+- Share one waiting line across chat SQL readers @brennanb2025 #83065
+- Run queued agent mail on chat's current model @nwparker #80848
+- Keep a link written right after "★ Insight" in quoted heading @nwparker #83917
+- Add a line on Shift+Alt+Enter @nwparker #83901
+- Stop copying every offset to page a compressed transcript @nwparker #83871
+- Keep a message that is being sent 当 Orca quits @BTForIT #83590
+- Let number keys answer a question reopened @nwparker #83776
+- Delete merged workspaces when chat database holds no chats @xiaoke12345678 #80111
+- Settle zcode tui-idle waits on its empty composer @nwparker #83752
+- Offer a confirmed command stop for queued harness switches @AmethystLiang #83675
+- Follow streaming reasoning until the reader scrolls up @xiaocLoveMoney #52946
+- Stop counting chat time when host releases or removes the row @AmethystLiang #83589
+- Keep line breaks and Shift+Enter in typed question answers @mamishere #65756
+- Show images and file links whose local path has spaces @gentslava #79919
+- Skip image placement for turns @nwparker #83329
+- Join continued lines before tidying a background command label @yohangwak #83203
+- Bound parsing of a workspace's agent config files @zanmlakar #28782
+- Keep selected draft text when an image is attached @nwparker #83175
+- Keep the running agent's Plan mode out of composer @diverHansun #77303
+- Keep backtick substitutions whole @yohangwak #82997
+- Open file links in folders with # in name @Arnobrizwan #82977
+- Keep the backslashes in Windows paths @Arnobrizwan #82959
+- Wrap long question actions in narrow panes @AmethystLiang #81997
+- Assign turn keys and mask pending rows in one pass @nwparker #83004
+- Clarify compact question answer field surface and alignment @orca-remote-automation[bot] #82998
+- Snapshot submodules on branches or tags with parentheses @yohangwak #82945
+- Label multiline commands by what they run @YichengQiao #79077
+- Reuse turn structure only for replies revised in place @nwparker #82902
+- Remove submodule capture indexes @yohangwak #82906
+- Open a new workspace on its chat, ahead of Setup tab @nwparker #82909
+- Open full paths from moved chat whose folder is on network share @nwparker #82755
+- Keep focus in field in use when a prompt card arrives @nwparker #82691
+- Send a queued message to its own chat @nwparker #82688
+- Say that a removed or offline host is offline in its chat and file panel @nwparker #82572
+- Show the Home unavailable message @nwparker #82630
+- Keep the reply to steered message visible @nwparker #82596
+- Remember a chat's past conversations in History and Delete @brennanb2025 #77872
+- Write saved model lists off the main thread @brennanb2025 #82108
+- Never name a chat after Orca's injected context @Roshan-w #82402
+- Skip image normalization for standalone replies @nwparker #82371
+- Keep the chosen chat model through setup and the first legacy send @AmethystLiang #82312
+- Show chat text about 30 ms sooner on desktop @brennanb2025 #81894
+- Keep Orca's own notices out of Up arrow recall @nonpapfif #82302
+- Share task history between unchanged messages @nwparker #82345
+- Show Agent while a 新聊天’s model is unknown @AmethystLiang #82006
+- Fail 聊天命名 when agent only sends a failure notice @shanchuan1 #82071
+- Don't rewind files into a folder a drive letter leads to now @nwparker #79793
+- Keep inline visuals working @nwparker #81890
+- Keep code as a code block when adding a selection to chat @nwparker #82078
+- 防止image tablesresizing in loop @xiaoke12345678 #82011
+
+#### Agents & accounts {#v1-4-324-agents-accounts}
+
+Expanded local CLI auto-updates, account switching and 用量限制 handling across agents.
+
+- Keep a usage limit in force @AmethystLiang #83267
+- Run one shared settings copy per hooks-off Codex start @brennanb2025 #84154
+- Keep the end of a Claude reply @brennanb2025 #84736
+- Let a chosen permission replace a flag left in Arguments @nwparker #85221
+- Refuse Windows Devin account add @wwmogu #60928
+- Let OpenCode 2 use plain opencode2 as its command @nwparker #85206
+- Resume chat after completed peer replies @AmoabaKelvin #85061
+- Hold mail while Pi reports unsent text in its input box @wuhaoyujerry #45973
+- 避免a nested codex exectaking over its pane @ArcueidMP #84911
+- Create trust config through dangling symlinks @Pr1p #84854
+- Check launch effort against 宿主's own model listing @NUZzHmuj #73056
+- Count a session for every model it used in By model breakdown @JaviChulvi #84691
+- Preserve restart recovery when Windows ends Agent first @kalaso #81625
+- Recover Codex replies that finish @zehalor #60874
+- Limit TUI state reads to 64 KB @GISWLH #84543
+- Never leave a half-copied AGENTS.md that stops syncing @nwparker #84641
+- Open a Native Chat when saved Arguments include --cloud or --env @Pr1p #83687
+- 避免a removed account's foldercoming back @nwparker #84584
+- Keep a sign-in clean-up's files @nwparker #84327
+- Archived Claude chat stays hidden in Session History after a prompt that starts with tag @nwparker #84353
+- Let a chat continue on another account @brennanb2025 #76833
+- Replace kept agents that can still read every chat's attachments @nwparker #84260
+- Show the change when OpenCode asks to edit a file @Arnobrizwan #84045
+- Don't close an idle agent while a job it left running is alive @nwparker #84204
+- Keep copy cursor steady when dragging OS files over Native Chat @Pr1p #84159
+- Treat custom auth headers as signed in for model catalog @JaviChulvi #84084
+- Ignore stale cooldown marks @brennanb2025 #81247
+- Reuse the System default login @nwparker #84175
+- Preserve Codex viewed images @gentslava #52575
+- Keep a Claude turn working @Jackzigen #84064
+- Restore a Claude pane into conversation it moved to @nwparker #82856
+- Keep linked theme files connected during refresh @Pr1p #83992
+- Give each chat only its own pasted attachments @nwparker #80145
+- Preserve a chat’s place when moving it to chosen account @brennanb2025 #76744
+- Stop duplicate model rows when custom picker labels also name an alias @Pr1p #80016
+- Honor CODEX_HOME for global AGENTS.md @ValentinNikolaev #40391
+- Recognize the same user after an email change on Claude account checks @brennanb2025 #81572
+- Save who picked the selected Claude and Codex account @brennanb2025 #81623
+- Release held mail after a manual account switch @brennanb2025 #82861
+- Show unanswered OpenCode messages 一次 @Arnobrizwan #83876
+- Stop recreating or routing to removed account folders @brennanb2025 #82848
+- 防止a held Enteropening account details @AmethystLiang #83845
+- Keep a Cursor agent 在其…时 background Task may still run @nwparker #83972
+- Resume after a quota reset @dongwook-chan #82077
+- Dismiss and ignore stale sign-in Try again toasts @brennanb2025 #82828
+- Include cache writes and Fast turns in Codex cost estimate @RickyYii #80288
+- Count OpenCode cost on day and model it was spent on @RickyYii #80286
+- Reopen the saved conversation @Pr1p #83819
+- Include the account's state in details button's accessible name @AmethystLiang #83889
+- End background commands that died @nwparker #82991
+- Find archived Codex chats in session history search @2SinceJuly #51153
+- Update verified local Codex npm and OpenCode 2 installs when idle @AmethystLiang #83665
+- Start Claude transcript polling at the tail @nwparker #83929
+- Reread a managed macOS policy replaced with same size and mtime @nwparker #83899
+- Never submit a different paste @nwparker #83861
+- Collapse the Codex ignored hook-option warning @bbingz #83846
+- Match Claude truthy values for external-auth cloud switches @JaviChulvi #83697
+- Accept OpenCode 2.4.3+ folder field in moved-session refusal @JaviChulvi #83706
+- Rebuild daily totals after a time zone change @LuisQin01 #83647
+- Report a turn that ended in provider error as failed @nwparker #83791
+- Keep the newest shell PATH @nwparker #83743
+- Hand 排队消息 to turns a goal opens @nwparker #82915
+- Show prompts delegated from another Codex thread @gentslava #54136
+- Make Claude subagents and workflow runs easier to read @AmethystLiang #83714
+- 防止OpenCode 1.xwaiting for npm at every start on an offline host @Ellebam #83504
+- Keep scanning when a transcript ID, cwd or model is not a string @LuisQin01 #83619
+- Keep a seen Antigravity model @nwparker #83618
+- Keep Claude automatic updates on channel that supplied the target @AmethystLiang #83576
+- Use the Antigravity chat account home for suggestions in other agents' chats @JaviChulvi #83426
+- Keep external-provider 401s as provider failures @JaviChulvi #83421
+- Honor process env and leading tilde in PI_CODING_AGENT_DIR @JaviChulvi #83423
+- Write config.toml through the shared hook config writer @Pr1p #44584
+- Keep messages held by a usage limit visible in queue @AmethystLiang #83211
+- Read an OpenCode auth.json saved with UTF-8 BOM @Pr1p #83318
+- Allow explicit local auto-updates for native Claude Code bundles 在 macOS 上 @AmethystLiang #83406
+- Bound the Windows hook's stdin read @nwparker #83395
+- Stay working when a subagent stops mid-turn @nwparker #83176
+- Recognize every cloud provider switch as non-subscription auth @Pr1p #83207
+- Recognize the classic Hermes screen as ready @eatmoreduck #35896
+- Mirror hooks-off Codex settings off main @brennanb2025 #82752
+- Stop showing a usage limit as a paused queue @AmethystLiang #60197
+- Keep the user's hooks.json @nwparker #83093
+- Show the error message for failed OpenCode 2 tools @yohangwak #83083
+- Keep asking for user while more approvals wait @nwparker #83019
+- Include Mantle, Anthropic AWS @JaviChulvi #83033
+- Keep the user's prompt while subagents run and end failed calls at 一次 @nwparker #81172
+- Recognize OpenCode launch options @Pr1p #83006
+- Restore a pane in config folder its conversation lives in @nwparker #82984
+- Bound the Windows status line stdin read @Pr1p #42504
+- Name the System default Claude login @nwparker #82955
+- Keep edits made in a copied AGENTS.md @nwparker #82961
+- Keep the selected account and host in booking hint @My13ad #77249
+- 防止Claude Code helper tool callsadding phantom Agent 行 @nwparker #82954
+- Simplify the resumed-agents toast @AmethystLiang #67863
+- Increase vertical padding on account menu action rows @orca-remote-automation[bot] #82895
+- Stop auto-approving permissions @Pr1p #82879
+- Price GPT-5.6 Sol at its current rates @kitkwok12 #79061
+- 避免agent status when another tool wipes Orca's hookssettings.json @nwparker #82862
+- End the turn when an extension message lands @nwparker #82860
+- Clear the stale resume record of Agent whose tab is gone @tlgnkl #23395
+- Find agents again after a failed login-shell PATH read @nwparker #82842
+- Recognize Codex launch options @Pr1p #82795
+- Keep large tool results within the history import budget @AmoabaKelvin #77495
+- 避免Codex 图片附件legacy rollouts @nwparker #82827
+- Hide Claude-archived sessions from Session History @oliver-mee #49775
+- Restore long history pages in complete turns @AmoabaKelvin #78058
+- Replace a saved reasoning effort the model does not accept @nwparker #82790
+- Preserve exact question option labels @824ysuk #70927
+- Recover helper commands with reused IDs @AmoabaKelvin #81294
+- Deliver mid-turn OpenCode messages @paabL #62360
+- Keep a turn's opener as start @nwparker #82690
+- Show a running Claude workflow as working @nwparker #82685
+- Skip rewriting unchanged Codex sign-in provenance record @brennanb2025 #82090
+- Show Kimi's self-started turns and background calls, and keep replies cut off by a send @EnglandLobster #74202
+- Bound retained legacy OpenCode message bodies @nwparker #79545
+- Keep the full Claude model list @brennanb2025 #81452
+- Isolate account history folders 在 Windows 上 @nwparker #79707
+- Name Claude chats with title Claude already wrote @nwparker #82623
+- Keep OpenCode chat config out of session deletion helpers @oliver-mee #71113
+- Register short hook commands 在 macOS 上 与 Linux @nwparker #82607
+- Steer a queued message into running turn @jackgogo360 #82155
+- Hide the weekly usage bar when Kimi omits a weekly limit @bbingz #82109
+- Fix Antigravity subagents staying Working @brennanb2025 #81514
+- Deliver queued mail when 后台任务s sit above a custom status line @Echokovo #82423
+- Let --now join a Codex turn @spellbook96 #82266
+- Recover Cursor workspace locations 在 Windows 上 与 Linux @Pr1p #82357
+- Keep scheduled tasks with original chat @nwparker #82299
+- Keep memory and key bindings saved @RickyYii #82148
+- Keep workers quiet 在…时y switch accounts @brennanb2025 #81642
+- 避免idle Claude terminalsoverwriting newer usage checks @brennanb2025 #81549
+- Keep agent mail retrying after a start Orca refused before agent ran @nwparker #82389
+- Settle idle OpenCode background shells @Jackzigen #81898
+- Keep an 空闲的 Claude 聊天 running @nwparker #82009
+- Stop showing "needs input" for question Codex rejected @nwparker #81934
+- Show why Qwen Code or OpenCode asks for approval @nwparker #81957
+- Show a skipped compression as skipped @nwparker #81962
+- Count sessions in linked project folders @nwparker #82013
+
+#### Windows, sidebar & settings {#v1-4-324-windows-sidebar-settings}
+
+Dedicated Orca Account page in Settings, pinned profile row, sidebar polish and window improvements.
+
+- Stop hidden and repeated background work in window @nwparker #85542
+- Use one simple three-line icon for every filter button @AmethystLiang #85627
+- Skip unrelated card renders during selection @nwparker #85507
+- Bring back a page you opened in teammate's workspace 重启后 @Jinwoo-H #85384
+- Remove the tile behind project emoji @possiblyneal #55277
+- Highlight the Agent Dashboard row @Pr1p #41933
+- Keep a teammate's workspace and its web pages @Jinwoo-H #85329
+- Read process memory and CPU natively @nwparker #85258
+- Reuse untouched project environment controls @nwparker #85209
+- Resume 浮动工作区 sessions in 浮动工作区 @nwparker #85170
+- Stop helpers left behind by one-shot background agents @wuuli #84967
+- Keep a multi-host project icon the same whatever the filters show @nwparker #84980
+- Keep archive hook output out of deletion diagnostics @YichengQiao #78654
+- Show a hidden window when launches again @zhangxaochen #31412
+- Avoid a crash or blank window @nwparker #84845
+- Offer the Agent 列表 when Run on is a per-workspace environment @nwparker #84814
+- Keep a default shortcut when rival saved shortcuts tie on its chord @qybaihe #84668
+- Preserve ignored filenames with edge spaces @Pr1p #84670
+- Keep what a second window typed @nwparker #84672
+- Hide __pycache__ from @ menu and Quick Open @meenzoon #50421
+- Keep texts no open window has read @nwparker #84578
+- Keep the Projects list visible @nwparker #84439
+- Remove server kept warning about a file already saved in another window @nwparker #84502
+- 防止the projects order holdending early @BonhaengLee #84312
+- Restore forgotten finished agent status @brennanb2025 #84073
+- Ignore superseded pairing code copies @Pr1p #84198
+- Drop sshd's inherited fd state @nwparker #84162
+- Keep the floating pet's preferred display @nwparker #83927
+- Open the typed Unicode spelling in server folder picker @nwparker #83890
+- Stop rereading settings.json on every settings change @nwparker #83849
+- 防止spinner ringsadding pane-size GPU layers @nwparker #83885
+- Show paths correctly when a Mac or Linux home contains a backslash @nwparker #83700
+- Index closed files 一次 when dropping their drafts @nwparker #83754
+- Skip unused review candidates @nwparker #83775
+- Translate the Beta badge on settings section headers @og-response #83561
+- Translate the project-required error on Create @og-response #83572
+- Translate the project picker's host count and tooltip detail @og-response #83492
+- Sort Hindi, Nepali and Thai names by their vowels too @rukeshkhatri #83448
+- Exclude sleeping pane rows from workspace dot and sidebarStatus @nwparker #83445
+- Warn when deleting a group can delete a VM @AmethystLiang #83411
+- Shorten the delete project group dialog @AmethystLiang #83390
+- Honor Sleep for closed chats still in saved layout @YichengQiao #79016
+- Avoid stale recovery prompts 在 Windows 上 与 Linux @nwparker #83326
+- Drop the empty caption-button gap in fullscreen @nwparker #83247
+- Highlight project picker matches in names with İ @og-response #83167
+- Run one ignored-file check at a time per workspace @ggbdpq #25356
+- Shorten the close pinned tab dialog @AmethystLiang #83097
+- Stop restyling whole panels on hover and every icon when a menu opens @nwparker #83080
+- Activate the window when a 上下文菜单 opens @gudoy #14546
+- Read workspace references @nwparker #82974
+- Keep escaped spaces in an imported Kitty font family @kitkwok12 #78869
+- Keep linked shortcut and agent settings files @RickyYii #79015
+- Keep a ratio or clock time @kitkwok12 #79222
+- Start the console process list helper in packaged runtime @Jackzigen #82892
+- Keep 文件夹 parent that was active @nwparker #82826
+- 避免the pid of process that started Orcabeing reused @nwparker #82701
+- Skip the open workspace in Back/Forward history @nwparker #82718
+- Keep quotes in agent prompts 在 Windows 上 PowerShell 5.1 @og-response #61497
+- Check visibility only for current reveal target @nwparker #82645
+- Keep a workspace the user emptied empty @nwparker #82580
+- Reuse local runtime checks across unchanged workspace inputs @nwparker #82597
+- Start the fix agent 当你 switch workspace @RickyYii #82182
+- Keep a new launch's settings off the earlier session's saved row @brennanb2025 #81606
+- Preserve empty and cmd-special agent arguments in PowerShell @Pr1p #82021
+- Keep your own shortcut when an update gives its keys to new one @RickyYii #82191
+- Show paired folder workspace tabs at 一次 @brennanb2025 #81437
+- Polish FullDiskAccessNudgeToast art and clarify copy @orca-remote-automation[bot] #82342
+- Refresh Computer Use permissions on window focus @twohappy #82297
+- Include meta modifier in non-macOS 快捷键标签 @qybaihe #82227
+- Stop agent processes without freezing the window @nwparker #75906
+- Place Don't show again left of Turn on Full Disk Access @orca-remote-automation[bot] #82221
+
+#### Projects & source control {#v1-4-324-projects-source-control}
+
+Git, GitHub, GitLab, Linear, Jira, worktree and shallow-clone maintenance improvements.
+
+- Report operational merge-base failures as errors in branch compare @JaviChulvi #85484
+- Keep the tracked branch in remote file links @kitkwok12 #78005
+- Stop claiming a repo has no Issue Types @JaviChulvi #85482
+- Count a working chat 一次 当其 folder becomes a multi-repo project @AmethystLiang #85497
+- Clear a maintenance lock left behind by a reboot @nwparker #85410
+- Match branch history totals to files in commit details @furina1365 #85391
+- Keep pull request drafts separate between hosts @Pr1p #85383
+- Stop reading a branch named authentication as a sign-in problem @Pr1p #85341
+- Show current Git status when inspecting the primary checkout @AmoabaKelvin #85222
+- Keep a checkout recreated 在其…时 old delete finishes @nwparker #85249
+- Share column sizing across rows during a drag @nwparker #85336
+- Wait for launch thread 在 macOS 上 plain Git, gh @brennanb2025 #85035
+- Leave linked worktrees out of folders named in .worktreeinclude @naitik2608 #85275
+- Show both sides of staged submodule removals and renames @furina1365 #85253
+- Verify configured host for GitLab refs and Gitea subpath @nwparker #85263
+- Refresh branch diff counts and merge base @furina1365 #85216
+- Keep a heading whole 当它 has a line break @steventsvik #85189
+- Keep an explicit folder choice for Git folder @Laxenade #85187
+- Keep a default proxy port for curl and git in terminals @steventsvik #85185
+- Show nested numbered lists that don't start at 1 @steventsvik #85194
+- Copy .worktreeinclude matches in folders named with escaped brackets @furina1365 #85211
+- Show committed submodule updates in branch and commit comparisons @furina1365 #85136
+- Give background branch and 聊天命名 3 minutes to finish @dominikzabcik #27231
+- Preserve empty descriptions in paired issue and PR updates @AymanKhan9 #85096
+- Include staged submodule updates in counts and commit drafts @furina1365 #85014
+- Let Escape cancel description edits @Pr1p #84932
+- Run the lines after a trailing # comment in PowerShell and Git Bash 在 Windows 上 @Pr1p #84962
+- Offer Push again after a branch with an open PR is renamed @RickyYii #84737
+- Keep staged edits to copy source past the status limit @furina1365 #84991
+- Reuse card actions while dragging across board lanes @nwparker #84993
+- Keep list items when Git uses a custom comment prefix @furina1365 #84936
+- Show the title of a GitLab alert written on its marker line @Pr1p #79838
+- Preserve submodule edits hidden from git status during removal @furina1365 #84873
+- Say why an emptied workspace folder cannot be removed @Advaita-G #84927
+- Include ignored files matched through a wildcard-only parent folder @twohappy #84815
+- Keep a checkout that detached @furina1365 #84902
+- Keep a Windows workspace intact @nwparker #84941
+- Reuse unchanged GitHub rows as PR checks arrive @nwparker #84916
+- Scope external workspace notices to their hosts @kuldeeprajput-dev #84827
+- Keep a folder name's trailing space @ggbdpq #25446
+- Show the current branch state in workspace details @RickyYii #84798
+- Use a saved base branch that exists only on remote @RickyYii #84739
+- Create the PR from pushed name @RickyYii #84734
+- Let Escape cancel a title edit @RickyYii #84732
+- Keep a typed commit message across a restart @RickyYii #84754
+- Keep an unsent GitLab or Jira comment @RickyYii #84730
+- Start from chosen remote 当它 has no recorded default branch @RickyYii #84741
+- Refresh blame authors when workspace mailmap changes @furina1365 #84717
+- Keep unpushed commits visible @furina1365 #84678
+- Preserve partial org projects on SAML SSO GraphQL errors @JaviChulvi #84688
+- Strip Electron IPC wrapper from GitHub Tasks mutation error toasts @JaviChulvi #84682
+- Keep edits hidden by Git index flags during staged discard @furina1365 #84635
+- Finish a macOS delete when only .DS_Store is left @bbingz #84638
+- Keep submodule edits when discarding staged pointer changes @furina1365 #84566
+- Keep the MR branch name and head commit for forks and deleted source branches @nwparker #84652
+- Change only the edited lines of a GitHub description @RickyYii #79801
+- Reuse a running filesystem monitor for periodic status checks @giorgio-zamparelli #69046
+- Apply enabledModels in global commit and PR model pickers @amir-ag #84552
+- Keep shell history lines written @nwparker #84324
+- Catch conflict markers in UTF-16 and UTF-32 workspace files @furina1365 #84367
+- Finish deleting a workspace whose folder and row are already gone @nwparker #84579
+- Isolate failed gh auth blocks and avoid promoting inactive keyring accounts @JaviChulvi #84408
+- Read the workspace and repo from cloned web page URL @0718lol #84521
+- Keep the issue close reason and duplicate target over RPC @yohangwak #84355
+- Strip Electron IPC wrapper from issue text edit error toasts @JaviChulvi #84414
+- Refresh blame when a shallow clone gains history @furina1365 #84421
+- Keep waiting for stack merge through 408/5xx polls and stop on rate limits @JaviChulvi #84406
+- Stop showing a refused edit @nwparker #84416
+- Keep the backslash of an escaped mention in code on Jira Server @nwparker #84469
+- Leave a reused branch's upstream alone @nwparker #84489
+- Clean up shared link excludes saved with CRLF @nwparker #84493
+- List again after scans that kept being overtaken @nwparker #84047
+- Read www.github.com remotes as github.com @JaviChulvi #84091
+- Keep nested repos when discarding staged additions @furina1365 #84251
+- Keep an unmerged branch when a merge driver hides its edit @HamzaQaz #84120
+- Strip Electron IPC wrapper from saved, favourite @JaviChulvi #84093
+- Strip Electron IPC wrapper from Jira issue error messages @JaviChulvi #84095
+- Let the removal of a large prepared checkout finish @tuhinspatra #56377
+- Keep what others wrote 当你 save a description @RickyYii #82130
+- Allow explicit --workspace @JaviChulvi #84078
+- Classify transport timeout codes as linear_timeout @JaviChulvi #84080
+- Finish Publish and Create PR in bare, shallow and single-branch clones @Arnobrizwan #82832
+- Detect added Git remotes on servers @LuisQin01 #83651
+- Fill 侧栏's PRs ten at a time @nwparker #83935
+- Open the created workspace on Retry @RickyYii #81586
+- Label a workspace's base override as this workspace, not the repo @nwparker #84009
+- Keep a cleared comment cleared 当其 send fails @nwparker #83985
+- Translate the Lint and Hook badges on failure notices @og-response #83814
+- Let a linked review push again @daikaginza #66422
+- Ignore merged PRs from an earlier use of branch name @hsusul #52636
+- Keep the branch commit list @nwparker #83921
+- Drop a failed commit or push notice @RickyYii #81616
+- Skip include matches the copier would point at another file @nwparker #83848
+- Start project members from their configured upstream branch @nwparker #83797
+- Learn the remaining quota from GitHub's responses @nwparker #83906
+- Keep pull request comments on screen @RickyYii #82174
+- Keep "#" lines of a commit message @RickyYii #80270
+- Submit PR reviews when desktop backend owns the core @nwparker #83767
+- Show a stacked pull request as queued @nwparker #83805
+- Support www. public forge hosts in parseHostedRemote @JaviChulvi #83692
+- Include local edits in moved-submodule working diffs @nwparker #83806
+- Drop a stale enclosing-repo note in Create Project @nwparker #83783
+- Roll back a companion repo whose workspace add fails @og-response #68923
+- Let a new pull request follow a closed one on same branch @RickyYii #79009
+- List the branch whose exact name was typed @xiaoke12345678 #82434
+- Read sidebar PRs in one request @nwparker #83691
+- Use Bitbucket wording when a Bitbucket pull request is linked @lucacri #22288
+- Skip fetched remote branch names @og-response #69896
+- Ignore held-key repeats on check and folder PR rows @nwparker #83660
+- List one repo without waiting on others @BTForIT #83592
+- Translate why sending PR 评论s to AI is disabled @og-response #83506
+- Refresh the open pull request on GitHub events @nwparker #83402
+- Keep overlapping folder imports in one group @nwparker #83513
+- Keep the clone parent folder across dialog openings @2SinceJuly #51644
+- Apply branch prefix to multi-repo folder branches @twohappy #83466
+- Refuse cherry-picking shallow-clone boundary commits @JaviChulvi #83419
+- Slow timed PR refreshes while user is away @nwparker #83397
+- Keep a rate-limit block when quota probe reads another window @nwparker #83382
+- Count reviews from every provider found on workspace branches @Aeternologist #53382
+- Recognize github.com:owner/repo remotes @RickyYii #53668
+- Revalidate fresh check, file and issue reads with ETags @nwparker #83383
+- Keep the first line of multi-line review comments @nwparker #83467
+- Normalize www.github.com host in GitHub Project URL parsing @xiaoyuCR7 #83414
+- Normalize www.github.com and trailing slashes in issue link title fill @xiaoyuCR7 #83436
+- Normalize www.gitlab.com host in GitLab work-item URL parsing @xiaoyuCR7 #83456
+- Add an experimental option to repack shallow clones @nwparker #83087
+- Skip a second git status when a rewind snapshot already saw changes @nwparker #83458
+- Merge a pull request with gh before 2.13 @og-response #83295
+- Skip unused merge and stack reads for pull request rows @nwparker #83460
+- Accept www.linear.app URLs in issue and custom view parsers @xiaoyuCR7 #83385
+- Claim no push head when a branch has several merge values @nwparker #83400
+- Use the recorded remote when origin lacks the chosen tag or commit @nwparker #83393
+- Create MR worktrees from MR source branch @benrfairless #49476
+- Never delete an existing folder @nwparker #83132
+- Stop nesting another project's new workspace under the open folder workspace @Pr1p #55631
+- Count `orca reference add` links on remote runtimes @sw-cho #41774
+- Close an issue as completed or not planned with gh @og-response #83264
+- Mark a pull request as draft with gh before 2.16 @og-response #83282
+- Keep the fetch rules of fork remotes the user added @ggbdpq #25708
+- Accept a fork's parent repo links @innocarpe #18217
+- Resolve file ownership 每…一次 expanded list @nwparker #82850
+- Give the removal's session list its own budget under host load @brynnclaw #24317
+- Spell a new branch's prefix the way the repo stores it @nwparker #83222
+- Find a branch's PR on origin @nwparker #83096
+- Show an error when gh account cannot see a repo @nwparker #83174
+- Never delete an existing repo @nwparker #83048
+- Name workspaces with agent that runs in them @nwparker #83098
+- Keep the Git Username branch prefix @nwparker #83071
+- Set the upstream when a workspace reuses an existing local branch @nwparker #83077
+- Find the PR of a branch pushed to fork @nwparker #83055
+- Scope PR reviewer and assignee cache patches by URL repo @JaviChulvi #83031
+- Update close reason when closing an already-closed issue from project view @JaviChulvi #83025
+- Show Explorer and tab badges @Pr1p #82990
+- Match a created checkout through a symlinked request path @TuanNancy #60505
+- Translate network and no-upstream failure messages @AlexCroft #82953
+- Do not store metadata for newly seen prunable registrations @nwparker #82947
+- Recover Fetch and Pull from dangling checkpoint ref @Ebony-Vinyl #82929
+- Keep the workspace scan card under the pointer @Arnobrizwan #82926
+- Keep an unreadable removal journal @nwparker #82936
+- Keep an unsaved GitHub description edit @RickyYii #78986
+- Keep a typed pull request title and description @RickyYii #78984
+- Link a file to repo and path Git has for it @Arnobrizwan #82866
+- Open and refresh file diffs under the letter case Git tracks @Pr1p #82810
+- Reject the reserved branch name HEAD @yohangwak #82835
+- Push and pull a branch that shares its name with tag @RickyYii #79006
+- Distinguish a branch named (detached) from detached HEAD @nwparker #82857
+- Link files and commits to web from bare, single-branch and renamed-remote clones @Arnobrizwan #82776
+- Link a line of any document GitHub renders to its plain view @Arnobrizwan #82781
+- Follow Git's letter case for Changes, blame and remote links @Arnobrizwan #82736
+- Don't overwrite a nested workspace @holychann #82697
+- Refresh a transferred repo's identity @nwparker #82743
+- Explain a non-empty clone destination @yohangwak #82684
+- Sort and group by issue-field options such as Priority @nwparker #82695
+- Do not report a failed copy @Pr1p #82627
+- Read and write Jira Server descriptions and comments as wiki markup @Pr1p #77643
+- Stop replaying merged commits @RickyYii #78955
+- Keep Git Bash's markers out of Windows Cursor ACP child @Pr1p #51930
+- Refresh blame when ignored-revision settings change @nwparker #79401
+- Keep a local ignored file when a branch switch would replace it @og-response #61398
+- Match organizationUrlKey case-insensitively in agent issue context resolution @xiaoyuCR7 #82577
+- Share live status subscriptions across workspace cards @nwparker #82569
+- Read merge requests through glab api, since glab @og-response #82527
+- Check tabs in other windows @Pr1p #82477
+- Close an issue as a duplicate with gh before 2.88 @og-response #82490
+- Let a single reload recover a renderer that exits @nwparker #82486
+- Stop waiting for budget check when plenty of GitHub budget is left @nwparker #82536
+- Read gh auth status output from gh before 2.40 @og-response #82457
+- Do not merge or squash commits pushed @RickyYii #82113
+- Keep a quoted label list as GitHub's either-label search @Arnobrizwan #82025
+- Stop refetching a failed view and keep the saved filter @kuldeeprajput-dev #82478
+- Stop reading branch names as the reason a pull request could not be created @Pr1p #82416
+- List a project's work 一次 its Git remote is added @RickyYii #82193
+- Keep a comment's text 当你 leave @RickyYii #82159
+- Match git whitespace rules in nested repo .gitignore scan @qybaihe #82115
+- Keep an unmerged branch when main checkout is detached @Arnobrizwan #82381
+- List the real conflicts of a pull request opened from fork @RickyYii #82185
+- Link a fork PR checked out with gh pr checkout to its workspace @nwparker #82250
+- Keep labels a teammate changed during orca linear label add or remove @RickyYii #82136
+- Return to status list on Back and close the Priority menu after a choice @kuldeeprajput-dev #82398
+- Update the right repo's PR @og-response #82360
+- Keep typed reviews and comments @RickyYii #82153
+- Keep reviewers requested by others @RickyYii #82140
+- Stop restarting git-status checks @nwparker #82386
+- Keep labels a teammate added @harrychan52 #82127
+- Write each transcript commit to search index 一次, not 每…一次 message @nwparker #82366
+- Read a pull request's files @nwparker #82353
+- Describe the linked issue @RickyYii #82119
+- Don't treat a stored workspace parent as a folder workspace @shanchuan1 #82029
+- Stop reading branch and project names as the reason a PR or MR could not be created @harrychan52 #81990
+- Keep workspace setup and PR details working @nwparker #81984
+
+#### Files, editor & browser {#v1-4-324-files-editor-browser}
+
+Agent-driven browser tab highlights, clearer unsaved text recovery, and editor, notebook and preview fixes.
+
+- Keep the name of downloads such as aux.c @arturict #78774
+- Keep dunder names like __init__.py in plain-line previews @smaranz #85495
+- Draw reverse, dim and strikethrough text in cell output @smaranz #85506
+- Keep nonempty text when a data write is denied @furina1365 #85419
+- Stop opening mixed versions of a paged file @furina1365 #85445
+- Prefer the app's own name over window titles 在 Windows 上 与 Linux @caiocv18 #85294
+- Recognize uppercase code fence languages, including Mermaid @Pr1p #85331
+- 防止a whole-file saveleaving old text or emptying the file on Bun @furina1365 #85337
+- Keep external edits made during a guarded text save @furina1365 #85241
+- Report a popup opened by Agent click on paired-desktop page @DeaglePC #79968
+- Preserve unreadable extension sync settings and load them asynchronously @AmoabaKelvin #85199
+- Keep saved 站点权限 @Advaita-G #85186
+- Keep extension permissions and data @nwparker #85175
+- Match Turkish İ in shortcut, slash command and settings dropdown searches @HamzaQaz #85144
+- Keep filter lists on while saved rules return @Advaita-G #85133
+- Keep history rows stable while typing a search @nwparker #85127
+- Keep an extension's saved settings @Advaita-G #85060
+- Keep external edits made during a binary save @furina1365 #85083
+- Reuse cell toolbar controls while typing @nwparker #85108
+- Keep unchanged remote PDF, image, audio @yooeonwoo #52964
+- Treat tags inside code as code in collapsible sections @steventsvik #84848
+- Bring back a deleted cell with Ctrl/Cmd+Z @RickyYii #84726
+- Preserve wildcard subdomain scope in permission warnings @JaviChulvi #84686
+- Paste spreadsheet cells as a table @RickyYii #84761
+- Leave a web page's link underline and heading weight out of pasted text @RickyYii #84756
+- Keep pictures working when copied to note in another folder @RickyYii #84758
+- Keep the kernel running after a file rename @kuldeeprajput-dev #68241
+- Keep the rest of file as it is after a line break @RickyYii #84773
+- Recover remote HTML previews on restart and reconnect @brennanb2025 #84397
+- Keep feedback tied to the latest copy @Pr1p #84612
+- Reclaim client-hosted tabs @YichengQiao #84583
+- Keep Markdown line breaks when merging concurrent description edits @Pr1p #84292
+- Keep the Find in page query @Pr1p #84477
+- Import JSON cookies whose partitionKey is null @yohangwak #84460
+- Keep escaped trailing spaces in search globs @qybaihe #84361
+- Keep unsaved text when 另一桌面 closes its tab on shared server @nwparker #84250
+- Keep pasted Markdown as Markdown in GitHub issues and comments @RickyYii #79809
+- Keep the old file when a save does not fit on disk @RickyYii #79799
+- Treat empty XDG_CONFIG_HOME as unset for Linux browser roots @yohangwak #84458
+- Keep every Markdown toolbar button in reach in narrow pane @Arnobrizwan #84345
+- Keep the changed-on-disk banner readable in narrow pane @Arnobrizwan #84321
+- Open the exact Windows sibling's tab from HTML preview address @nwparker #84492
+- Close a popover when moves focus away during agent browser input @nwparker #84491
+- Reopen into active workspace @nwparker #84504
+- Auto save again after connection to server drops @Arnobrizwan #84293
+- Mark hidden lines in preview of an assignment-only command @nwparker #84433
+- Keep a repo image out of an explicit disk link @nwparker #84344
+- Open the file when a link ends in version number such as #v1.2 @nwparker #84343
+- Keep reference links after a link with nested parentheses @nwparker #84342
+- Retake a screenshot when page navigates @nwparker #84336
+- Open Markdown files with tightly packed tags @HamzaQaz #83948
+- Release a revoked host's held button in frame that took the press @nwparker #84038
+- 避免emphasisclosing inside rich-markdown placeholders @og-response #84158
+- Keep git-ignored files out of a file pattern in files to include @nwparker #83964
+- Skip linked worktrees nested inside the searched checkout @nwparker #83891
+- Keep git-ignored files out of a folder path in files to include @nwparker #83884
+- Say when an HTML preview blocks outside requests @nwparker #82175
+- Keep the author's final newline @nwparker #83987
+- 防止long Markdown filesfreezing Orca @HamzaQaz #83947
+- Index browser pages for faster request lookup during DevTools cleanup @nwparker #83963
+- Match line breaks and \u escapes in regex Find in Files @nwparker #83904
+- Cap ripgrep matches per file @nwparker #83875
+- Require 350ms hover dwell before opening message rail preview @orca-remote-automation[bot] #84005
+- Keep an unsaved text until the server that may have its project listed it @nwparker #83911
+- Keep drawings on copied screenshots @Pr1p #83821
+- Read session storage only when sending the first unsaved-editor report @brennanb2025 #82788
+- Sleep idle file watcher threads @brennanb2025 #83470
+- Wake the webview when a page screenshot is still waiting for frame @nwparker #83954
+- Read a failed file again 当其 host returned @nwparker #83862
+- Keep the URL of Markdown links with an empty label @nwparker #83866
+- Report the size limit when a Docs replacement preview is too large @nwparker #83822
+- Open UTF-16 text files that carry a byte order mark @feiiiiii5 #61465
+- Keep hard-wrapped paragraphs intact @Arnobrizwan #75190
+- Deliver desktop mouse input to cross-site frames @nwparker #82251
+- Open outside-workspace remote files and recover crashed previews @Maxwell-II #75299
+- Say where recovered unsaved text is and which host it waits for @nwparker #83737
+- Give a recovered file its tab on its own host @nwparker #83678
+- Keep annotation drafts separate for matching buttons in different frames @Pr1p #83768
+- Index open file ids 一次 when renaming preview owners @nwparker #83782
+- Keep git-ignored files out of Find in Folder results @og-response #68919
+- Reopen a gone workspace's text in its own project and show it @nwparker #83604
+- Keep the .iconset extension @nwparker #83661
+- Recover a gone workspace's unsaved text in its own project and name where it is from @nwparker #82847
+- Refresh embedded local images @helmipradita #43522
+- Load a restored file whose server connected anew during the first read @nwparker #83368
+- Export Markdown as PDF through the browser's print dialog @Arnobrizwan #83500
+- Stop autolinking GitHub references inside raw HTML anchors @JaviChulvi #83417
+- Check ignored paths without scanning a large index per row @nwparker #83457
+- Keep the page and unsaved text when server stops @Arnobrizwan #83300
+- Highlight agent-driven browser tabs with an inner glow and larger cursor @orca-remote-automation[bot] #83401
+- Open Markdown links and images in folders with # in name @Pr1p #83156
+- Keep the separator after %ProgramFiles(x86)% paths @yohangwak #83206
+- Go to definition through #/ subpath imports @og-response #83128
+- Open an unsaved text 一次 当其 workspace returns during Reopen @nwparker #83103
+- Keep links around inline HTML in rich Markdown editor @og-response #83133
+- Keep all pasted content when a URL and more is pasted over selected text @JaviChulvi #83023
+- Keep the rich Markdown caret and selection across tab switches @poorpaper #14940
+- Keep both unsaved texts when windows close and none is known to be open @nwparker #82898
+- Pass projectOrigin.host for GHES markdown links in item dialog @JaviChulvi #83027
+- Show a relayed host's name in browser toolbar @nwparker #82935
+- Omit HTML comments from plain-text previews @MARKST-47 #82970
+- Resume the editing cell when returning to its tab @nwparker #83014
+- Keep a second window's unsaved text over Disconnect and Connect @nwparker #82939
+- Keep a paragraph that starts with link whose text has escaped brackets @nwparker #82993
+- Restore editor drafts with one workspace table copy @nwparker #82983
+- Check the path boundary before matching scan roots @nwparker #76902
+- Skip sorting direct file watcher matches @nwparker #82943
+- Scroll panels under the pointer @KiritoXDone #53248
+- Keep reference-looking inline code literal @nwparker #82930
+- Open a visited address as typed @holychann #79248
+- Keep a link whose destination ends in backslash @kitkwok12 #79238
+- Keep menus and popovers open while Agent clicks in browser @smart717 #78911
+- Make a checkbox when "- [ ] " is typed @RickyYii #79034
+- Resolve stranded drafts 每…一次 recovery pass @nwparker #82875
+- Keep a numbered line after a hard break inside a list item @kitkwok12 #78945
+- Keep a checklist example inside inline code as text @kitkwok12 #78928
+- Stay quiet when a newer copy superseded a pending one @Pr1p #82769
+- Route load-failure notices to window that owns the grant @Maxwell-II #76051
+- Close the side split when another window shows the Markdown preview @Pr1p #82746
+- Stay quiet when a newer clipboard copy supersedes a streamed browser copy @Pr1p #82724
+- Reuse unchanged Git ignore results within a workspace @nwparker #82737
+- Keep text typed while a tab is closing @nwparker #82723
+- Close a link's empty split @iceyy-y #82665
+- Limit explorer owner checks to workspace changes @nwparker #82702
+- Reopen hidden unsaved files in their own workspace @nwparker #81755
+- Drop list and heading marks inside quoted preview lines @yohangwak #82587
+- Find the definition of names a repo uses everywhere @RickyYii #82187
+- Go to CommonJS exports @Arnobrizwan #82038
+- Keep fenced code literal in subagent previews @jimmyallinai #82543
+- Go to TypeScript constructor parameter properties @Arnobrizwan #82034
+- Normalize Windows drive file:// URIs @xiaoyuCR7 #82522
+- Block Playwright paste chord aliases in remote keypress guard @xiaoyuCR7 #82464
+- Check refs inside batch steps for stale tabs @xiaoyuCR7 #82428
+- Find selected text literally @Arnobrizwan #82040
+- Open root-relative Markdown links from repo root @Arnobrizwan #82415
+- End a struck bare URL before CJK text glued to it @zyw-981204 #82152
+- Keep inline code text in message preview lines @Pr1p #82286
+- Keep undo working after starting a list at the end of a note @RickyYii #82169
+- Stop re-sending kept desktop browser tabs to 已配对服务器 on restart @brennanb2025 #81432
+- Open math-heavy Markdown files faster @apple-ouyang #72329
+- Drop Electron's IPC wrapper from Save as errors @harrychan52 #82128
+- Keep the Connect screen working @nwparker #82099
+- Title editor and shell-command sessions by the prompt @nwparker #81994
+
+#### Terminals & emulators {#v1-4-324-terminals-emulators}
+
+Terminal rendering, scrollback, prompt preservation and iOS/Android emulator improvements.
+
+- Surface runtime errors 而不是 invalid_argument in emulator close-tab @JaviChulvi #85478
+- Wrap Previous through matches on last row and wrapped lines @furina1365 #85466
+- Keep wrapped text searchable after widening a pane @furina1365 #85474
+- Link the line in Erlang stack traces @smaranz #85452
+- Cancel unfinished Kitty image uploads on delete @furina1365 #85412
+- Highlight the whole cell when a find match stops @smaranz #85356
+- Even out the whole row when double-clicking a pane divider @grboy6770 #27929
+- 避免terminal and bot requestsevicting other replies @AmoabaKelvin #85352
+- Keep unsent Codex drafts when a terminal hits its usage limit @brennanb2025 #84914
+- Keep text aligned after c一次aled cells and Kitty images @furina1365 #85268
+- Copy spaces for Kitty image cells in text selections @furina1365 #85281
+- Keep an OSC 8 link clickable @smaranz #85288
+- Start a new shell after every terminal service restart @nwparker #85057
+- Preserve long split OSC 7 cwd reports in live output @yohangwak #85196
+- Keep Kitty image cells out of copied and forked context @furina1365 #85182
+- Remove only the dropped file's own staging folder on server @nwparker #85178
+- Keep the old server record @steventsvik #85183
+- Wait for running Android emulator to finish booting before attaching @nwparker #85169
+- Flush server records to disk before replacing them @steventsvik #85113
+- Preserve Markdown file destinations with image labels @yohangwak #85092
+- Keep a reused terminal's worker task across an in-place restart @ArcueidMP #85000
+- Stop claiming Sixel 在 Windows 上 @nwparker #85020
+- Wait a second before alerting for Claude terminal permission request @nwparker #85002
+- 避免内联图片scovering text @furina1365 #85029
+- Do not bring back a quit agent when window reloads @nwparker #85039
+- Leave a reused terminal alone @BTForIT #84984
+- Keep a running agent's launch options @ArcueidMP #84832
+- Detect C1 Sixel in hidden PTY output @yohangwak #84939
+- Refresh stale model lists for Cursor, Grok and OMP terminal chats @nwparker #84997
+- Map unfolded Duo label taps to inner screen and tolerate slow AX reads @bottotl #84852
+- Keep next/previous tab shortcuts working @ggbdpq #28327
+- Underline every row of a hard-wrapped link on hover @eatmoreduck #33589
+- Show the right color for short colon form of truecolor @RickyYii #84791
+- Stop the resend timer of a pane that was closed @nwparker #84664
+- Capture the active iPhone Duo simulator display @bottotl #84793
+- Show the saved text of a refused WSL terminal @nwparker #84824
+- 避免released workersleaving empty tabs and stale Done rows @Malokkie #70298
+- Add 终端 handle to JSON of Agent 列表 and agent show @RickyYii #84769
+- Clear the crosshair cursor when Alt is released @nwparker #84763
+- Keep a terminal's saved text @nwparker #84677
+- Name the unsent messages, saved terminal text and kept edits a removal deletes @nwparker #84716
+- Open same-folder Markdown links with an escaped ), ] or # @qybaihe #84643
+- Keep spaces between separately written parts of a line in terminal read @kitkwok12 #76800
+- Keep the shell's cursor when a restored full-screen app exits @holychann #84602
+- Keep a program's light/dark subscription @nwparker #84537
+- Follow the creating device's current theme in terminals opened from paired device @dansolombrino #80155
+- Say a 聊天标签 id is not a terminal @nwparker #84462
+- Answer DECRQM for mode 2031 @nwparker #84501
+- Treat only serve-sim's paste subcommand as a paste @nwparker #84499
+- Do not read a line number from hyperlink's query @nwparker #84452
+- Keep a device query when cursor queries fill the salvage limit @nwparker #84446
+- Keep a device query when mode queries fill the attach limit @nwparker #84445
+- Reconnect live agents after a slow terminal daemon start @Ellebam #84178
+- Keep a follow-up waiting while a question or draft holds its reused terminal @nwparker #81315
+- Bring a terminal back after a short network drop @Arnobrizwan #84194
+- Deliver final output when a PTY exits with an overflowed stream @nwparker #84249
+- Keep final output when a PTY exits during a snapshot @furina1365 #84199
+- Keep a pasted screenshot's path out of text typed during the upload @nwparker #84147
+- Kill All and Quit Completely close only this computer's terminals @nwparker #38865
+- Translate 模拟器标签 labels in Ctrl+Tab switcher @og-response #83990
+- Paint finished frames before next one opens @nwparker #81220
+- Release pruned PTY state and ignore stale screen captures @ValentinNikolaev #81394
+- Redraw images printed while a tab was hidden @Minhman23 #80978
+- Start the Linux AppImage 终端宿主 only from extracted copy @Pr1p #75202
+- Yield between scrollback captures @innocarpe #21480
+- Keep sleeping agents resumable @brennanb2025 #82585
+- Switch this computer's window to paired terminal @nwparker #82453
+- Drain queued remote output @furina1365 #84037
+- Add Retry to terminal whose WSL login check timed out @nwparker #83965
+- 防止语言包mislabeling Restart on terminal that stopped accepting input @nwparker #83968
+- Stop suggesting wrong tap coordinates for landscape iOS apps @nwparker #83962
+- Reset stale mouse tracking @thefrikidude #37778
+- Keep older terminals reachable @nwparker #83313
+- Keep the 已保存权限 when a chat launch opens as a terminal @nwparker #83214
+- Stop Claude background sessions acting as another terminal @nwparker #80705
+- Keep typing where you are when a split pane ends @RickyYii #81539
+- Keep a dragged selection through hover and right-click reports @nwparker #81859
+- Keep terminal integration when a bash profile execs zsh @zhangxaochen #33750
+- Report no exit code from terminal wait @nwparker #83061
+- Detect relative file links starting with language hash folders @JaviChulvi #83750
+- Send pane controls to the displayed device @nwparker #83781
+- Keep Codex's shared server running @itxd #23834
+- Reuse the pending replacement helper @nwparker #83755
+- Attach the chosen Android device @nwparker #83713
+- Quote dropped Windows paths for pane's own shell @nwparker #83307
+- Remove off-screen 内联图片s @nwparker #83471
+- Paste a picture into a terminal over plain HTTP @Arnobrizwan #83632
+- Keep terminal focus when pressing the Files background @2SinceJuly #50904
+- Keep custom askpass helpers below an extensions/git/dist folder @nwparker #83655
+- Show that a distro is starting until its terminal takes keys @nwparker #83449
+- Don't rebuild a tab when reconnecting pane left during the probe @nwparker #83613
+- Probe retained scrollback refs @nwparker #83610
+- Keep file links intact when a wrap splits C# folders @LuisQin01 #83548
+- Translate the Starting and Shutting down tab labels @og-response #83524
+- Keep the end of a terminal's output readable @nwparker #83503
+- Parse escapes in terminal word separators field @kazuki-hanai #54107
+- Don't refuse a workspace's tabs over a left-out terminal's layout @nwparker #83412
+- Open file links wrapped across rows in folders like C# @Pr1p #83280
+- Keep a drag when app sends its mouse modes again @edwinrubio #83392
+- Keep lines with zero-width characters aligned @nwparker #83425
+- Never defer a user's restart under critical host pressure @nwparker #83381
+- Build headless and the addons from same xterm core as desktop @nwparker #83129
+- Wait for Claude to take a prompt when only its launch command names it @nwparker #83369
+- Keep typing working when a host is listed @nwparker #83343
+- Make xterm's fast path plain TypeScript and let Node use it, off 默认 @nwparker #83185
+- Show worktrees made in terminal on hosts @nwparker #83219
+- Count unparsed output when a restored pane picks its screen @devxoul #31148
+- Keep the user's selection while terminal search is open @viktorianer #30749
+- Recognize wrappers that report the missing terminal UI @nwparker #83182
+- Select search matches after İ in right cells @og-response #83190
+- List the Run and Dispatch mailboxes an empty inbox --terminal read misses @sibrash4 #54759
+- Send macOS Option dead-key chords @nwparker #83138
+- Keep the shell's kitty flags @nwparker #83113
+- Open the full URL when PowerShell list output wraps it @innocarpe #14784
+- Read a launched Muse as ready @nwparker #83013
+- Check far fewer joined paths @thingineeer #60410
+- Answer every query sent while a remote viewer attaches @nwparker #82981
+- Keep queued query replies when a pane is hidden @nwparker #82980
+- Confirm a Pi prompt started its turn @nwparker #82973
+- Keep the resize strip off 终端's first column @RickyYii #79028
+- Trim pasted color overrides @kitkwok12 #79189
+- Keep $_ in bash terminals @RickyYii #79032
+- Return focus to terminal when Find closes @RickyYii #79025
+- Resolve copied tab IDs in orchestration inbox --terminal @moolmin #78990
+- Rotate Android devices from their natural orientation @nwparker #82843
+- Give the fast terminal daemon a switch 1.4.323 does not read @nwparker #82777
+- Preserve CodeBuddy edition in sign-in terminal @taruki11 #82768
+- Say when keys typed during a reconnect are dropped with old terminal @nwparker #79899
+- Give emoji added after Unicode 11 two cells @nwparker #82745
+- Keep Antigravity and Grok launch arguments @nwparker #82733
+- Use the shell's own history in floating terminals @dngur6344 #15947
+- List floating chats and terminal agents in `Agent 列表` @nwparker #82716
+- Reset the replaced theme pack's terminal colors @yohangwak #54546
+- Keep saved tabs 当ir Linux host shuts down @nwparker #82341
+- Switch to paired terminal the desktop has not drawn yet @nwparker #82396
+- Run a Bun server's terminal daemon on Node build beside it @nwparker #82668
+- Keep the workspace's shell history @RickyYii #79012
+- Reattach relayed terminals @nwparker #79459
+- Send a worker brief after a permission signal has settled @Jackzigen #79382
+- Let later prompts write while an earlier send waits for its turn @nwparker #82602
+- Skip unrelated activity checks in terminal and chat banners @nwparker #82619
+- Honor a custom search shortcut under Terminal first @nwparker #82588
+- Skip workspace resolution for unscoped emulator close-tab @jimmyallinai #82553
+- Open an ESLint or Node file link at the line @Arnobrizwan #82042
+- Keep the live device after a refused switch and its label after a failed shutdown @nwparker #82446
+- Keep spaced @ paths with line numbers @zyw-981204 #82170
+- Launch commands from small helper process 在 Linux 上 @nwparker #82343
+- Build the Mac Bun terminal daemon with AOT @nwparker #82355
+- Detect a PR link wrapped in underscore emphasis @Pr1p #82300
+- Open files in route folders, curly quotes and at path(line,column) line ends @nwparker #81982
+- Open your own git editor and pager @nwparker #81928
+
+#### WSL, SSH & remote hosts {#v1-4-324-wsl-ssh-remote-hosts}
+
+Windows WSL 宿主 onboarding, SSH reconnect controls, and remote runtime reliability.
+
+- Keep port forward connections open when only the label changes @kitkwok12 #77877
+- Resolve ssh config for typed username on manual hosts @kitkwok12 #77838
+- Start ssh -G off the main thread 在 Windows 上 @caiocv18 #85292
+- Collect old orcad versions @giorgio-zamparelli #43300
+- Move Claude and Codex histories on Bun @nwparker #84875
+- Keep SSH recipe VMs out of Run on @giorgio-zamparelli #47625
+- Let a confirmed removal of an offline folder discard the texts it named @nwparker #84809
+- Say why a chat or automation was refused in an offline WSL project @nwparker #84536
+- Keep one project for remotes with bracketed SSH 宿主 such as IPv6 @Afloat16 #49735
+- Read OpenCode, Hermes and other databases on Bun @nwparker #84720
+- Run the dry-run push alongside ls-remote @giorgio-zamparelli #43296
+- Tell WSL 1 distros from WSL 2 by the VM flag @nwparker #84690
+- Key loaded WSL 发行版s by environmentId in SkillInstallTargetFields @JaviChulvi #84684
+- Load images and @ from host in moved chat @nwparker #79764
+- Start OpenCode for AI text in WSL again @nwparker #84657
+- Run a WSL 2 distro's server on Bun, with Node as the fallback @nwparker #84630
+- Move the projects still 在 Windows 上 with click that accepts a copied distro @nwparker #84276
+- Do not start a stopped distro to continue a chat @nwparker #84320
+- Don't start 已停止的 WSL 发行版 to read linked project skills @nwparker #84350
+- Refuse chats in offline WSL projects with offline reason @nwparker #84255
+- Settle timed-out SSH prechecks @furina1365 #84532
+- Accept pasted and quoted Windows paths in every field that names a host folder @nwparker #84450
+- Let tabs held back at a move come later @nwparker #84323
+- Install nothing in replaced distro @nwparker #84182
+- Refuse a Windows-only agent @nwparker #84488
+- Mark the direct copy of a WSL folder workspace @nwparker #84322
+- Refuse a Windows-only agent @nwparker #83969
+- Keep projects an older Orca added to moved host in sidebar @nwparker #84008
+- Map a pasted Windows path when saving a WSL 宿主's workspace location @nwparker #84180
+- Resolve SSH aliases for project identity @Pr1p #84071
+- Accept a path copied from Explorer as a WSL 宿主's 创建项目 location @og-response #84133
+- Accept a path copied from Explorer in Add Project's server path for WSL 宿主 @og-response #84102
+- Reuse compiled server code between orca serve launches @nwparker #84062
+- Defer WSL 宿主 migration while a chat has a scheduled 用量限制 continue @nwparker #84196
+- Keep sharing one login after a connection goes silent @0xmichalis #83131
+- Strip sandbox:/ scheme in unwrapLocalLinks @JaviChulvi #84076
+- Keep the newest unsaved text @nwparker #83537
+- Hide the right messages after /clear @nwparker #84164
+- Let the managed tunnel ask 一次 @nwparker #84222
+- Give orca agent launch the reason @nwparker #84129
+- Unblock WSL 宿主 migration @nwparker #84022
+- Say how many automations stop when SSH 主机 is removed @nwparker #84195
+- Always show the way out for an offline WSL project @nwparker #84042
+- Offer text typed in an older Orca @nwparker #83852
+- Name 已停止的 WSL 发行版 as the reason for its own projects @nwparker #84127
+- Stop the managed tunnel asking for second PIN or passphrase @0xmichalis #83078
+- Check WSL 宿主 migration state @nwparker #84019
+- Restart after a project conversion even with unsaved files open @nwparker #84070
+- Open manual SSH 宿主 off port 22 in VS Code by their config Host @nwparker #82575
+- Decode Windows OpenSSH DefaultShell from UTF-16 registry or OEM code page @Pr1p #82660
+- Show disconnected servers when reconnect on launch is off @simpleton #83926
+- Say when a workspace is kept because its WSL 发行版 isn't running @nwparker #83688
+- Wait for starting terminals and never lose one that meets a move @nwparker #83860
+- Open only Agent when creating a remote workspace with one @nwparker #83961
+- Keep a stopped distro stopped during cleanup and workspace preparation @nwparker #83522
+- Keep an Explorer drop on WSL 宿主 to its own workspace @nwparker #83931
+- Don't start a stopped distro @nwparker #83892
+- Resolve separate SSH and API hosts in Tasks @jvancoillie #56020
+- Retry a moved project's automations @nwparker #83874
+- List a C: project's worktrees @nwparker #83497
+- Keep other servers' unsaved texts @nwparker #83057
+- Open a WSL 宿主's own file in place @og-response #83808
+- Offer Start at 一次 in pane after a failed start @nwparker #83708
+- Offer adding a WSL 发行版 as a host in Windows step @nwparker #83664
+- Say that unmoved WSL projects are offline and stop promising a WSL runtime choice @nwparker #83853
+- Stop a background Claude account setup @nwparker #83715
+- Act on Check again during Orca's own check, and show a finished earlier move as finished @nwparker #83095
+- Don't offer a WSL 宿主 for Windows drive folder picked through the share @og-response #83772
+- Find pull requests for remotes that use an SSH config alias @Pr1p #83724
+- Resolve ProxyCommand executables using persisted Windows PATH @beingDurgesh #80336
+- Don't open an SSH workspace behind a WSL 宿主 as the distro's own files @nwparker #83670
+- Keep WSL selectable after switching the default shell and point to WSL 宿主 @nwparker #83615
+- Keep a just-stopped distro stopped @nwparker #83623
+- Keep the server's unsaved text @nwparker #83347
+- Skip the distro id lookup 一次 reconnect attempts run out @nwparker #83653
+- Index pending workspaces when pausing for project move @nwparker #83640
+- Offer to set old server files aside @nwparker #83596
+- Offer a retry and a readable Repair message @nwparker #83475
+- Act on distro the set-aside question names @nwparker #83063
+- Keep a stopped distro stopped @nwparker #83378
+- Don't resume a WSL 宿主's OpenCode 2 session with Windows OpenCode @nwparker #83067
+- Don't take a move's own seeded copy for host's unsaved text @nwparker #83489
+- Check which worktrees inside a distro could move to Windows drive @nwparker #82971
+- Don't wake a stopped distro for an attach or a workspace Orca opens itself @nwparker #82957
+- Reuse the signed-in socket for cancellable reads @nwparker #83478
+- Count and list every removed host that Restore brings back @AmethystLiang #83483
+- Don't seed Run on from an SSH recipe VM workspace @giorgio-zamparelli #47649
+- Keep a host's own unsaved text @nwparker #83404
+- Refuse the Windows Git conversion @nwparker #83158
+- Keep remaining workspace tabs @nwparker #83292
+- Keep 未保存编辑 when more projects move to server already in use @nwparker #82436
+- Shorten the VM cleanup and SSH restore dialogs @AmethystLiang #83319
+- Stop reconnecting to stopped distro that Orca itself started again @nwparker #83094
+- Open WSL 宿主 files 在 Windows 上 drive by their drive path @nwparker #83092
+- Move running chats on WSL 宿主 to account its desktop selected @nwparker #83146
+- Find updates for server unpacked into a folder named orcad @nwparker #83074
+- Mark the listed copy of a WSL folder workspace unread @nwparker #83069
+- Reopen a dropped bridge only @nwparker #83075
+- Recheck a WSL share on C: and keep no callbacks on hung drive lookup @nwparker #83122
+- Keep a live split open when one stale listing shows only its sibling @YgorLeal #20922
+- Stop a move when a workspace's queue never gives it a turn @nwparker #83085
+- Check a distro again before each later step of background work @nwparker #83049
+- Keep the other fields of a WSL 发行版's hooks.json @nwparker #83157
+- Keep a newer host name, and recover every kept edit @nwparker #83060
+- Redraw relisted workspaces 每…一次 batch @nwparker #82912
+- Never overwrite a signed-in account @nwparker #83050
+- Use the web address glab reports for SSH remotes @nwparker #83051
+- Bring back the tabs of a workspace that stayed behind, and say what waits @nwparker #82893
+- Let a WSL 宿主 take the tabs of a workspace that stayed behind @nwparker #82881
+- Keep unsaved texts when a scan of a local or SSH project leaves a workspace out @nwparker #82839
+- Turn moved automations on 当ir host connects, and say what a move waits for @nwparker #82960
+- Keep a move's notes on host row over an update or start of its server @nwparker #82928
+- Keep the 聊天命名 model pick on WSL 宿主 @yohangwak #83003
+- Select only tab bar fields @nwparker #82952
+- Keep a moved project's row @nwparker #82901
+- Find and remove what a killed WSL sign-in clean-up leaves, and don't save a stale clean look @nwparker #82907
+- Link files and commits from remote that uses an SSH alias @Arnobrizwan #82873
+- Keep unsaved texts when a host's list leaves their workspace out @nwparker #82739
+- Name the project folder the server already has @nwparker #82829
+- Keep a moved folder's older chats in its tab bar @nwparker #82764
+- Hand over name and unsaved text of a workspace that stayed @nwparker #82675
+- Show when a move left automations off @nwparker #82818
+- Place moved folder chats 每…一次 runtime session @nwparker #82870
+- Leave a distro alone 当它 has no project to move @nwparker #82728
+- Keep the kept-edits notice until the opened text is really saved @nwparker #82803
+- Say when a move Orca started keeps failing @nwparker #82693
+- Offer 未保存编辑 that earlier WSL moves left on this computer @nwparker #81756
+- Show usage read with keys saved here for WSL 宿主 @nwparker #82711
+- Keep a moved folder workspace's chats beside its host's tabs @nwparker #79566
+- Open a moved chat's file links on project's WSL 宿主 @nwparker #82672
+- Keep a tab closed on relayed WSL 宿主 closed @nwparker #79989
+- Move projects whose Worktree location is a Windows folder @nwparker #82574
+- Stop local Git and share reads for projects moved to WSL 宿主 @nwparker #79740
+- Don't let open panels and cards keep an idle host running @nwparker #80009
+- Let 宿主 list a workspace that stayed @nwparker #82570
+- Give 宿主 no import for workspace that stays here @nwparker #82295
+- Name a removed relayed WSL 宿主 and stop calling it reconnecting @nwparker #79917
+- Turn moved automations back on 当ir server has just started @nwparker #81892
+- Name 文件夹s that keep a project from moving @nwparker #79775
+- Treat SSH banner exchange failures as connection failures @yohangwak #82412
+- Keep 未保存编辑 when a late WSL move step wants to reload windows @nwparker #82081
+- Let the user add a left-out project on its host and remove the copy here @nwparker #79757
+- Restart a WSL 宿主 server that started @nwparker #81868
+- Move a project that is open in second window @nwparker #81641
+- Fill 源码管理 again when a stopped WSL project comes back after a backend restart @brennanb2025 #81911
+- Don't keep a second connection to paired computers that can't run WSL @nwparker #82354
+- Say paused terminals start again @nwparker #82228
+- Look up agents for zsh users through /bin/sh @nwparker #82252
+- 防止a hung distroholding a Session History refresh for minutes @nwparker #79554
+- Let a project that can't move block only itself @nwparker #79629
+- Say the SSH 宿主 could not be reached @harrychan52 #81991
+- Remove stale WSL hook approvals @brennanb2025 #80997
+
+#### Phone & paired devices {#v1-4-324-phone-paired-devices}
+
+Smarter phone Back navigation, clearer worker countdown banners, Android gallery video saving, and paired-server improvements.
+
+- Launch agents with long pasted text from Orca in the browser on a 已配对服务器. @orca-remote-automation[bot] #86206
+- Release Back when a docked bot editor slides away @AmethystLiang #86121
+- Protect unsaved bot edits on Back and prompt before leaving Activity @AmethystLiang #86029
+- Go back to chat another chat was opened from @AmethystLiang #85920
+- 避免Backreplacing unsaved bot edits @AmethystLiang #85925
+- Go back to the item from its chat @AmethystLiang #85761
+- Keep command groups collapsible in opened chat turns @AmethystLiang #84994
+- Claim deliveries by one marked row per phone @nwparker #85454
+- Stop typing review notes and resume commands twice @HamzaQaz #85302
+- Six small faults in reviewers, Tasks, sharing, phone MCP details and translations @nwparker #85326
+- Make the suggestion arrow larger and easier to see @AmethystLiang #85496
+- Render HTML attachments over 512 KiB as pages @Kweiza #85448
+- Open the default home page in new browser tabs @caiocv18 #85317
+- 防止a mid-screen swipeleaving a chat @AmethystLiang #85409
+- Keep a Run's link to 已配对服务器 @Laxenade #85360
+- Keep the foreground Relay retry @AmethystLiang #85408
+- 避免Run now on bot's automationstarting it twice after a lost reply @HamzaQaz #85299
+- Reduce Android focus timeouts @nwparker #85290
+- Allow repo selection on paired remote runtimes @dingshuangxi888 #80243
+- Show why a bot or group was refused @HamzaQaz #85198
+- Keep Tasks on the selected host @AmoabaKelvin #84820
+- Tell servers about unpaired phones @Advaita-G #85064
+- Keep a running clock on one line in live rail @mb-dev #85067
+- Clear the base branch on 已配对服务器 @tsumon #85098
+- Keep the docked panel open after viewing a diff @nomanr #85165
+- Delete a removed computer's saved settings from phone @nomanr #85168
+- Create a bot or group 一次 当其 reply is lost @HamzaQaz #85110
+- Keep a backslash in file names uploaded to 已配对主机 @HamzaQaz #85121
+- Keep an escaped ampersand before a name @HamzaQaz #85106
+- Write only the changed block @HamzaQaz #85125
+- Open a bot's Items as a full page @nwparker #85086
+- Keep a disconnected computer closed @nwparker #84976
+- Show the pull request comment you just posted @RickyYii #80292
+- Open session targets on older Android WebViews @nwparker #84880
+- Return to chat from session header Back button @anobaka #84844
+- 避免unsaved text 当其 workspace is deletedphone or the command line @RickyYii #84778
+- Read 配对桌面 bot item replies in parts @brennanb2025 #84560
+- Recheck a stale roster after concurrent group reads @YichengQiao #84549
+- Reuse GitHub Project row content while typing @nwparker #84722
+- Keep the same repo on two hosts apart in Tasks @kuldeeprajput-dev #84513
+- Keep prose and emphasis out of chat links @AmoabaKelvin #78137
+- Drop stale Slack links on chat switches and cancel late status replies @JaviChulvi #84404
+- Open file links from bot that replied in group @YichengQiao #84298
+- Skip impossible Markdown repairs @nwparker #84530
+- Open repeated questions with fresh answer 在移动端 @nwparker #84514
+- Keep the title of a bot's side chat named Home in Sessions @nwparker #84456
+- Keep the Share bot note and picks @nwparker #84485
+- Flag refused and interrupted file searches @AmoabaKelvin #76866
+- Keep indented README links tappable @AmoabaKelvin #77986
+- Show README images with spaces in relative paths @AmoabaKelvin #78173
+- Skip 链接检测 when prose has no possible link @nwparker #84432
+- Stop endless frame splitting for one oversized message on phone @nwparker #84338
+- Keep underscores inside raw HTML as written in phone notes @og-response #84066
+- Say a create may have worked @og-response #84184
+- Make the Needs you question icon readable in phone lists @AmethystLiang #84283
+- Show Project board rows of a repo that is in Orca twice @og-response #84105
+- Say an offline WSL project is moved or removed on computer @nwparker #84229
+- Keep the workspace list usable @nwparker #84217
+- Open terminals created from phone on desktop host @nwparker #84108
+- Hide projects a 已配对服务器 removed @nwparker #84149
+- Drop stale Project board table replies @og-response #84030
+- Link Markdown preview paths only @og-response #83952
+- Save a workspace video to Android gallery @AmethystLiang #83979
+- Scroll to heading an in-page link names in Markdown preview @og-response #83943
+- Keep the bridge online while a phone holds host moves @nwparker #83953
+- Strike through ~one~ in PR, task and file text like desktop @og-response #83905
+- Keep your place when scrolling up past newly added messages @yohangwak #81542
+- Start Kiro without a 15s wait @nwparker #81258
+- 防止phone notessaving escaped tags as HTML @og-response #83803
+- Skip unused worker formatting in bot list @nwparker #83967
+- Keep tab-indented blocks inside list items @og-response #83865
+- Explain a team cloud speech block in dictation setup @nwparker #83857
+- Keep long replies drawn while scrolling down on iOS @yohangwak #81500
+- 防止Syncbringing back commits you rebased away @RickyYii #82117
+- Keep typing sent while a 已配对服务器 was out of reach @nwparker #83850
+- Keep Photos in add-to-message sheet for ACP agents @SorenLorn #83778
+- Check an older 已配对主机 每…一次 image batch @nwparker #83779
+- Stop rejected uploads leaving empty drop folders on 已配对主机 @nwparker #83773
+- Accept underscore hostnames in custom pairing addresses @yohangwak #83663
+- Forget a closed client socket @nwparker #83680
+- Keep unsent text and 排队消息 @nwparker #83584
+- Send caret keys and Delete to full-screen terminal apps on iPad @nwparker #83547
+- List only agents the bot's computer can run in bot Settings @Jackzigen #83502
+- Turn Feed's working spinners together @orca-remote-automation[bot] #83536
+- Match the iOS 状态栏 to app's appearance @nwparker #83518
+- End a phone hold whose date can't be trusted @nwparker #83226
+- Open root-relative Markdown links from repo root @og-response #83336
+- Name the bot on its Home chat's Sessions row @nwparker #83403
+- Honor --pairing-address in mobile QR codes from paired clients @ArtARTs36 #83169
+- Trust a paired computer's WSL 宿主 list only @nwparker #83112
+- Let a second window split and move a 已配对服务器's tabs @nwparker #83181
+- Hold Orca's own WSL move while a phone connects through another computer @nwparker #83142
+- 避免a late measurementreopening a closed disclosure @nwparker #83152
+- Refresh completed plans when turn ownership changes and scan 一次 otherwise @nwparker #83043
+- Ask the computer independent questions together @nwparker #83010
+- Keep tabs and unsaved text of a paired computer's WSL projects over a restart @nwparker #82940
+- Avoid a fatal WebSocket compression race on disconnect @nwparker #83076
+- Keep the chat's live task rail still @nwparker #83009
+- Include second line in default ListRow screen-reader label @AmethystLiang #82927
+- Redesign the worker countdown banner @AmethystLiang #82932
+- Reuse chat fork decisions during text updates @nwparker #82941
+- Label a worker's chat or terminal while it works @AmethystLiang #82368
+- Find new files in the chat @ menu @nomanr #82921
+- Keep Send working in other 聊天标签s @nomanr #82919
+- Follow each computer's manual project order in Sessions > Workspaces @Jackzigen #82917
+- Keep recently opened computers first on phones @igonzalezespi #79227
+- Drop the question icon and wrap long chat card buttons @AmethystLiang #82894
+- Keep a half-typed answer when leaving a chat or losing the connection @RickyYii #78977
+- Show a 配对桌面's browser tabs in SSH-host workspaces again @nwparker #82855
+- Show a 已配对服务器 project's workspaces in its own window @LyleLiu666 #70194
+- Keep every unsaved text of a 已配对服务器's file, and reopen each one 一次 @nwparker #82664
+- Keep the time on bot rows on a single line @zyw-981204 #82603
+- Load each paired computer's folder and group lists independently @brennanb2025 #82460
+- Keep the shared-session mark in mobile status projection @xu91102 #82581
+- Read root-relative README images from repo root @og-response #82566
+- Keep HTML tags in place after İ in Markdown previews @og-response #82519
+- End chats left on replaced terminal daemon @jQizhang #82459
+- Commit every change when Create PR runs on more than 1,000 files @nonpapfif #82349
+- Offer every clone of a repo @RickyYii #82199
+- Keep unsaved text when phone closes a file tab @RickyYii #82146
+- Group a bot's updates by day, with one time per row @AmethystLiang #82413
+- Keep chat sources in transcript order @nwparker #82444
+- Keep bottom bars above the Android keyboard with navigation bar @shanchuan1 #82350
+- Reuse chat fold classifications while streaming @nwparker #82408
+- Keep a 已配对服务器's unsaved text @nwparker #81667
+- Keep native Sitemap usable after an unmatched link @nwparker #82375
+- Keep GitHub task lists cached @nwparker #82356
+- Show 0% 一次 a usage limit resets in Settings, Stats and mobile @brennanb2025 #77840
+- Only resolve chat photo previews across grouped rows @nwparker #82313
+- Type agent launch overrides as a partial environment @nwparker #82283
+- Show the description of issues and pull requests opened from project board @RickyYii #82201
+- Offer the Android app on devices @nwparker #82097
+
+#### Automations, connectors & skills {#v1-4-324-automations-connectors-skills}
+
+Telegram, Slack, Discord, Feishu / Lark, MCP, automations and skills updates.
+
+- Give a newly created assistant a short profile text @Jinwoo-H #85284
+- Notice a dead wake connection within about 35 seconds @Jinwoo-H #85516
+- Show escaped Markdown characters @steventsvik #85439
+- Show Gmail and Calendar rules in desktop window @Jinwoo-H #85406
+- Skip jobs removed during their precheck @Ellebam #85334
+- Send "Working on it…" without a sound @Jinwoo-H #85377
+- Say why Feishu/Lark refused a picture or file download @Jinwoo-H #85287
+- Reuse row actions during navigation and search @nwparker #85347
+- Say who can answer, and how to be added @Jinwoo-H #85301
+- Say what each choice means @Jinwoo-H #85296
+- Stop reporting idle compaction as work on an earlier request @Jinwoo-H #85315
+- Post a run's result when a message sent during it is placed after it ends @nwparker #85319
+- Include files from quoted message @Jinwoo-H #85257
+- Add orca discord read for earlier Discord messages and file downloads @Jinwoo-H #76523
+- Stop local prechecks when host shuts down @Ellebam #85218
+- Clean up previous server sessions @Advaita-G #85031
+- Close MCP sessions after each sign-in check @Advaita-G #85038
+- Accept valid image file ids @Pr1p #84966
+- Give local prechecks 宿主 Orca CLI @Afloat16 #84863
+- Keep plugin status posts to Orca off the user's HTTP proxy @ArcueidMP #84700
+- Log why Orca Cloud stopped answering @Pr1p #55576
+- Share concurrent reads of one file version @nwparker #84704
+- Show why a run was skipped on automation's page @nwparker #84545
+- 避免a delete result with pairing it came@nwparker #84527
+- Resolve grouped mentions and preserve card table cells @guosh996 #84365
+- Read encoded slashes in branch links and refuse unsavable SCP hosts @nwparker #84422
+- Show a failed delete after switching machines and back @nwparker #84418
+- Price each model separately in automation cost estimates @nwparker #84480
+- Ask the bot 每…一次 photo @nwparker #84473
+- Continue scanning MCP App contents @xiaoyuCR7 #84352
+- Don't offer to downgrade a skill installed from main @nwparker #84333
+- Parse YAML frontmatter for shared skill descriptions @xiaoyuCR7 #84145
+- Report catalog image errors on right release @xiaoyuCR7 #84054
+- Deny MCP resource tools on strict-MCP text-generation fallback @JaviChulvi #84089
+- Show user HTTP MCP prompts before 第一条消息 @erdtsieck #80004
+- Keep the previous rollback option @Pr1p #83786
+- Include table rows in bot context @guosh996 #83804
+- Skip rewalking the catalog listing on single file reads @nwparker #83893
+- Recover an interrupted skill delete on hosts with very many skill roots @nwparker #83820
+- Keep edited leftover staging files @nwparker #83855
+- Remove a shared skill when agents use the same linked folder @Pr1p #83851
+- Strip Electron IPC wrapper from external action error toasts @JaviChulvi #83699
+- Expand leading tilde in PI_CODING_AGENT_DIR for Pi MCP config lookup @xiaoyuCR7 #83563
+- Find 后台任务s and automation results by index @BTForIT #83552
+- Make orca plugin types, test and check work on 远程服务器 @nwparker #83676
+- Skip the installed-tree read @nwparker #83609
+- Start tidy-up when Claude Code has an enterprise managed-mcp.json @arkadiyg #67870
+- Translate why Run Now is unavailable @og-response #83443
+- Pass ORCA_CLI_COMMAND to plugin workers @2SinceJuly #55770
+- Skip Claude's per-account synced skill copies @og-response #52821
+- Keep formatting and links when bold and italic end together @rukeshkhatri #83495
+- Scroll the Table header sideways with its cells @LeoBessin #45304
+- Use Orca's proxy and TLS settings @Pr1p #83268
+- Recognize www.github.com and www.linear.app 在聊天中-app ref detection @xiaoyuCR7 #83317
+- Name 文件夹 workspace in automation consent dialog @yohangwak #83321
+- Clarify replace checkbox uses this Orca version's copy @AmethystLiang #68370
+- Download catalog pictures only when shown @nwparker #83231
+- Shorten the delete automation dialogs @AmethystLiang #83261
+- Answer photos that have a caption @nwparker #83045
+- Unify Git remote URL parsing and validation across identity and fetch paths @nwparker #83064
+- 避免quiet 自动化运行sdisplacing recent chats @lanqing431 #68651
+- Count a Codex run's tokens @nwparker #83047
+- Give a worker the proxy Orca was started with @2SinceJuly #48421
+- Preserve oversized storage files @Pr1p #49954
+- Forward panel and Plugins shortcuts from plugin frames @uttam-gelot #42396
+- Let sandboxed agents retry the Orca CLI with escalation on every platform @Echokovo #82805
+- Ignore commented scripts and data-* attributes in custom editor HTML check @Pr1p #82622
+- Advertise MCP Apps UI capability during initialization @Rookiecom #69337
+- List external manager jobs through its live CLI @Afloat16 #60860
+- Keep a custom editor's view across tab switches @kiendle #43144
+- Retry a recurring run whose agent failed to start @nwparker #82451
+- Draw code in Slack messages as Slack shows it @Arnobrizwan #82032
+- Skip late redeliveries of recalled messages @nwparker #82610
+- Put finished runs to sleep past the keep limit @nwparker #82606
+- Isolate the environment of plugin check and plugin test children @welpher #82475
+- Send images in replies as clean links @Arnobrizwan #82044
+- Skip the forced rescan for stale-chat 自动化运行s @Jackzigen #82496
+- Follow panel scripts after İ in plugin validate @og-response #82466
+- Keep code navigation working in files coloured by a plugin syntax @jimmyallinai #82112
+- Keep the order of messages in direct chat @RickyYii #82206
+- Hide automation cards keyed by id as well @Jackzigen #82336
+- Resolve #name to groups only, never to person @zyw-981204 #82204
+
+#### Workers & command line {#v1-4-324-workers-command-line}
+
+Worker orchestration, dispatch coordination and Orca CLI commands.
+
+- Open the chat, not another session, from dashboard cards and worker rows @Jackzigen #85432
+- Worker-show names the Dispatch that continued a finished worker @j33pia #54290
+- Resend a paired-server worker start whose reply was lost @Jinwoo-H #81742
+- Report workers whose agent exits before reconnect @Ellebam #85254
+- Keep an accepted worker_done accepted @Laxenade #85223
+- Match dev profiles without scanning parent paths @Chinazhouwy #85131
+- Idle-stop a chat worker that has reported its rest @JasonSpeak #54811
+- Give a busy app ten seconds to answer `orca status` @BTForIT #84987
+- Count Worker Dock age from when worker's turn began @Pr1p #79930
+- Accept a board column's name for --workspace-status @nwparker #84990
+- Let SOUL.md end a worker's task @nwparker #84925
+- Say why creating a workspace with Agent was refused @RickyYii #84766
+- Accept worker-start --deps @Echokovo #84861
+- Offer mail again when check that claimed it ends early @nwparker #84922
+- Say that Orca is closed when creating a workspace @RickyYii #84771
+- Count the payload when matching a repeated bot request @Quan-030 #84708
+- Bound owner detail worker enrichment with 4s deadline @brennanb2025 #84442
+- 防止commands without a caller identityacting as another tab @zrishen #84705
+- Stop listing a worker as idle @furina1365 #84658
+- Continue a finished worker with late question answer @iskic-marko #70031
+- Keep the Orca CLI for agents @ArcueidMP #84598
+- Keep the sender's payload on mail to a bot @nwparker #84650
+- Fail native workers when startup expires @Sw1ven-Wang #69314
+- Reopen live Swarm members after an Orca restart and resume @dansolombrino #69726
+- Keep worker questions open after a blank reply @LuisQin01 #84535
+- Mark paired requests that never left as unsent @zyw-981204 #84507
+- Reject a blank --prompt on automations watch-pr @terror668 #84516
+- Reject an empty automations --precheck-timeout @bbingz #84512
+- Report a quiet worker after it reads redirected coordinator mail @LuisQin01 #83758
+- Report interrupted worker account switches on restart without opening idle chats @brennanb2025 #77024
+- Stop holding mail for MiniMax Code's placeholder text @nwparker #83809
+- Retain every provider failure in worker dock batch @YichengQiao #84244
+- Treat bioPolicy as a safety stop and fail the stopped worker's Dispatch @JaviChulvi #84086
+- Notice a silently dropped paired-server connection 而不是 waiting out the timeout @nwparker #84142
+- Index worker dispatches for faster pending acknowledgment lookups @nwparker #84211
+- Tell the coordinator when a waiting chat worker is gone 重启后 @kalaso #81746
+- Hold a follow-up until a slept agent has really resumed @nwparker #82579
+- Keep the start time on chat tree rows that have no worker record @yohangwak #84017
+- Match full browser CLI command paths @xiaoyuCR7 #84027
+- Count a slow worker as started @BTForIT #83925
+- Keep a busy Pi worker "working" @wuhaoyujerry #45431
+- 防止idle waitsblocking worker starts and prompts @nwparker #83101
+- Stop mail reaching a worker that worker-stop fenced @nwparker #83297
+- Read a finished worker's output @RickyYii #81579
+- Expire unanswered-question notices for finished workers @dancvv #51944
+- Hold a wait-for-setup worker's brief until its Agent 启动s @dansolombrino #80409
+- Deliver waiting messages to Kimi @nwparker #82992
+- List a server's CLI updates 一次 in Orca Web @Arnobrizwan #83733
+- Find a chat's worker approvals @BTForIT #83726
+- Include --environment in 托管服务器 follow-up hints @JaviChulvi #83703
+- Find Agent CLI off the main thread @AuroraChris61 #83669
+- Name the right command and Run in retry refusals @nwparker #83727
+- Skip collapsing workflow controls in worker dock arrow navigation @nwparker #83759
+- Resolve a project host setup within the named project @LuisQin01 #83627
+- Quote arguments for .cmd app executable @Pr1p #50013
+- Name --destination in remote project setup-clone path errors @JaviChulvi #83428
+- Keep CLI release comparison with installed version lookup @AmethystLiang #83485
+- Hold mail when a narrow pane wraps the Claude question footer @Jackzigen #83396
+- Compare GitLab workspace link projects case-insensitively and fold www hosts @xiaoyuCR7 #83334
+- Fail orca file diff for file that doesn't exist @Arnobrizwan #83056
+- Deliver mail to addressed Dispatch @JaviChulvi #83029
+- Settle an earlier worker stop as stopped @EthanReedLabs #77299
+- Record the model and effort a follow-up runs on in an open worker @nwparker #83000
+- Unblock a task 当其 unconfirmed worker exits @EthanReedLabs #77300
+- Keep queued work on its item @Ellebam #82985
+- Hold mail while Codex waits on mid-turn question @nwparker #82972
+- Read ZCode CLI config saved with UTF-8 BOM @Pr1p #78862
+- Rebuild only the bots a deleted Dispatch was part of @nwparker #82914
+- Leave the nested ChatGPT-bundled Codex to its app @feiiiiii5 #82852
+- Show a linked PR with no cached state as in progress in workspace ps @kitkwok12 #79047
+- Drop a chat worker's retry note @nwparker #82845
+- Keep a retry's reported failure @dingzhencoding #82748
+- Count Codex home skills in agent coverage @5httt #82787
+- 防止held mailbeing released by Agent its own resend started @nwparker #82801
+- Hand over urgent and high-priority mail @nwparker #82773
+- Stop asking for action on failed start that left nothing behind @nwparker #82765
+- Refuse mail to closed chat @zrishen #77313
+- Stop reporting a silent self-started chat turn as a stopped worker @nwparker #82633
+- Tell agents that git stash is shared across worktrees @nwparker #82634
+- Run a follow-up brief held by a usage limit @nwparker #79370
+- Start Windows model listings on process worker @brennanb2025 #82319
+- Hold mail for as long as the user's unsent draft shows @nwparker #82598
+- Let the coordinator answer worker approvals @gentslava #66982
+- Do not return unrecorded paired-server worker-start receipts @jimmyallinai #82558
+- Keep Orca running after Windows agent that opened it closes @nwparker #82568
+- Decode HTML character references in bot reply page file names @yohangwak #82495
+- Start Antigravity workers at every effort their model lists @nwparker #82230
+- Keep model and effort when retrying a reopened chat follow-up @AhFu28 #82364
+- Interrupt a Hermes worker's turn @nwparker #82397
+- Say the Claude CLI is missing @nonpapfif #82304
+- Retry a worker start 一次 当它 lists no models @shanchuan1 #82080
+
+#### Language & accessibility {#v1-4-324-language-accessibility}
+
+Translations across desktop and mobile locales, keyboard navigation and screen-reader polish.
+
+- Decode Windows Korean text on Node hosts @furina1365 #85502
+- Format bold and strikethrough typed @RickyYii #84744
+- Open the note link menu after Chinese, Japanese or Korean text @RickyYii #84746
+- Keep Japanese voiced marks @yohangwak #84132
+- Reveal streamed Korean by word @never051700 #83614
+- Pluralize and localize diff line counts label @AmethystLiang #67197
+- Translation updates across German, Portuguese, Chinese, Japanese, Korean, French, Russian, Spanish and other desktop and mobile locales (251 PRs — see the full changelog below).
+
+#### Updates, startup & runtime {#v1-4-324-updates-startup-runtime}
+
+App updates, startup latency and runtime improvements.
+
+- Upload launch card attachments to paired Orca server before launch @AmethystLiang #86056
+- Do not restart by surprise @nwparker #85322
+- Save macOS hang records synchronously @brennanb2025 #84913
+- Start agents from compiled programs @nwparker #84900
+- Defer background keyboard layout refreshes until Orca regains focus @li-yongyu #84876
+- Never open another app's database for writing on Bun @nwparker #84599
+- Leave no tab behind when a launch is refused @nwparker #84264
+- Open the desktop app when a Dock click reaches a server on another profile @niconicohu #44501
+- Launch commands from small helper process on desktop too @nwparker #84256
+- Don't list or launch another program named `dsh` as DeepSeek Harness @PKBurov #67280
+- 防止one unconfirmed promptblocking later turn starts @naitik2608 #79957
+- Mount Orca when desktop page is missing its root @nwparker #83841
+- Drop Electron's IPC wrapper from review submission errors @JaviChulvi #83433
+- Restart into update even when macOS prepares it slowly @nwparker #83086
+- Recognize OMP launch options @Pr1p #83081
+- Recognize Pi launch options @Pr1p #82951
+- 防止ompinheriting Orca's app identity @bbingz #26182
+- Treat agy zero-operand switches as switches @Pr1p #82651
+- Batch the Windows Bun daemon's output for 4 ms @nwparker #82648
+- 防止browsers openedOrca's terminals and agents from grouping under Orca's icon @nwparker #81948
+
+#### Performance, testing & maintenance {#v1-4-324-performance-testing-maintenance}
+
+Renderer and backend performance optimizations and maintenance.
+
+- Pass uploaded screenshot paths to text-only agent launches @AmethystLiang #86176
+- Read the current profile state after load repairs @nwparker #85353
+- 防止upsertduplicating rows for keys like 1.10 or +15551234567 @steventsvik #85444
+- Start a block on its own line @steventsvik #85420
+- Show the text behind setup note and tool address warnings @Jinwoo-H #85295
+- Cancel a remote download when a larger file replaces the source @furina1365 #85363
+- Route Windows managed hook scripts through the bounded helper @brennanb2025 #84928
+- Leave a confirmed call end to next save @Jinwoo-H #81635
+- Adopt surviving terminals after backend restart @brennanb2025 #84639
+- Skip accounts that already refused the same message until their limit resets @brennanb2025 #84263
+- Scope hook approvals per kind and verify VM recipe hash on provision @nwparker #83116
+- Keep quoted ^ and %% as written in Windows setup scripts @naitik2608 #85090
+- Show named Node services in Live Ports @ParableTyler #19131
+- Keep an edited list item in its own list @steventsvik #85081
+- Preserve non-UTF-8 .gitignore rules @furina1365 #85119
+- Keep Auto on semicolon when a quoted price is the last column @steventsvik #85103
+- Refresh symlinked folders when files change inside them @brynnclaw #25244
+- Clear rate limits after pairing switch @Pr1p #85071
+- Keep custom models whose listed id is truncated @Pr1p #79115
+- Keep indentation at the start of a collapsible section @steventsvik #85034
+- 防止upsertduplicating rows whose key is a digit ID @Advaita-G #84982
+- Keep local edits made after choosing Replace @furina1365 #84808
+- Keep a turn held by a background shell as monitoring, not finished @JerryLingjieMei #84819
+- Keep Auto on semicolon after a data cell gains a decimal comma @nwparker #84923
+- Keep the edit of a saved note when file changes @RickyYii #84748
+- Undo and redo edits in the table view @RickyYii #84724
+- Keep model lists when only per-shell variables change @alecswang #79119
+- Reopen the open files after a page reload @Arnobrizwan #84553
+- Keep a half-typed note 当你 leave the diff and come back @RickyYii #84751
+- Reject remote files that are replaced between chunks @furina1365 #84587
+- Strip trailing `#` comments before joining lines @yohangwak #84577
+- Show mail without a sender name as unnamed @xiaoyuCR7 #84558
+- Drop the retired tools mode from text task policy @nwparker #84660
+- Keep unsaved texts in an unreadable file @nwparker #84453
+- Find double-tap shortcuts by name in Shortcuts search @qybaihe #84395
+- Find modified shortcuts by a key name alone @YichengQiao #84430
+- Keep web menus populated after an update on slow connection @nwparker #84515
+- Ignore an Alt chord on an accented letter that can never fire @nwparker #84486
+- Never edit literal <br> text for quote copied across a table cell's line break @nwparker #84472
+- Undo during a running delete, move or rename reversed an older file operation @nwparker #84505
+- Bring limits back when clock is corrected @nwparker #84483
+- Keep session status when only the custom DSH command can send it @nwparker #84357
+- Keep links whole when a title in parentheses ends in Arabic punctuation @nwparker #84435
+- Run the next line after one that ends in an escaped symbol and a keyword @nwparker #84429
+- Stop forcing a disk save for each agent working or done change @brennanb2025 #84007
+- Read the right part of multipart/related drafts @nwparker #84315
+- Treat a text part marked as an attachment as a file even without a name @nwparker #84314
+- Keep assigned tasks with chats that move between accounts @brennanb2025 #76848
+- Skip refused sends returned to waiting card @brennanb2025 #84313
+- Keep created reviews on their host @Pr1p #84200
+- Only treat SQLite candidate paths as hash-id entries in journal coverage @xiaoyuCR7 #84189
+- 防止repeated agent reportsre-rendering the Threads and Agents lists @nwparker #84181
+- 防止closed agent tabsreopening @nwparker #82537
+- Recover file rewind in workspaces with gigabytes of untracked files @arturict #81438
+- Skip collapsed listings when hiding node_modules @nwparker #80041
+- Keep case blocks, arrays and next-line function braces valid when joining lines @steventsvik #83844
+- List models on current releases @nwparker #80531
+- Keep unfinished agent statuses past the 500-row cap @brennanb2025 #83121
+- Compare store objects by key list in shallow equality @nwparker #83930
+- Ask for short status reply in connection heartbeat @nwparker #83950
+- Let Gmail and Drive downloads save files up to 25 MB @Pr1p #81978
+- Find pull requests past page one @nwparker #83880
+- Fetch the runtime checksum before large download @nwparker #83839
+- Find file names inside paths and phrases at the end of a sentence @RickyYii #81601
+- Recover Add Project 当其 entry fails to evaluate @nwparker #83928
+- Show a member's self-started reply in room @impinethanku #80216
+- 避免a slow macOS helper publishremoving another instance's lock @nwparker #83762
+- Drop the false port scan error in Orca Web @Arnobrizwan #83746
+- Stop showing "Resets in 0m" before a limit resets @Advaita-G #83756
+- Remove the temporary copy when a shell history merge fails @nwparker #83765
+- Don't scan the whole home folder @nwparker #83753
+- Skip the full listing when refreshing a filename search in large folder @nwparker #83668
+- Keep link addresses when href follows a quote or slash without a space @xiaoyuCR7 #83682
+- Translate the period labels on share usage card @og-response #83582
+- Keep downloaded JIT helpers @nwparker #83638
+- Let Orca Web upload a project icon @Arnobrizwan #83556
+- Remember collapsed session groups across relaunches @gentslava #48773
+- Show Persian and Arabic session history right to left @nwparker #83599
+- Keep the setup card dismissed across a recipe's VM workspaces @2SinceJuly #52179
+- Keep and save filled-in PDF forms over plain HTTP @Arnobrizwan #83459
+- Move an open page to every new server version @Arnobrizwan #83365
+- Hide the dead close button, clear a stale error and announce new terminals @AmethystLiang #83477
+- List and stop Windows dev servers started with relative command @naitik2608 #79942
+- Resolve taskFolderRoot as journal cwd for task-folder workspaces @yairperfect #79208
+- Focus the opened file so Cmd/Ctrl+F works at 一次 @nwparker #83306
+- Match names that hold a Turkish İ @RickyYii #62938
+- Skip pane hooks for CodeBuddy background sessions @innocarpe #41087
+- Tighten collapsed history controls margin to 2px @orca-remote-automation[bot] #83227
+- Exclude nested worktrees from parent file watchers @1aifanatic #26733
+- Follow the Hold Shift setting on Shift+Cmd/Ctrl link clicks @ddlw #35094
+- Replace a daemon that cannot start terminals @Muriano #33130
+- Wait for Qoder's input box @nwparker #83125
+- Find exact filename and path matches in large repos @gurpreetkaits #26278
+- Show a host's diff tabs as diffs @Arnobrizwan #83072
+- Join multi-line commands @nwparker #82989
+- Remove unpin and other duplicate success toasts @AmethystLiang #82931
+- Resolve the file ID from link itself @My13ad #77260
+- Separate text across horizontal rules in HTML mail and files @My13ad #77258
+- Refuse search and label URLs @My13ad #77264
+- Show the HTML text when plain part is empty @My13ad #77251
+- Preserve the mailbox and host in attachment download hints @My13ad #77262
+- Keep every section of a mixed message body @nwparker #82937
+- Mark a finished Freebuff turn as done in every session type @Ayinaki #49823
+- Reject writes based on stale event versions @Afloat16 #55530
+- 防止two saves to same new nameoverwriting each other @nwparker #82934
+- Keep unsaved texts over Disconnect and re-pairing @nwparker #82770
+- Start a fresh OMP session when saved arguments use other flags @Pr1p #82916
+- Export LC_ALL=C in subshell for POSIX kill -0 probes @dancvv #79225
+- Keep revoked Skills links out of stale refreshes @AmethystLiang #51988
+- Skip tab copies for unchanged workspaces @nwparker #82911
+- Keep the filename bonus when a parent folder matches a dashed query @kitkwok12 #79193
+- Keep popover tabs stationary and use broom icon for Cleanup @orca-remote-automation[bot] #82899
+- Bind Cmd shortcuts to ö, ä, ü and other accented letters @discostur #79070
+- Show Grok weekly 0% after reset despite monthly spend @Pr1p #79211
+- Keep streamed replies together across empty thoughts @YichengQiao #79196
+- Keep orcad restore hints when store read fails @Pr1p #50109
+- Allow selecting text on Agent Dashboard cards @nwparker #82844
+- Keep tall Mermaid diagrams whole in PDF exports @nwparker #82812
+- Show the right agent status in terminals that load late @brennanb2025 #81296
+- 防止imported foldersshowing as forks of themselves @Jackzigen #74166
+- List equally close title matches newest first @nwparker #82763
+- Report missing python3 as an unsupported capability 在 Linux 上 @Jackzigen #82642
+- Remove U+FEFF 而不是 turning it into a space @yohangwak #82626
+- Release chats held by exiting or zombie provider processes @yhdhaidong #69159
+- Keep a recipe VM while other workspaces remain on it @nwparker #79098
+- Offer DSH Desktop providers in DeepSeek Harness chats @scmmm #61906
+- Translate the "Destination already exists" clone message @AlexCroft #81423
+- Send the next undo to file just deleted, moved or renamed @RickyYii #82162
+- Treat failure-only warm prompt suggestions as failed turns @sadkf #82563
+- Keep paired view reports under 宿主 inbound cap @bbingz #80247
+- 防止printed website linksforcing repeated port scans @nwparker #82535
+- Keep words apart across a NEL line break @yohangwak #82418
+- Tell paired clients which tabs 宿主 closed @nwparker #82223
+- Move file saves, uploads @brennanb2025 #81439
+- Stop the speech process before Orca quits or relaunches @nwparker #82393
+- Avoid a stale Reload prompt during renderer exit recovery @nwparker #82332
+- Raise structured question answer limit to match prompt cards @jackgogo360 #82322
+- Exit direct hook scripts and native helper at 一次 outside Orca @brennanb2025 #75550
+- Scroll keyboard-highlighted reviewer into view @tokensflow #81973
+- Keep the Trae icon for traecli status reports @macroguo-ghy #82231
+The full changelog below has the rest of the test, CI, build, refactor, internal docs, telemetry and plumbing updates.
+
+[Full changelog · v1.4.323 to v1.4.324](https://github.com/stablyai/orca/compare/v1.4.323...v1.4.324)
 
 ## v1.4.323 Pinned bots, clearer “Needs You” badges, Claude … {#v1-4-323}
 
