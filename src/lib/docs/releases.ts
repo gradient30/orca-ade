@@ -11,6 +11,17 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.325",
+    "date": "2026-12-28",
+    "dateLabel": "2026年12月28日",
+    "title": "Start a chat anywhere, a cleaner sidebar, and mo…",
+    "highlights": [
+      "详见下方完整中文日志。"
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.325",
+    "href": "/docs/changelog#v1-4-325"
+  },
+  {
     "tag": "v1.4.324",
     "date": "2026-12-27",
     "dateLabel": "2026年12月27日",
@@ -59,19 +70,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.321",
     "href": "/docs/changelog#v1-4-321"
-  },
-  {
-    "tag": "v1.4.320",
-    "date": "2026-12-23",
-    "dateLabel": "2026年12月23日",
-    "title": "Customizable sidebar sections, draggable termina…",
-    "highlights": [
-      "Choose which sections your left sidebar shows, and drag terminal panes between tabs without losing your session.",
-      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal.",
-      "> 🪟 **Windows ARM64** stays on version 1.4.317 in this release."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.320",
-    "href": "/docs/changelog#v1-4-320"
   }
 ];
 

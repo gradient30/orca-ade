@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-28",
   "officialRef": "main",
-  "docsTreeSha": "6748f5b6862a4839910144820d4813f8add1ebf6",
+  "docsTreeSha": "0638fd4f0937267c74ffdec7f70bd65d6bb578ec",
   "docs": [
     {
       "slug": "activity",
@@ -99,7 +99,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/supported.mdx",
       "size": 20056,
-      "lastSeenSha": "3e07bdc2e5888a1e8965a14fc4efa2a8b2b37476",
+      "lastSeenSha": "912b315de7fbbd8af06b07798566ec47380b7252",
       "translatedAtSha": "2e68990f84e43bbebba5bd9c19ec43e7a09867d2"
     },
     {
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 9201,
-      "lastSeenSha": "5f4fa86b84695923ea05e14c4ea5c711b29aab62",
+      "size": 9199,
+      "lastSeenSha": "f3cededc8000dd897525021dfad1d1f5d6c12f0f",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -135,7 +135,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/overview.mdx",
       "size": 10745,
-      "lastSeenSha": "56c650dd8f688caa6132850e98037996e375c0de",
+      "lastSeenSha": "b696e6491f4158b3714366da1969dd63670aaab2",
       "translatedAtSha": "5edb40f296299ba354e8cbf8dff65d24be786a6e"
     },
     {
@@ -143,8 +143,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/profiles.mdx",
-      "size": 5919,
-      "lastSeenSha": "09c666e4b4020d906a5306eee3176c307d8a4250",
+      "size": 5928,
+      "lastSeenSha": "f4492b1d86a451e027d99de4ec415d5a572e72ba",
       "translatedAtSha": "ad1e7570b2e0c78b55eefc4184387a77b0771973"
     },
     {
@@ -233,8 +233,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/monaco.mdx",
-      "size": 6207,
-      "lastSeenSha": "a15be5409c172fffcab93f44db033286d8b0fb7a",
+      "size": 6231,
+      "lastSeenSha": "aefd0a4cd4b35df1787988172828b23e02497891",
       "translatedAtSha": "74b123165e4bafc84c023fc924a4ec449f564021"
     },
     {
@@ -261,7 +261,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/github-errors.mdx",
       "size": 10933,
-      "lastSeenSha": "0686c7a971ed704d6e2a71ba5fa481da1c414b34",
+      "lastSeenSha": "5a573b1abc89f95603f4bbf50f36945c843f6672",
       "translatedAtSha": "90a6990ecec5c6a3c8b30b24c9d2f9ba62d0466a"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 26845,
-      "lastSeenSha": "dec3e94495539cddd6dbe2473dc310670884fa58",
+      "size": 26996,
+      "lastSeenSha": "bbc956d40622b87aeaa7d94a747d74b25a0c2e77",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -297,7 +297,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/agents-sessions.mdx",
       "size": 5989,
-      "lastSeenSha": "b0eb7d3ab43d39f5359cac36dc9b9231734b4632",
+      "lastSeenSha": "d72f231bbd4f5335dfd572e39fedfcc9c025cce7",
       "translatedAtSha": "afa049bccb159337e18d08cd216e3730fcbe72ea"
     },
     {
@@ -341,8 +341,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/worktrees.mdx",
-      "size": 20093,
-      "lastSeenSha": "97f1e7fa25f19aba2fcaef81e9370a9bd90bf255",
+      "size": 20108,
+      "lastSeenSha": "2c5590d400848add6317c46b43fc438249bbccd7",
       "translatedAtSha": "039ace59984400b05c45654ca07413c7c85dc66e"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 29802,
-      "lastSeenSha": "a2ebba1363f73ba368aad635b10a679042e2cc94",
+      "size": 33236,
+      "lastSeenSha": "14edae2210152aff06b9be6ecf460ade4aba095e",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 49415,
-      "lastSeenSha": "232e8b9ea2ad4441e1e5520726cb2f5106cc41ae",
+      "size": 49682,
+      "lastSeenSha": "1eb99d1812cd7de59a9f8a34458a1e5d231426f7",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 17544,
-      "lastSeenSha": "263d2fd807cc6fa68fce4f81f9a04b6d98aa3e9b",
+      "size": 17793,
+      "lastSeenSha": "2bff7bd584f7a5646a9ae91688636c3a5e598873",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -503,8 +503,8 @@
       "section": "terminal",
       "kind": "official",
       "officialPath": "docs/site/content/docs/terminal.mdx",
-      "size": 20523,
-      "lastSeenSha": "6e0297fc61112b5db0a9651bc8d1a56c68e28029",
+      "size": 20561,
+      "lastSeenSha": "24d7a8deb324a7f3cfa56bbb76542721509a3ec9",
       "translatedAtSha": "f76e7a172dc1971830ba7ca704fb4146b50ea130"
     },
     {
@@ -513,7 +513,7 @@
       "kind": "official",
       "officialPath": "docs/site/content/docs/troubleshooting.mdx",
       "size": 7833,
-      "lastSeenSha": "4d23502c9f0a2e8485799c88963b8e7754df3eb8",
+      "lastSeenSha": "fd21835efa4a4dd204b9ac113da42d29a763af1c",
       "translatedAtSha": "18e4c2a4d9843e42da7830a45c17e8f95dd70af2"
     },
     {
@@ -681,6 +681,13 @@
   ],
   "releases": [
     {
+      "tag": "v1.4.325",
+      "publishedAt": "2026-12-28",
+      "lastSeenBodySha": "5a031c6274b1",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
+    {
       "tag": "v1.4.324",
       "publishedAt": "2026-12-27",
       "lastSeenBodySha": "7326fb41f153",
@@ -748,7 +755,7 @@
       "publishedAt": "2026-12-19",
       "lastSeenBodySha": "4f468095c03a",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.314",
