@@ -1,15 +1,15 @@
 {
-  "capturedAt": "2026-12-27",
+  "capturedAt": "2026-12-28",
   "officialRef": "main",
-  "docsTreeSha": "3311b4c9e875995e1713eb5436f720934fbc799e",
+  "docsTreeSha": "6748f5b6862a4839910144820d4813f8add1ebf6",
   "docs": [
     {
       "slug": "activity",
       "section": "notify",
       "kind": "official",
       "officialPath": "docs/site/content/docs/activity.mdx",
-      "size": 3646,
-      "lastSeenSha": "3ea4785db56d3a7d7b03cb5e9a635c78e8788f9c",
+      "size": 3708,
+      "lastSeenSha": "21cf2128c797ecff7037c6a740584e114083aa04",
       "translatedAtSha": "8a622c06ef8af321717514007a7e3bd0346beb27"
     },
     {
@@ -26,8 +26,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/codex-hot-swap.mdx",
-      "size": 5211,
-      "lastSeenSha": "1c550f1533f3ce7f15d66efe2b64f3c087f25ed6",
+      "size": 5276,
+      "lastSeenSha": "4b7d46fc54fee7f66c6d4d764fc49d58154e34d8",
       "translatedAtSha": "bc66a56940961eb81774698852c0a1d48a2dfd1b"
     },
     {
@@ -71,8 +71,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/hooks-memory.mdx",
-      "size": 2594,
-      "lastSeenSha": "5db2525aec8b708e5369a8b3018b8535a755e681",
+      "size": 2607,
+      "lastSeenSha": "c833b377f96235fd60f734c766babf0355c7b485",
       "translatedAtSha": "303d56343da03627a44461eadff571b568b067c5"
     },
     {
@@ -80,8 +80,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/native-chat.mdx",
-      "size": 33513,
-      "lastSeenSha": "9a5b53f0077a5f96232c506e7c2c43b0f3838d8e",
+      "size": 33538,
+      "lastSeenSha": "f4178c26fdd1cf41e38948c668d25aa1d24f9271",
       "translatedAtSha": "e283e839177eb6e1d277fa00789983a72482ee13"
     },
     {
@@ -89,8 +89,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/session-history.mdx",
-      "size": 7335,
-      "lastSeenSha": "f2673553d8e3d76c7cebb9237ae95c787b861b66",
+      "size": 7334,
+      "lastSeenSha": "af921715caf19bc0ae79136daf0bbed435a4ef92",
       "translatedAtSha": "2218cce349b691f75adb7c29f6381d6284c153d4"
     },
     {
@@ -134,8 +134,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/overview.mdx",
-      "size": 10672,
-      "lastSeenSha": "160da3bba9bad950870858d5bc23824807c3a5f4",
+      "size": 10745,
+      "lastSeenSha": "56c650dd8f688caa6132850e98037996e375c0de",
       "translatedAtSha": "5edb40f296299ba354e8cbf8dff65d24be786a6e"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 19540,
-      "lastSeenSha": "f979a53aa5bd0e981a1295b8727b7c537dc2b5a3",
+      "size": 19633,
+      "lastSeenSha": "a0ae341bd0dfca1ceb523993522191cf78fc3d0a",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -179,8 +179,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/overview.mdx",
-      "size": 5989,
-      "lastSeenSha": "cba4b4ec3248508c66ab8ba876dce2fa0a95dfca",
+      "size": 5993,
+      "lastSeenSha": "c8074c8ffef293ec6bffe892e57f93f510f947bb",
       "translatedAtSha": "55a1f6640e60a0570d545b439bbb40b56fedec85"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 45981,
-      "lastSeenSha": "ff61bff618ed5851e628b0029f64b00469fcb9df",
+      "size": 45982,
+      "lastSeenSha": "78fd8ab1b303914389ba7417e48733cfa6a79b62",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -197,8 +197,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/skills.mdx",
-      "size": 12909,
-      "lastSeenSha": "00df6218a4fa2336458a39b83b417d2359d5289c",
+      "size": 12974,
+      "lastSeenSha": "2ac0f618b5671a1c0261e8356bc8d6004c41e5ef",
       "translatedAtSha": "30e07bf2fa35872d474b930fd277779a62f2e75f"
     },
     {
@@ -224,8 +224,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/markdown.mdx",
-      "size": 5297,
-      "lastSeenSha": "98bddb1feceb8e8212d2f58a645ebbb8365a16bd",
+      "size": 5379,
+      "lastSeenSha": "5809224546b758939f7c6795a790a49933d5826a",
       "translatedAtSha": "32869df4e0793c1a6ccd1cc727c9240e719c7cfd"
     },
     {
@@ -233,8 +233,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/monaco.mdx",
-      "size": 6184,
-      "lastSeenSha": "7b6e2e81201a8f2bb65b2953e1ce243716e6d9f6",
+      "size": 6207,
+      "lastSeenSha": "a15be5409c172fffcab93f44db033286d8b0fb7a",
       "translatedAtSha": "74b123165e4bafc84c023fc924a4ec449f564021"
     },
     {
@@ -278,8 +278,8 @@
       "section": "start",
       "kind": "official",
       "officialPath": "docs/site/content/docs/install.mdx",
-      "size": 11682,
-      "lastSeenSha": "2c15abf86b6ef3dbb8fbfca11eccb7f749208115",
+      "size": 11686,
+      "lastSeenSha": "872ca3813bb4e70b8272e23dfa10a553397a6b34",
       "translatedAtSha": "71e60e3a610e51d03b23a2a7c1f0e62370faf27b"
     },
     {
@@ -305,8 +305,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/orca-yaml.mdx",
-      "size": 19873,
-      "lastSeenSha": "04707fef7ef3d56625a9f14dcc2a603a5649b953",
+      "size": 19961,
+      "lastSeenSha": "2607cca5c6e54773b1bd15b6e00ed159526f9f58",
       "translatedAtSha": "0cc790121b2f113388c3ceca75967a0899cf784e"
     },
     {
@@ -341,8 +341,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/worktrees.mdx",
-      "size": 20077,
-      "lastSeenSha": "65bee1f99635d2219d1713d11a0c619715727cfa",
+      "size": 20093,
+      "lastSeenSha": "97f1e7fa25f19aba2fcaef81e9370a9bd90bf255",
       "translatedAtSha": "039ace59984400b05c45654ca07413c7c85dc66e"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 28711,
-      "lastSeenSha": "a75cd809dc79cbb49687b3877ad8089fe9f45ab3",
+      "size": 29802,
+      "lastSeenSha": "a2ebba1363f73ba368aad635b10a679042e2cc94",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -440,8 +440,8 @@
       "section": "review",
       "kind": "official",
       "officialPath": "docs/site/content/docs/review/diff-viewer.mdx",
-      "size": 2728,
-      "lastSeenSha": "3a3d8f34a750a1cd6d8d8a5ed54de3e024869717",
+      "size": 2754,
+      "lastSeenSha": "4ca115bfdb1289e134afb071247da8c25a67b78c",
       "translatedAtSha": "75925f078c6219ae05b3bb5da3bf385df84df2e7"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 49411,
-      "lastSeenSha": "e9a4c71a8e1356c067a19aa92ef8c08e4bdb3fa1",
+      "size": 49415,
+      "lastSeenSha": "232e8b9ea2ad4441e1e5520726cb2f5106cc41ae",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -485,8 +485,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/ssh.mdx",
-      "size": 23514,
-      "lastSeenSha": "fff3528dc8ea67cc7a56f934f777d3d156dc19b6",
+      "size": 23524,
+      "lastSeenSha": "50a448661aecf782a2ae32bf8683e118342e6133",
       "translatedAtSha": "1d2fbbca59700146f2f6e61acdac6b11f7a6353a"
     },
     {
@@ -512,8 +512,8 @@
       "section": "trouble",
       "kind": "official",
       "officialPath": "docs/site/content/docs/troubleshooting.mdx",
-      "size": 7749,
-      "lastSeenSha": "3af80790b4075f1066580fdd7f02b3546d6859e4",
+      "size": 7833,
+      "lastSeenSha": "4d23502c9f0a2e8485799c88963b8e7754df3eb8",
       "translatedAtSha": "18e4c2a4d9843e42da7830a45c17e8f95dd70af2"
     },
     {
@@ -557,8 +557,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/mcp-servers.mdx",
-      "size": 5301,
-      "lastSeenSha": "82febdea6174b8c44d52d907df53d16f77cf55f4",
+      "size": 5294,
+      "lastSeenSha": "04daa88a6cbd671cf284dceedfe17b35e0699c45",
       "translatedAtSha": null
     },
     {
@@ -575,8 +575,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
-      "size": 6727,
-      "lastSeenSha": "d408fd05aa2806f4e470677801c02537ee65a8fa",
+      "size": 6792,
+      "lastSeenSha": "226dd7076b256fe3238fa99bbec9d5f88d8881dc",
       "translatedAtSha": null
     },
     {
@@ -593,8 +593,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/wsl-hosts.mdx",
-      "size": 4221,
-      "lastSeenSha": "bcb9f533afccd3b49d758981d7347b932ee492c6",
+      "size": 4459,
+      "lastSeenSha": "954228a21b1a703c3a544ef9f803aab5ac4bd6f5",
       "translatedAtSha": null
     },
     {
@@ -620,8 +620,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/bots/index.mdx",
-      "size": 12998,
-      "lastSeenSha": "07b2c98b8c6e4c5869b2fdc828de2a7048fd494d",
+      "size": 13463,
+      "lastSeenSha": "6b3e865e1f3c6f39ea694af6d2442b7d64747213",
       "translatedAtSha": null
     },
     {
@@ -647,8 +647,8 @@
       "section": "other",
       "kind": "official",
       "officialPath": "docs/site/content/docs/migrate-from-conductor.mdx",
-      "size": 14080,
-      "lastSeenSha": "b3cf1cb6d0fd68d15a6c2adecd72368260ca1a5c",
+      "size": 14106,
+      "lastSeenSha": "5ebf5a163146018e5e9eeb7882ad9e06707bf5f8",
       "translatedAtSha": null
     },
     {
