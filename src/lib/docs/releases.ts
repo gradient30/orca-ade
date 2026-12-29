@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.327",
+    "date": "2026-12-29",
+    "dateLabel": "2026年12月29日",
+    "title": "New thread launcher, experimental Threads V2",
+    "highlights": [
+      "Chat with any agent or bot in one click, no project needed, then keep track of it in Threads V2, where you can snooze agents or mark them as done.",
+      "> 💡 **Tip — Let your bot keep watch:** Ask your bot in plain words, like “remind me tomorrow at 9 AM”, “check this every morning”, or “tell me when someone posts in this Slack channel” (with Slack connected). It sets up the Orca automation for you.",
+      "> 💡 **Tip — Reopen a closed chat or tab:** Press **⌘⇧T** (**Cmd+Shift+T**) on Mac or **Ctrl+Shift+T** 在 Windows 上 与 Linux to bring back the most recently closed chat or tab in its workspace."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.327",
+    "href": "/docs/changelog#v1-4-327"
+  },
+  {
     "tag": "v1.4.326",
     "date": "2026-12-28",
     "dateLabel": "2026年12月28日",
@@ -57,19 +70,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.322",
     "href": "/docs/changelog#v1-4-322"
-  },
-  {
-    "tag": "v1.4.321",
-    "date": "2026-12-23",
-    "dateLabel": "2026年12月23日",
-    "title": "Customizable sidebar sections, draggable termina…",
-    "highlights": [
-      "This patch includes everything from [v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320), including the option to show or hide sidebar sections and drag terminal panes between tabs without losing your session.",
-      "> 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal.",
-      "> 🪟 **Windows ARM64** stays on version 1.4.317 in this release."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.321",
-    "href": "/docs/changelog#v1-4-321"
   }
 ];
 
