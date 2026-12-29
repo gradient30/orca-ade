@@ -1,7 +1,7 @@
 {
   "capturedAt": "2026-12-29",
   "officialRef": "main",
-  "docsTreeSha": "42976414ec9c9221397dcb99489fb6e18cd6f449",
+  "docsTreeSha": "b14bb57c9eafd401d59cb9e7280a5f397a40e739",
   "docs": [
     {
       "slug": "activity",
@@ -53,8 +53,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/glm-agent.mdx",
-      "size": 4228,
-      "lastSeenSha": "cbec55358aee3090865e4ee135ce84d05b96b6f4",
+      "size": 4336,
+      "lastSeenSha": "c0bfb05daf45ffdd057157b54ac68ee9b28700de",
       "translatedAtSha": "8feed727d81ce53b8a17dc6c882406dc111f3f23"
     },
     {
@@ -107,8 +107,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/usage-tracking.mdx",
-      "size": 9199,
-      "lastSeenSha": "f3cededc8000dd897525021dfad1d1f5d6c12f0f",
+      "size": 9236,
+      "lastSeenSha": "a7bf6ed6238334f0cb58bc8881e598f43f9b9cbb",
       "translatedAtSha": "6c1893bfd0ed7360db8910c3ebbe31215afa7633"
     },
     {
@@ -341,8 +341,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/worktrees.mdx",
-      "size": 20108,
-      "lastSeenSha": "3e757858c87da6fde3e0b363842f4efa8d7c1d78",
+      "size": 20123,
+      "lastSeenSha": "db504dbf44609027907551e1e8af786e453522d7",
       "translatedAtSha": "039ace59984400b05c45654ca07413c7c85dc66e"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 49609,
-      "lastSeenSha": "335598cfa37d99bd6427759f6a21376f937c94c5",
+      "size": 49636,
+      "lastSeenSha": "fba737e0159ac296498e31e480205a04426ac461",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 17793,
-      "lastSeenSha": "2bff7bd584f7a5646a9ae91688636c3a5e598873",
+      "size": 18084,
+      "lastSeenSha": "df2638519477a2cfc0109ac5350207834fd750c8",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
