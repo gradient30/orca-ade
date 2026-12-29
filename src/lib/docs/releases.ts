@@ -11,15 +11,15 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
-    "tag": "v1.4.325",
+    "tag": "v1.4.326",
     "date": "2026-12-28",
     "dateLabel": "2026年12月28日",
     "title": "Start a chat anywhere, a cleaner sidebar, and mo…",
     "highlights": [
       "详见下方完整中文日志。"
     ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.325",
-    "href": "/docs/changelog#v1-4-325"
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.326",
+    "href": "/docs/changelog#v1-4-326"
   },
   {
     "tag": "v1.4.324",
