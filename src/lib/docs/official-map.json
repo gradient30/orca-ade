@@ -1,7 +1,7 @@
 {
-  "capturedAt": "2026-12-29",
+  "capturedAt": "2026-12-30",
   "officialRef": "main",
-  "docsTreeSha": "0225f2ec4f6bb75cc459ccdb4adbcfbaa9c4ac98",
+  "docsTreeSha": "b65e8a7f234d2ae3be813623f27588d7a1245d43",
   "docs": [
     {
       "slug": "activity",
@@ -89,8 +89,8 @@
       "section": "agents",
       "kind": "official",
       "officialPath": "docs/site/content/docs/agents/session-history.mdx",
-      "size": 7334,
-      "lastSeenSha": "af921715caf19bc0ae79136daf0bbed435a4ef92",
+      "size": 7665,
+      "lastSeenSha": "8fd5428e5a8d6d6c28d70e391d87250e6618fd81",
       "translatedAtSha": "2218cce349b691f75adb7c29f6381d6284c153d4"
     },
     {
@@ -170,8 +170,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/orchestration.mdx",
-      "size": 19633,
-      "lastSeenSha": "a0ae341bd0dfca1ceb523993522191cf78fc3d0a",
+      "size": 19549,
+      "lastSeenSha": "56a86228d7e9585a5cc56e93c03dfb5a9d9ea5ab",
       "translatedAtSha": "55fafaea758270574dbff167ea3334c46eae0267"
     },
     {
@@ -332,8 +332,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/tabs-panes-splits.mdx",
-      "size": 4390,
-      "lastSeenSha": "e693b67fe9d3679587cf66f476f47bfd9d64a25b",
+      "size": 4852,
+      "lastSeenSha": "2e7152040de47f28abf324e50ac1cc8f623248cb",
       "translatedAtSha": "b7cb69a531e9debbc5419b90156d7b4fe346d6f0"
     },
     {
@@ -404,8 +404,8 @@
       "section": "remote",
       "kind": "official",
       "officialPath": "docs/site/content/docs/remote-servers.mdx",
-      "size": 33236,
-      "lastSeenSha": "14edae2210152aff06b9be6ecf460ade4aba095e",
+      "size": 34382,
+      "lastSeenSha": "707aba79b401658df58d0d485a03e7ca8cd30c7a",
       "translatedAtSha": "0b85c58e10a6d83fba585333d4841347ad5480dd"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 49733,
-      "lastSeenSha": "0f5a57582fc9810ed4598aba9ebe451efbe70044",
+      "size": 49975,
+      "lastSeenSha": "3f1e7df21b929ff4a6869ba6c103770f0836aa4f",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -494,8 +494,8 @@
       "section": "privacy",
       "kind": "official",
       "officialPath": "docs/site/content/docs/telemetry.mdx",
-      "size": 18084,
-      "lastSeenSha": "df2638519477a2cfc0109ac5350207834fd750c8",
+      "size": 18061,
+      "lastSeenSha": "4bed82302afe8fafa15c58db37f5a5d34c63a349",
       "translatedAtSha": "c7c503c99019bb12e521f5e26cea68986e966d94"
     },
     {
@@ -503,8 +503,8 @@
       "section": "terminal",
       "kind": "official",
       "officialPath": "docs/site/content/docs/terminal.mdx",
-      "size": 20686,
-      "lastSeenSha": "b593d37a4fbdbd97d9266cc9bbfdb3a5359763b8",
+      "size": 20711,
+      "lastSeenSha": "c5aea28ae1c819459cd1ae60e4b273ca1fe15383",
       "translatedAtSha": "f76e7a172dc1971830ba7ca704fb4146b50ea130"
     },
     {
@@ -741,14 +741,14 @@
       "publishedAt": "2026-12-22",
       "lastSeenBodySha": "986d3bb8429a",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.317",
       "publishedAt": "2026-12-21",
       "lastSeenBodySha": "4046fd1ebe72",
       "translatedAtBodySha": null,
-      "yanked": false
+      "yanked": true
     },
     {
       "tag": "v1.4.316",
