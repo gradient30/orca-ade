@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.328",
+    "date": "2026-12-30",
+    "dateLabel": "2026年12月30日",
+    "title": "Custom agents, Workspaces tab 在移动端",
+    "highlights": [
+      "Install custom ACP and CLI agents in **Settings → Agents**, and open **Workspaces** straight from its own tab 在移动端 **Home**.",
+      "> 💡 **Tip: Orchestrate parallel agents & cross-model reviews.** Ask your agent to fan out subtasks to Orca workers in isolated child worktrees, using models like Claude, Codex, or Antigravity for independent reviews, and report results back automatically.",
+      "**Custom ACP and CLI agents.** Install agents from the Official ACP Registry or add custom ACP and CLI agents in **Settings → Agents** for chat, terminals, bots, and history. Custom ACP agents show subagents."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328",
+    "href": "/docs/changelog#v1-4-328"
+  },
+  {
     "tag": "v1.4.327",
     "date": "2026-12-29",
     "dateLabel": "2026年12月29日",
@@ -59,17 +72,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.323",
     "href": "/docs/changelog#v1-4-323"
-  },
-  {
-    "tag": "v1.4.322",
-    "date": "2026-12-24",
-    "dateLabel": "2026年12月24日",
-    "title": "Cross-window dragging, reopen closed chats and M…",
-    "highlights": [
-      "详见下方完整中文日志。"
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.322",
-    "href": "/docs/changelog#v1-4-322"
   }
 ];
 
