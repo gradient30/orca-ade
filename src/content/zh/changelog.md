@@ -120,6 +120,8 @@
 
 2026年12月31日 发布 · [官方原文](https://github.com/stablyai/orca/releases/tag/v1.4.329)
 
+🎆 **Happy New Year!**
+
 ### Edit diffs 在聊天中, a new look 在移动端, Linux servers that update themselves {#v1-4-329-edit-diffs-a-new-look-linux-servers-that-update-themselves}
 
 See exactly what Agent wants to change before you say yes, pick up a phone app that looks and moves like iOS 27, and let supervised Linux x64 servers keep themselves up to date 一次 nothing is running on them.

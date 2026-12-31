@@ -16,9 +16,7 @@ export const RELEASES: ReleaseNote[] = [
     "dateLabel": "2026年12月31日",
     "title": "Edit diffs 在聊天中, a new look 在移动端, Linux servers …",
     "highlights": [
-      "See exactly what Agent wants to change before you say yes, pick up a phone app that looks and moves like iOS 27, and let supervised Linux x64 servers keep themselves up to date 一次 nothing is running on them.",
-      "> 💡 **Tip: Give a bot a clean slate from your chat app.** Send `!new` in a direct message, outside any thread or topic, to start fresh; the bot keeps its memory. With Claude, Codex, and most other agents, `!compact` sums up a long chat so you can keep going. Claude also lets you steer the summary: `!compact keep the login part`.",
-      "**Bots do more in Telegram and Feishu / Lark.** Telegram bots can send files on their own, such as from a morning automation, and name private topics after your 第一条消息. Feishu / Lark bots can pin messages and notify the whole group."
+      "详见下方完整中文日志。"
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
     "href": "/docs/changelog#v1-4-329"
