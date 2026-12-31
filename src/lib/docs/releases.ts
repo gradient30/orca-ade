@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.329",
+    "date": "2026-12-31",
+    "dateLabel": "2026年12月31日",
+    "title": "Edit diffs 在聊天中, a new look 在移动端, Linux servers …",
+    "highlights": [
+      "See exactly what Agent wants to change before you say yes, pick up a phone app that looks and moves like iOS 27, and let supervised Linux x64 servers keep themselves up to date 一次 nothing is running on them.",
+      "> 💡 **Tip: Give a bot a clean slate from your chat app.** Send `!new` in a direct message, outside any thread or topic, to start fresh; the bot keeps its memory. With Claude, Codex, and most other agents, `!compact` sums up a long chat so you can keep going. Claude also lets you steer the summary: `!compact keep the login part`.",
+      "**Bots do more in Telegram and Feishu / Lark.** Telegram bots can send files on their own, such as from a morning automation, and name private topics after your 第一条消息. Feishu / Lark bots can pin messages and notify the whole group."
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
+    "href": "/docs/changelog#v1-4-329"
+  },
+  {
     "tag": "v1.4.328",
     "date": "2026-12-30",
     "dateLabel": "2026年12月30日",
@@ -59,19 +72,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.324",
     "href": "/docs/changelog#v1-4-324"
-  },
-  {
-    "tag": "v1.4.323",
-    "date": "2026-12-25",
-    "dateLabel": "2026年12月25日",
-    "title": "Pinned bots, clearer “Needs You” badges, Claude …",
-    "highlights": [
-      "Pin your favorite bots, see which ones need you and track Claude subagents in ultramode. Codex chats with large images scroll more smoothly, and remote terminals open faster 当 server is busy.",
-      "> 💡 **Tip** — Press **⌘⇧T** on Mac or **Ctrl+Shift+T** 在 Windows 上 与 Linux to reopen a closed chat.",
-      "> **Missing Claude Opus 5.6?** Run `claude update` in a terminal."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.323",
-    "href": "/docs/changelog#v1-4-323"
   }
 ];
 
