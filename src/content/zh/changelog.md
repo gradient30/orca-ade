@@ -122,6 +122,8 @@
 
 🎆 **Happy New Year!**
 
+Thank you to everyone in our community for supporting Orca in 2026. Every piece of feedback, every share, and every moment you spent with us kept us going. We wish you all a wonderful 2027!
+
 ### Edit diffs 在聊天中, a new look 在移动端, Linux servers that update themselves {#v1-4-329-edit-diffs-a-new-look-linux-servers-that-update-themselves}
 
 See exactly what Agent wants to change before you say yes, pick up a phone app that looks and moves like iOS 27, and let supervised Linux x64 servers keep themselves up to date 一次 nothing is running on them.
@@ -161,1419 +163,348 @@ See exactly what Agent wants to change before you say yes, pick up a phone app t
 
 Live Claude command output, edit diffs, custom ACP models, account usage and switching, voice dictation, and Claude, Codex, Antigravity, OpenCode, and Grok updates.
 
-- Show a new list item as a bullet before typing #98241
-- Clear the pending approval retry after a successful read #98271
-- Open an answered question to a paired computer's agent #97971
-- Hide decorated NO_PREDICTION replies from prompt suggestions #98153
-- Read outline sources from root rows on upgraded journals #98196
-- Keep the pane working when a plan review closes while subagents run #98131
-- Find host agy in ~/.gemini/bin during usage refresh #98169
-- Ignore failed and cancelled subagent turns in the pane status #98144
-- Keep old commands and failures folded while a long chat opens #97907
-- Fill a short page while a slow chat loads its latest messages #97901
-- Show when an 自动化运行's text is copied #97760
-- Keep "Needs input" when an OpenCode 2 reply text ends #98095
-- Send desktop dictation directly to the GPU recognizer with CPU recovery #97429
-- Try a newly picked model when a chat is at its usage limit #94748
-- Keep a newer queued edit on hold when a save is retried #98046
-- Settle a stopped /compact as cancelled 而不是 failed #98080
-- Match folded and composed text in model search #98041
-- Let Undo take back 听写文字 in text fields #97881
-- Mark a failed Codex shell_command as failed #97892
-- Show the diff of an apply_patch sent as a bare patch string #97876
-- Stop naming Claude sessions after teammate status JSON #97844
-- Hand a computer to another account only after its key is proven #98073
-- Keep a renamed terminal's agent icon right after status updates #97933
-- Check the Claude version off the main thread 在 Windows 上 #98015
-- Pause reading 而不失败 when a resume loads many subagents #97986
-- Keep a live turn's command line steady #97860
-- Keep scanning when a rollout is deleted or archived mid-scan #97898
-- Open a cut imported command output at its start #97842
-- Remove Orca's old hooks when hooks.json has a null entry #97835
-- Retry an automatic Continue 一次 当它 never reached Agent #94698
-- Keep scheduled runs open while a chat switches accounts #97162
-- Show who an answer tags 而不是 a raw chat app id #97791
-- Keep a saved reply when an outside reply reuses its message id #97894
-- Mark a pane done 一次 a sub-agent's hand-back is answered #73974
-- Forget a pane's program status when only its terminal's alias names it #97718
-- Take a chat's draft along in one write, and keep what was typed since #96484
-- Keep the reply Claude finished before a Stop hook made it go on #97701
-- Refresh managed bundle after partially successful removal #97743
-- Import conversations from a folder pasted with "Copy as path" quotes #97712
-- Clear stale sign-in failures when a 新聊天 loads models #97681
-- Use the home folder for ~/ in Agent's Environment #97731
-- 防止worker mailfilling a bot's chat after compaction #97381
-- Show answered bot handoffs and questions 默认 #81654
-- Move a chat between computers and recover after a disconnect #94296
-- Show the same install view for every agent that isn't installed #94984
-- Link a path written as path(line,col) #97669
-- Wait for open work before reporting an account switch delay #95408
-- Keep chat agents connected through desktop core restarts #90851
-- Preserve business billing in fallback usage #97609
-- Close an idle journal reader's database before its worker stops #97710
-- Show the newest turns when a session grew too large outside Chat #82694
-- Count a switched chat as started only 当其 Continue opens a turn #94672
-- Render Codex question replies as quotes #97469
-- Keep pasted links on labels with nonbreaking spaces #97311
-- 避免quiet running subagentsshowing as unavailable #97525
-- Keep idle Antigravity commands and schedules running when accounts change #94072
-- Show custom agent icons on the composer model pill #97513
-- Match Turkish-cased, typographic, Greek-final-sigma and decomposed custom Agent 名s #97546
-- Preview raster files read 在聊天中 #97460
-- Drop table pipes and checklist boxes from the rail's reply preview #97526
-- Handle German closing double quotes #97297
-- Try the next account 当 last used model is unavailable #95138
-- Keep a 用量限制ed chat resumable after a background report #96682
-- Show paths for ambiguous workspace install choices #97028
-- 防止background usage readsblocking automatic switches #96197
-- Use a Codex reset only on the account the window shows #95523
-- Respect agent status hook settings for Pi and OpenCode plugins #93904
-- Show the reported usage window length 而不是 forcing 5h #72270
-- Name Orca when testing a custom ACP agent's connection #97418
-- Read a session cookie pasted with its "Cookie:" name #97405
-- Keep the selected Find hit visible when a prompt opens #97313
-- Settle background commands whose ending was lost #96343
-- Start a custom agent whose command was pasted with "Copy as path" quotes #97312
-- Show a held agent switch when waiting agent mail leads the queue #96075
-- Show one notice, not two, when Agent can't start 重启后 #95610
-- Keep Pi and OMP terminal drafts when Agent status hooks are off #94048
-- Open the chat 当其 agent isn't installed #94923
-- Open a quoted path at the line written after its quote #97206
-- Bring back missing chat pictures 当 other computer reconnects #90330
-- Background readings of a chat stay with the turns they ask about #96590
-- Show OpenCode Go usage when an old auth.json key hides the live one #97185
-- Let Stop interrupt the goal status fallback read #96857
-- Recover the model list in an open picker when discovery is interrupted #96392
-- Keep replies in view after finding an older message #95646
-- Keep usage readings and account setup in sync across desktop modes #90180
-- Remember a /model command across chat reopen #96829
-- Save buffered replies before ending a chat on process exit #95401
-- Let a moved chat name no workspace #95456
-- Match Unicode-equivalent text across skill search fields #97138
-- Preserve pasted sign-in draft on outside click #95179
-- Refuse a handoff into a workspace whose folder is gone #96162
-- Offer Stop on background commands that were approved or reattached #95378
-- Keep an explicit agent permission that matches the all-agents default #96490
-- Let a chat without a project move into a project #94850
-- Keep the selected Claude account unless a custom agent's folder is absolute #97222
-- Start terminal agents with the effort Orca shows #95772
-- Keep Find counts stable as transcript rows scroll #97153
-- Keep custom ACP chats in workspace and project scans #97243
-- Keep the media viewer's bar below the window buttons 在 Windows 上 与 Linux #97211
-- Filter desktop cached shared agents by signed-in account #97052
-- Keep Claude's mid-turn replies and question lead-ins visible after a turn #97229
-- Read the image named by an HTML attribute #97284
-- Keep an explicit host tab selection on a headless server #97282
-- Skip idle compaction while Claude is rate limited #97259
-- Focus the composer after quoting beside a sidebar tip #97251
-- Keep decisions and supporting results when switching agents #97205
-- Choose custom ACP models and effort in bots and chat #97174
-- Identify the source of the last context reading #97148
-- Show a 已配对服务器's custom agent logos in the + menu #97142
-- Show whole-file apply_patch previews as added or deleted #97018
-- Keep a custom agent's own Claude folder when an account is selected #97026
-- Read a quoted env value of a custom agent without its quotes #97051
-- Skip TOML comment lines when rewriting relative config paths #97059
-- Keep a large Codex rename's destination in its diff #97069
-- Honor tool-free DSH generation requests #97079
-- Use the home folder for ~/ in a custom agent's settings #94901
-- Change effort with Shift+arrows only 当 message box is empty #97071
-- Keep a newer selection when a group opens late #97048
-- Recheck stale Codex quota after a refused early continue #97007
-- Keep the Native Chat lab open when a simulated agent ends #96956
-- Hide file actions for journal-only chats #96901
-- Let retiring relays exit before reserving a replacement #96924
-- Keep user images that Codex names only by a file ID #96804
-- Refresh stale model catalogs without dropping rows on a short listing #86247
-- Switch to custom ACP agents in an 打开的聊天 #96632
-- Keep a finished Codex answer visible after a worker reply #96929
-- Say why a server's Orca sign-in failed in the user's language #96703
-- Add a line in a code fence 当 empty picker lets Enter through #96785
-- Try Codex and weekly-only stops 一次 early on fresh room #96416
-- Keep Mobile Agent History scoped when workspace lookup fails #96482
-- Keep choices for older Codex async questions #96601
-- Say when a question's answer was not sent #96627
-- Keep the share link editable after a failed deep-link lookup #96629
-- Show the command in Claude Code PowerShell tool previews #96453
-- Keep same-path scripts distinct in bundle share reviews #96451
-- Let the skill details dialog scroll in small windows #96496
-- Match managed workspace skills by file identity when sharing #96493
-- Read usage 一经 the first account is saved #96528
-- Keep parent bot instructions out of OpenCode model probes #96661
-- Stop counting names selected in another source as eligible to share #96427
-- Lock release notes and block repeat submits while publishing a shared skill #96378
-- Report failed or interrupted collab agent tool call output accurately #73947
-- Keep focus on the Antigravity sign-in menu button while saving #83683
-- Open 已保存的聊天 when Muse leaves out the history items #96479
-- Don't show a mail's data that only Orca uses #95431
-- Skip pull requests gh says already exist #96433
-- Export long transcripts without blocking 宿主 #96595
-- Say when an 批准选择 was not sent #96485
-- Keep CLI sends behind messages held after failure #96537
-- Remove the CLI login box, and let a missing login sign in from its row #94494
-- Start a goal that is set after leaving Plan mode #96216
-- Reconnect before the first thread is saved #96520
-- Report the Codex CLI login as absent only when that is proven #95236
-- Seek directly to the next transcript page #96503
-- Preserve read order when a fork reserves a journal reader #96501
-- Name the Claude and Codex CLI logins in desktop account settings and menus #87617
-- Reject incomplete answers to provider forms #96488
-- Name Claude and Codex CLI logins 在移动端, 在聊天中 and at the command line #95358
-- Add the CLI's own login to Orca from its row #87696
-- Turn automatic switching off for one provider #87601
-- Follow a provider's own switching choice 在聊天中, menus and chat settings #87695
-- Give a signed-out Antigravity account the same one button #87600
-- Copy a chat and prepare its workspace on another computer #94219
-- 防止the disabled Send allselecting text #96267
-- Explain when a group member cannot run /compact #96389
-- Recognize gh repository flags before PR subcommands #96270
-- Show each account's organization, plan and usage, and one way to sign in again #87599
-- Keep the server error when a WebSocket closes before completion #96310
-- Mark a paused account beside its name and keep every extra action in its menu #87598
-- Show per-provider refresh when rounded usage reaches 100% #96221
-- Avoid repeating a reply after a withdrawn approval #96341
-- Line up usage down the page and show a provider's buttons when pointed at #87597
-- Check both computers before interrupting a chat for a move #94150
-- Clear the range-selection anchor when selection empties #96187
-- Show the app tooltip on subagent actions #96176
-- Write Stats and Automations costs in Orca's language #96171
-- Stop a chat for a move and continue its interrupted work 一次 #93888
-- Keep terminal account recovery scoped to the provider #87580
-- Respect provider choices when recovering chats after a usage limit #87579
-- Keep read rows with no text closed #87339
-- Let skill setup and usage example dialogs scroll in small windows #96084
-- Name the thread Agent switch opens after its chat #96128
-- Show balances and credits in Orca's language #96063
-- Resolve short MCP app tool names on the originating connection #85177
-- Don't drop an unsent message for a newer one #95977
-- Find the model catalog when an override runs the Desktop program #96071
-- Restore 宿主 environment after starting a chat #96117
-- Close a bot's silent turn in one move #95385
-- Open local HTML links at their section in the system browser #96067
-- Keep the machine selector fixed while a managed skill install or removal runs #96002
-- Keep backslashes in the arguments of a custom agent 在 Windows 上 #95997
-- Say when a server never confirmed a message #95588
-- Clear ticked skills 当 page switches machines #95908
-- Clear stale auto-generated terminal tab title after Claude /clear #89265
-- Replace stalled background helpers for backend chat copies and disk scans #91390
-- Match Turkish-cased, typographic and Greek-final-sigma text in slash and skill picker #95905
-- Keep the 旧聊天 read-only during a move and tell senders where it continues #94007
-- Show what your hook told Agent as one quiet line #95108
-- Give notice text the full width in a narrow chat #95017
-- Keep Antigravity schedules and running servers through 用量限制 recovery #87906
-- Show the change when Agent asks to edit a file #95150
-- Show a running Claude command's output, and its time and exit code #95039
-- Deliver mail to a terminal Claude after its provider refuses a turn with 403 #95821
-- Let Escape clear the Skills search #95846
-- Explain why a chat stayed put at a usage limit #87632
-- Fix OpenCode login removal while a chat is starting #94368
-- Resume Antigravity after limits and spare shells and editors on account switches #94382
-- Use chat proxy and certificate settings for local Codex sign-in #94667
-- Keep concurrent Antigravity vault edits when switching accounts #94483
-- Wait for a renewed Antigravity login before switching to that account #94482
-- Keep the prompt language in automatic chat titles #95682
-- Show the whole focus ring on a waiting message's buttons #95822
-- Continue a chat 当 account it would follow is also out of usage #87629
-- Bring pictures, files and waiting messages along when a chat moves #94008
-- Enable Send for waiting mail after picking another agent at a limit #95638
-- Restore setup and recovery actions in the account menu #82254
-- Say when a model choice could not be saved for 新聊天s #95591
-- Keep Claude's question open when Code Mode starts Poll #95595
-- Open a moved chat's own files #95312
-- Switch the branch a moved chat works on #95307
-- Start a hand-off where the chat's agent works #95450
-- Stream live chats directly and keep large replies on main #89697
-- Keep zoomed images pannable across repeated drags #95160
-- Keep a Trae turn working when Escape only closes a menu #95399
-- Keep selection mode and Shared links mutually exclusive #95424
-- Give Agent the failed jobs' logs, as the Checks panel does #95053
-- Offer an update when a model needs a newer Claude Code or Codex #89144
-- Say "Press Esc again to stop" in a toast above the message box #95425
-- Show every limit of every account in the account popover #81183
-- Let ZCode chats answer in the user's language #95432
-- Ask chats to restart needed commands after a 用量限制 account switch #94444
-- 防止the command pickerkeeping every visited chat in memory #94895
-- Keep Linux relay chats running when a command runs out of memory #95042
+- **Edit diffs on approval cards** show changed lines, whole-file additions and deletions, bare patches, and large Codex renames #95150 #97018 #97876 #97069 by **@yohangwak**, **@kitkwok12**, **@brennanb2025**
+- Show a running Claude command's live output, duration and exit code #95039 by **@brennanb2025**
+- **Custom ACP agents** gain model and effort pickers 在聊天中 and bots, open-chat switching, logos, and workspace scanning #97174 #96632 #97243 #97142 #97418 by **@bbingz**, **@furina1365**, **@nwparker**
+- **Account popover** shows limits, reset times, window lengths, org/plan details, and business billing across saved accounts #81183 #72270 #97609 #87599 #96221 #96528 by **@WellyXY**, **@JaviChulvi**, **@kitkwok12**, **@brennanb2025**, **@nwparker**
+- **Per-provider auto-switching** lets you turn switching off for one provider and honor each choice across chats and recovery #87601 #87695 #87580 #87579 by **@brennanb2025**
+- **CLI logins** are named across desktop, mobile, chat, and CLI and can be added right from their account row #87617 #95358 #87696 #94494 #95236 by **@brennanb2025**
+- Offer an update when a model needs a newer Claude Code or Codex #89144 by **@brennanb2025**
+- **Desktop dictation** runs directly on the GPU recognizer with CPU recovery, and Undo takes back 听写文字 #97429 #97881 by **@qiushi-dev**, **@brennanb2025**
+- **Cross-computer chat moves** carry pictures, files, drafts, and branch context with read-only forwarding and reconnect recovery #94296 #94219 #94150 #93888 #94007 #94008 #95312 #95307 #95456 #94850 by **@RickyYii**, **@brennanb2025**
+- **Live chat streaming** delivers updates directly, speeds up transcript paging and exports, and preserves fork read order #89697 #96595 #96503 #96501 by **@brennanb2025**, **@AmoabaKelvin**
+- **Desktop core and relay chats** stay connected through restarts and handle out-of-memory commands 在 Linux 上 #90851 #95042 by **@brennanb2025**
+- **Usage-limit handling** tries newly picked models 立即, falls back to the next account, and explains when chats pause #94748 #95138 #87629 #96416 #87632 by **@YuZeZhang**, **@brennanb2025**
+- **Account switching** avoids blocking on usage reads, verifies keys first, keeps scheduled runs open, and retries Continue #96197 #95408 #98073 #97162 #94672 #94698 #94444 by **@brennanb2025**, **@nwparker**
+- **Account menu and list** align usage rows with hover actions, mark paused accounts, and stay in sync across desktop modes #87597 #87598 #82254 #90180 by **@AmethystLiang**, **@brennanb2025**
+- **Antigravity 账户** unify sign-in actions, keep vault edits and running shells, and wait for renewed logins before switching #87600 #83683 #94483 #94482 #94382 #87906 #94072 by **@AmethystLiang**, **@brennanb2025**
+- **Codex accounts** scope resets to the shown account, recheck quota after refusals, and honor proxy and draft settings on sign-in #95523 #97007 #94667 #95179 by **@Pr1p**, **@brennanb2025**, **@AmoabaKelvin**
+- **OpenCode and host usage** keep live auth keys visible, refresh login removal, and find host agy in ~/.gemini/bin #97185 #94368 #98169 by **@BoneWise**, **@bbingz**, **@brennanb2025**
+- **Provider sign-in** strips a pasted Cookie: prefix, rejects incomplete forms, and translates server sign-in errors #97405 #96488 #96703 by **@rivacortez**, **@nwparker**, **@AmoabaKelvin**
+- **Usage-limited mail** stays resumable after background reports, enables Send after switching agents, and shows held switches #96682 #95638 #96075 by **@cryanskl**, **@bbingz**, **@brennanb2025**
+- **Model picker** recovers interrupted discovery, remembers /model, refreshes stale catalogs, and folds search text #96392 #86247 #96071 #96829 #97681 #98041 by **@kywoo26**, **@yiwufen**, **@ggbdpq**, **@Lilykos**, **@williamscohen**, **@kitkwok12**
+- **Skills dialogs and search** match Unicode text, clear with Escape, scroll in small windows, and filter by account #97138 #95846 #96496 #96084 #97052 by **@Pr1p**, **@kitkwok12**, **@brennanb2025**
+- **International search matching** handles Turkish casing, typographic quotes, Greek final sigma, and decomposed text #97546 #95905 by **@williamscohen**
+- **Chat composer** saves drafts atomically, focuses after quoting, refines Shift+arrow effort keys, and adds fence newlines #96484 #97251 #97071 #96785 #95772 by **@kitkwok12**, **@brennanb2025**, **@nwparker**, **@AmoabaKelvin**
+- **Composer and Find polish** shows custom agent icons, live list bullets, stable Find counts, and replies after jumps #97513 #98241 #97153 #97313 #95646 by **@Bleach4Ever**, **@bbingz**, **@XiaoBinGan**, **@furina1365**, **@AmoabaKelvin**
+- **Chat layout polish** widens narrow notices, cleans rail previews, hides empty read rows, and fixes focus and selection #95017 #97526 #87339 #95822 #96267 #96187 by **@NewAmorend**, **@OzanZhang**, **@WellyXY**, **@Pr1p**, **@brennanb2025**, **@nwparker**
+- **Localized chat stats** format costs, balances, and credits in Orca's language and preserve prompt language in titles #96171 #96063 #95682 #95432 by **@XiaoBinGan**, **@nwparker**
+- **Claude turns** keep mid-turn text and Code Mode questions visible, ignore status JSON titles, and skip rate-limited compaction #97229 #97701 #95595 #97844 #89265 #98015 #97259 by **@impinethanku**, **@xiaoyuCR7**, **@bbingz**, **@brennanb2025**, **@nwparker**, **@AmoabaKelvin**
+- **Codex turns** mark failed shell_command runs, quote question replies, and preserve async choices and file-ID images #97892 #97469 #96601 #96929 #96804 by **@Lilykos**, **@XiaoBinGan**, **@yohangwak**, **@kitkwok12**, **@AmoabaKelvin**
+- **OpenCode, Pi, and OMP** preserve "Needs input", keep bot prompts out of model probes, and honor status hook settings #98095 #96661 #93904 #94048 by **@xiaoyuCR7**, **@brennanb2025**, **@AmoabaKelvin**
+- **Background commands** settle lost endings, offer Stop after reattach, steady live output lines, and open cut output at start #96343 #95378 #97860 #97842 by **@bbingz**, **@kitkwok12**, **@nwparker**
+- **/compact and stop flows** settle stopped compacts as cancelled, handle Escape in Trae, show the Esc toast, and start Plan goals #98080 #96389 #95399 #95425 #96216 #96857 by **@Ethan-Wang-dev**, **@bbingz**, **@JaviChulvi**, **@nwparker**, **@AmoabaKelvin**
+- **Approvals and replies** report unsent choices, clear stale retries, avoid repeat replies, and protect queued or saved messages #96627 #96485 #98271 #96341 #96537 #95977 #97894 by **@99tahu**, **@nwparker**, **@AmoabaKelvin**
+- **Subagents and handoffs** reflect active plan reviews, quiet runners, answered hand-backs, paired questions, and tool output #98131 #98144 #97525 #73974 #81654 #97971 #73947 #96176 by **@nahyeongjin1**, **@yhdhaidong**, **@moolmin**, **@xiaoyuCR7**, **@olioDuan**, **@nwparker**
+- **Hooks and mail display** summarize hook notes, show tagged names, hide Orca-only mail data, and remove stale hooks.json entries #95108 #97835 #97791 #95431 by **@Jinwoo-H**, **@brennanb2025**, **@nwparker**
+- **Bot and worker chats** avoid post-compaction mail noise, close silent turns cleanly, and deliver mail after Claude 403s #97381 #95385 #95821 by **@bbingz**, **@Jinwoo-H**, **@brennanb2025**
+- **Agent handoffs and switches** check missing folders, start in Agent's workspace, carry decisions, and name opened threads #96162 #95450 #97205 #96128 by **@AmethystLiang**, **@qiushi-dev**, **@RickyYii**, **@kitkwok12**
+- **Custom agent settings** expand ~/, handle quoted paths and env values, preserve Windows backslashes, and isolate Claude folders #97731 #94901 #97312 #97051 #95997 #97222 #97026 by **@Carlo1911**, **@socaseinpoint**, **@rivacortez**, **@qiushi-dev**, **@nwparker**
+- **Uninstalled agents** share one install view, still open their chats, show one startup notice, and keep matching permissions #94984 #94923 #95610 #96490 by **@kitkwok12**, **@brennanb2025**
+- **Agent setup** restores host env 启动后, previews PowerShell commands, skips TOML comments, and honors tool-free DSH #96117 #96453 #97059 #97079 by **@xiaoyuCR7**, **@rivacortez**, **@AmoabaKelvin**
+- **Chat file links** recognize path(line,col), quoted paths with line numbers, nonbreaking spaces, German quotes, and HTML anchors #97669 #97206 #97311 #97297 #96067 by **@Bleach4Ever**, **@JaviChulvi**, **@rivacortez**, **@AmoabaKelvin**
+- **Chat images and media** preview raster files, read HTML image attributes, restore remote pictures, and improve zoom and viewer bars #97460 #97284 #90330 #95160 #97211 by **@JoShMiQueL**, **@Zebraine**, **@brennanb2025**, **@nwparker**, **@AmoabaKelvin**
+- **Long chats and journals** fold old commands, fill short pages, resume large sessions, and close idle readers cleanly #97907 #97901 #82694 #98196 #97986 #97898 #97710 #96901 #96479 by **@kkimdev**, **@JoanDuarte**, **@bbingz**, **@furina1365**, **@nwparker**
+- **Session reliability** flushes replies on exit, holds newer queued edits, resets stalled helpers, and trims picker memory #95401 #98046 #96520 #96924 #91390 #94895 #96590 by **@syyy44**, **@99tahu**, **@brennanb2025**, **@AmoabaKelvin**
+- **Shared skills and bundles** distinguish same-path scripts, match file identities, lock publishing, and steady the machine selector #96451 #96493 #97028 #97743 #96629 #96427 #96378 #95424 #96002 #95908 by **@Pr1p**, **@yohangwak**, **@kitkwok12**, **@nwparker**
+- **Server errors and confirmations** preserve WebSocket errors and flag unconfirmed messages or unsaved default models #96310 #95588 #95591 by **@furina1365**, **@nwparker**
+- **gh pull request handling** skips PRs that already exist and recognizes repository flags before PR subcommands #96433 #96270 by **@furina1365**
+- Import conversations from folders pasted with "Copy as path" quotes #97712 by **@rivacortez**
+- Identify the source of the last context reading in Native Chat #97148 by **@AmoabaKelvin**
+- Keep an explicit host tab selection on headless servers #97282 by **@AmoabaKelvin**
+- Keep the Native Chat lab open when a simulated agent ends #96956 by **@caiocv18**
+- Show when an 自动化运行's text is copied #97760 by **@olioDuan**
+- Hide decorated NO_PREDICTION replies from prompt suggestions #98153 by **@yohangwak**
+- Keep a renamed terminal's agent icon accurate after status updates #97933 by **@nwparker**
+- Forget a pane's program status when only its terminal alias names it #97718 by **@nwparker**
+- Keep Mobile Agent History scoped when workspace lookup fails #96482 by **@kuldeeprajput-dev**
+- Give Agent failed job logs matching the Checks panel #95053 by **@qiushi-dev**
+- Resolve short MCP app tool names on the originating connection #85177 by **@ZhongruiMa**
+- Keep a newer selection when a group opens late #97048 by **@AmoabaKelvin**
 
 #### 移动端 {#v1-4-329-mobile}
 
 New look and motion, Threads snooze and done, phone text size, message text selection, photo zoom, VoiceOver, and iOS and Android polish.
 
-- Keep a Look around opened 在手机上 off the desktop #98198
-- Keep unsent GitHub Projects board comments after updating #98232
-- Bring back the file preview's menu button 当其 menu closes 在…之后 file loads #98230
-- Keep typed text when a tap lands beside a text sheet #98176
-- Keep the lines of a Markdown file that you did not touch #97812
-- Say when closing a tab fails 在其…时 terminal is opening #98130
-- Bring a chat's box back down after leaving with the keyboard up #98292
-- Ignore a quick tap on a row or sheet that is still moving #98235
-- Make sheets, chats and text fields behave on iPhone #98191
-- Keep Tasks rows when a read is cut off or refused #98150
-- Keep changes the delete sheet did not show #97887
-- Keep a collapsed workspace with a recent child out of the inactive fold #97910
-- Save a note's words 重启后, and keep typed addresses and new tabs #98127
-- Keep a line note to one copy on the line it was written on #98019
-- Let a phone note be saved after its file changed on the computer #97804
-- Leave closing hashes out of heading titles in the Markdown editor #97952
-- Take the next tap at 一次 after closing a tab or sending #97999
-- Show a renamed file's original path in commit details #97785
-- Bring the chat box down with the keyboard after Send on Android #97994
-- Show a truncated preview's real file size #97808
-- Read GitHub again 当你 refresh Tasks or change an issue #97798
-- Keep a chat steady 当其 box is tapped as a reply ends #97957
-- Find a pull request that is opened while 手机 shows none #97774
-- Keep a new issue's repository with its text #97790
-- Keep a half-made answer to a question 当 app is reopened #97751
-- Answer taps beside a gliding list, and keep a deleted workspace gone #97924
-- Keep the offline line and its Retry above a scrolled list #97888
-- Keep the text and workspace in New task #97906
-- Keep one copy of a bot answer sent through a drop #97893
+- **iOS 27 look and motion** brings glass bars, sliding rows, smooth fades, press feedback, scroll-to-top, and left-edge back swipes #97293 #96978 #96962 #96961 #96980 #96898 #96888 #96670 by **@AmoabaKelvin**
+- **Accessibility and reading** follow phone text size, add message text selection, photo zoom and swipe, and VoiceOver reading #96921 #97088 #96794 #96800 #96612 by **@nwparker**, **@AmoabaKelvin**
+- **Mobile Threads** combine into one list with project filters, snooze and done actions, and cross-device sync #93580 #93581 #93919 #95883 #96789 by **@AmoabaKelvin**
+- **Headless server updates** can be checked, tracked, started, and set to automatic directly from your phone #96332 #96348 #96540 by **@AmoabaKelvin**
+- **CLI 更新提示** show which models need a newer Claude Code or Codex and offer Update right in 手机 app #89131 #89282 by **@brennanb2025**
+- List and launch custom ACP agents in the new-tab sheet #97124 by **@AmoabaKelvin**
+- Let Home announce what is new 每…一次 person #96346 by **@AmoabaKelvin**
+- **Faster screen opening** opens pages immediately, remembers last state across restarts, and keeps Artifacts and History ready #96738 #97573 #97145 #96573 #96732 by **@bbingz**, **@AmoabaKelvin**
+- **Sheets and Back navigation** step back page by page, preserve text on outside taps, and confirm before dropping edits or tabs #97365 #97249 #96660 #98176 #97852 #96904 #96910 #96702 by **@ihusay**, **@XiaoBinGan**, **@AmoabaKelvin**
+- **Tap responsiveness** ignores double taps and taps on moving rows, and responds 立即 after sending or closing tabs #97517 #97999 #98235 #97374 #96696 #96708 by **@AmoabaKelvin**
+- **Keyboard motion** glides chats, terminals, search, and comment bars with the keyboard on iOS and Android #97414 #96994 #96680 #96681 #96893 #98292 #97994 #97579 #97087 #96798 by **@AmoabaKelvin**
+- **iPhone polish** refines sheets, chats, text fields, and six small real-device details #98191 #97456 by **@AmoabaKelvin**
+- **Navigation and tabs** slide artifacts in, open tabs and rooms 立即, and guard tabs and drafts from accidental closes #96976 #96713 #96781 #96782 #97550 #96786 #96694 by **@AmoabaKelvin**
+- **Toasts and banners** stay visible at least 3 seconds and finish fading after screens hide midway #97135 #96618 by **@impinethanku**, **@Minidoracat**
+- **Workspace list stability** answers taps beside gliding lists, keeps deleted workspaces gone, and avoids layout jumps #97924 #96739 by **@AmoabaKelvin**
+- **Smooth chat streaming** shows titles and composers immediately, glides as replies stream, and preserves reading position #96774 #96992 #96797 #96999 #97415 #97957 #95238 #96119 by **@impinethanku**, **@RickyYii**, **@AmoabaKelvin**
+- **Message sending and queues** show sent items at 一次, split Send all and Resume, and avoid duplicate bot answers #96806 #97580 #96787 #96280 #97893 #96279 by **@bbingz**, **@AmoabaKelvin**
+- **Offline chat actions** send 排队消息 after leaving, skip offline actions, keep partial answers, and offer Undo #97455 #96583 #97751 #96710 by **@nomanr**, **@qiushi-dev**, **@AmoabaKelvin**
+- **Open thread state** preserves unsent text when putting away, moves prompt cards with the chat, and scrolls opened 工具运行s #95080 #96809 #97001 #55739 by **@gentslava**, **@AmoabaKelvin**
+- **Bot chats and skills** send /plan as a skill, show numbered Claude approvals, clear unread dots, and keep bot drafts #97248 #93533 #96965 #97685 #97373 by **@roy-songzhe-li**, **@ihusay**, **@Jinwoo-H**, **@AmoabaKelvin**
+- **Bot settings and approvals** keep Back and questions in view and hold item pages and approvals steady after answers #96886 #96711 by **@AmoabaKelvin**
+- **Adding MCP servers** avoids duplicates on lost replies, slides pages smoothly, and displays failures on the row #94981 #96759 by **@RickyYii**, **@AmoabaKelvin**
 - Count a bot chat that needs you 一次 on More #95840
-- 在closing a note with unsaved words #97852前先确认
-- Stop labelling copies and unstaged edits as renames in Diff Review #97676
-- Keep your place, folds and picked lines when Agent edits the open diff #97797
-- Search the computer's own models for every agent in New workspace #97799
-- Load private pictures in the 源码管理 pull request tab #97594
-- Open a screen 一次, and never after you left #97573
-- Retry Composio app catalog reads after a lost connection #97611
-- Retry bot side-chat and automation agent choices after a lost connection #97613
-- Let a one-point terminal pinch reach 8 pt and 26 pt #97641
-- Keep a PR description's indentation when creating the PR #97621
-- Navigate to the submitted address and protect later edits #97575
-- Show the latest time of a repeated skip in run details #97592
-- Keep Memory upkeep details visible across dropped connections #97643
-- Make a double tap press one thing #97517
-- Keep Rename open through a reconnect and ignore a double tap on a menu #97682
-- Keep what you type to a bot through a short 连接断开 #97685
-- Show computer list group headers in the app language #97273
-- Translate the usage reset countdown #97552
-- Keep a New task start and its workspace 当它 closes early #97666
-- Stop Automations saying the computer is away as it opens #97464
-- Preserve concurrent precheck edits on save #97496
-- Show forks, unsent messages and failed loads in a chat at 一次 #97580
-- Send a picked /plan or /default skill as a skill, not a mode switch #97248
-- Offer Sync 在…之后 remote rejects a push #95501
-- Keep cached chats visible while retrying host status #97510
-- 避免tabs and unsent messagesclosing by accident #97550
-- Keep terminals usable after switching, turning and relaunch #97549
-- Lift a chat with the keyboard in one move after a reply #97579
-- Stop the pull request tab asking for checks in a loop #97515
-- Recover from drops and refused pairings inside a session #97551
-- Refuse a phone action 在…时 computer is offline 而不是 running it later #96583
-- Keep Tasks sheets and lists through a dropped connection #97463
-- Close a moving session sidebar on Back 而不是 leaving the chat #97249
-- Answer the first tap in shared agents and group rooms #97374
-- Open bot items at 一次 and keep unsent comments #97373
-- Keep iOS crash reports when versions share a build number #97490
-- Keep Home still through a short reconnect #97461
-- Make room in 手机 page's size limit for the crash fixes #97491
-- Keep the text in New task, let it close while it starts, and keep Voice settings on their computer #97457
-- Fix six small things the real iPhone app showed #97456
-- Send a message queued offline after its chat is left #97455
-- Keep what others wrote 当你 save a pull request description #95759
-- Take Back one page at a time inside sheets #97365
-- Read a workspace's agents 当它 is marked as read 在手机上 #95001
-- Find a renamed file by its old path in 手机's file list #97345
-- Follow a link that opens Orca after Android closed it #97353
-- Keep up with the keyboard on Android #97414
-- Keep the working line under a streaming reply #97415
-- Recover the main thread from Android native ANR dumps #97390
-- Add a tool or MCP server 一次 当 reply is lost #94981
-- Give 手机 app iOS 27's look and motion #97293
-- Keep session toasts up for at least 3 seconds #97135
-- Rebuild iOS recording with the current input format #97409
-- Let an opened 工具运行 scroll with the chat #55739
-- Keep desktop typing after a phone returns terminal control #97140
-- Show numbered keys for Claude plan approval #93533
-- Clear a bot group's unread dot 当你 read the group 在手机上 #96965
-- Translate Reset in the task filter sheet and keep long header words whole #97101
-- Open a draft on a GitHub board as a page #96996
-- Share a desktop's Done, Snooze and Delete with phones and other computers #95883
-- Make a GitHub Projects board look and open like other tasks #96995
-- Read what a screen opens on before it is tapped #97163
-- List and launch custom ACP agents in new-tab sheet #97124
-- Show more screens as they last were 重启后 #97145
-- Translate this computer's name in host labels #97115
-- Select a message's words in its sheet and zoom photos from their thumbnail #97088
-- Bring the keyboard back with the sheet and lay @ and / over the chat #97087
-- Show each thread's title, project and host, and start the list short #96789
-- Show the fallback when a sign-in failure has no reason #96952
-- Show a failed commit comparison as an error, not an empty commit #97030
-- Move prompt cards and the queue with the chat #97001
-- Keep typed text and show notices 一次 when a thread is put away #96809
-- Slide rows to their place and hold lists still under a finger #96978
-- Glide a chat up while a reply streams #96992
-- Open a changed file with its name, counts and buttons at 一次 #96991
-- Go to the top on a second tap of a Home tab #96980
-- Keep terminal text readable through a resize and end flings cleanly #96947
-- Draw diffs and files right on the first frame #96990
-- Keep one status line under a running chat turn #96999
-- Move with the keyboard on Android #96994
-- Slide artifacts in as a screen you can swipe back from #96976
-- Act on a menu pick at 一次, ease icons over and buzz failures #96962
-- Unblock main: page size room and a failing sheet test #96985
-- Fade content in after a wait and hold back small spinners #96961
-- Show a terminal's last lines at 一次 当你 come back #96917
-- Keep the camera on for a wrong QR code and pair over it #96903
-- Keep the keyboard and your place when searching a list #96798
-- Say in New task 当 computer is away and why a start failed #96942
-- Show a group message 一经 it is sent #96787
-- Make Troubleshooting agree with the connection #96916
-- Say Git errors in one plain sentence you can close #96740
-- Follow 手机's text size on every page #96921
-- Show a skipped scheduled run's scheduled time, not a start time #96793
-- Ask before dropping an edited computer, and add Back to onboarding #96904
-- Open an item filled and keep its place through its chat #96779
-- Make an outage look the same on every screen #96685
-- Let a failed pairing link be tried again #96902
-- Follow the back swipe on every inner page #96898
-- Say what Git is doing to the branch, and close an emptied group softly #96718
-- Keep the item page and group approvals still after an answer #96711
-- Let every page of a computer read its messages out #96800
-- Keep the task comment box over the keyboard #96893
-- Keep page hooks and the renderer on one React #96895
-- 在New bot throws your text away #96910前先确认
-- Stage files as fast as you tap #96717
-- Keep Back and the question in view in bot settings and asks #96886
-- Move search and comment bars with the keyboard #96681
-- Say computer in Troubleshooting #96889
-- Show a group room at 一次 and keep your place in it #96786
-- Open a new tab at 一次 and slide the shortcuts panel #96782
-- Show a sent chat message at 一次 and keep reconnects quiet #96806
-- Open artifacts from Home and keep one bad row from blanking a screen #96713
-- Start every iOS back swipe at the left edge #96888
-- Hide committed files from another branch when a compare fails #96495
-- Keep the pull request tab still, and open its files as a page #96725
-- Open automation forms ready and take Back one step #96727
-- Say when an answer is late and put errors in plain words #96684
-- Show a chat's title and composer from the first frame #96774
-- Move chats and terminals with the keyboard #96680
-- Say what a 任务页 and its filters mean in plain words #96723
-- Open settings in their real state and say what failed #96744
-- Keep an answered card in place with its own Undo #96710
-- Show the text you are sizing and ask before resetting keys #96752
-- Open folders softly and reopen Files where you left it #96788
-- Keep task lists still and in place #96776
-- Keep terminals full size and say when a tab cannot load #96712
-- Change a task's state on the tap #96722
-- Stop Home saying nothing needs you 当它 does not know #96754
-- Open Source control filled and keep its rows still #96753
-- Keep the workspace list still as it opens and after a tap #96739
-- Ask before Delete and Close tab lose work, and ignore double taps #96702
-- Stop a double tap answering two questions #96708
-- Zoom, pan and swipe images with the finger's speed #96794
-- Settle a chat reply softly and slide its folds #96797
-- Show a pull request reply at 一次 and close a resolved thread softly #96724
-- Move the session page with a swipe, a link and a view switch #96781
-- Open screens without waiting for their code #96738
-- Slide the Add MCP server pages and show failures on the row #96759
-- Show a task comment 一经 it is sent #96721
-- Always offer a way back from an outage #96683
-- Open a bot's chat at 一次 from Home #96694
-- Keep usage on screen through a dropped connection #96758
-- Add an Update automatically switch for servers 在手机上 and in desktop Settings #96540
-- Call a computer a computer in settings #96756
-- Move automation and MCP switches with the tap #96726
-- Open a 任务页 with what is known and never blank it #96720
-- Keep a typed branch name when workspace creation fails, without switching an open form’s project #96631
-- Skip Android speech probes on incompatible phones #96799
-- Keep Agent history under the chats it opens and reopen the app where it was #96732
-- Tell changed lines from file headers in Task Folder diffs #96665
-- Keep Android row and button views mounted through opacity changes #96733
-- Finish a banner's fade 在…之后 screen was hidden midway #96618
-- Put the cursor 在…之后 quote 当你 tap the Quote tab #96669
-- Preserve push registration after a preference read fails #96599
-- Return to the last readable folder when one fails to open #96606
-- Separate Send all and Resume in a paused message queue #96280
-- Read messages 在聊天中 and terminals out with VoiceOver #96612
-- Make room in 手机 page's size limit #96773
-- Commit on the first tap and keep your place when editing #96696
-- Light up rows and buttons on touch #96670
-- Put away an open thread, keep its unsent text and reopen it #95080
-- Sheets keep their words while closing, inner pages keep their place #96660
-- Preserve independent iOS aborts when matching JS crashes #96689
-- Open the More sheet with its Artifacts row already in place #96573
-- Move the touched handle when adjusting a backward terminal selection #96572
-- Snooze threads, mark them done and reopen them 从手机 #93919
-- Filter Threads by project #93581
-- Refresh commit history push status after a push between pages #96432
-- Refuse a camera or microphone blocked 在…时 prompt was open #96516
-- Show Threads as one list, newest first, with pull requests and failures on rows #93580
-- Let Android 13 dismiss the launch splash #96589
-- Let Orca take focus at launch on Android 15 and 16 #96514
-- Retain safe library offsets for Android signal reports #96459
-- Keep Android upload jobs responsive during UI stalls #96417
-- Open the tapped file in diff review, not a copy of it #96227
-- Let Home announce what is new, 每…一次 person #96346
-- Offer a headless server's Orca update and show where it stands #96348
-- Let a headless server find its own updates and tell a phone about them #96332
-- Keep the reader's place when showing earlier item activity #96119
-- Finish iOS push tasks on the app delegate queue #96292
-- Keep recognized iOS termination codes 当 explanation is withheld #96323
-- Keep the iOS Fabric proxy alive for queued rendering updates #96319
-- Keep quoted prompts intact 在聊天中 task previews #96279
-- Name a GitHub pull request's own base in the merge sheet #95871
-- List Linear issues from the selected workspace in the create sheet #96101
-- Preserve path spelling in file search and mentions #96079
-- Retain clone cancellation after reopening Add project #95103
-- Find copied paths in folders already listed in Files #96043
-- Update Claude Code or Codex from the message that a model needs a newer version #89282
-- Keep a half-typed quick command 当 连接断开 #94994
-- Say when a workspace could not be muted #95589
-- Keep your place 当你 open a long message or a turn's steps #95238
-- Offer only the allowed merge methods in a GitHub project #95762
-- Stop shipping 400 English lines twice in 手机 page #95674
-- Refresh open 终端宿主 settings on settingsChanged #95614
-- Read a bot's settings again after a lost connection #94992
-- Retry New bot host reads after a lost connection #95462
-- List a multi-repo workspace 一次 在手机上 #95315
-- Follow the Jira issue key case setting #94944
-- Show which models need a newer Claude Code or Codex in 手机's model list, with Update #89131
-- Show remote host status in the app language #94826
-- Tell same-named projects apart in the workspace filter #94935
-- Keep the open task on screen when another task's comment is not confirmed #95025
-- Leave a placeholder out of the "Phone connected" notice #94782
+- **Mobile terminals** show last lines 立即, stay usable across resize and relaunch, and report tab load or close errors #96917 #97549 #96947 #96712 #98130 by **@nwparker**, **@AmoabaKelvin**
+- **Terminal controls** expand pinch sizing to 8–26 pt, refine selection handles, and refresh host settings cleanly #97641 #96572 #97140 #95614 #96752 by **@kuldeeprajput-dev**, **@kitkwok12**, **@brennanb2025**, **@AmoabaKelvin**
+- **Mobile notes** save after computer edits, retain text across restarts, keep untouched Markdown, and avoid duplicate line notes #97804 #98127 #97812 #97952 #98019 by **@kafworlddigital**, **@qiushi-dev**, **@AmoabaKelvin**
+- **Files and previews** reopen where you left off, restore menu buttons, show real truncated sizes, and find renamed files #96788 #96606 #98230 #97808 #96079 #96043 #97345 by **@kuldeeprajput-dev**, **@furina1365**, **@kitkwok12**, **@nwparker**, **@AmoabaKelvin**
+- **Diff Review** draws on the first frame, keeps folds during agent edits, and tells changed lines from headers or renames #96990 #96991 #96227 #97797 #96665 #97676 by **@waihungho**, **@kitkwok12**, **@AmoabaKelvin**
+- **源码管理** opens filled, stages on tap, shows original rename paths, offers Sync after push rejects, and clarifies Git errors #96753 #96717 #97785 #96432 #95501 #97030 #96495 #96718 #96740 by **@kuldeeprajput-dev**, **@RickyYii**, **@kitkwok12**, **@AmoabaKelvin**
+- **Pull requests** stop looping check polls, load private images, preserve description edits, and honor allowed merge methods #96725 #97515 #97774 #97594 #96724 #95759 #97621 #95871 #95762 by **@SeungWoonSong**, **@qiushi-dev**, **@kitkwok12**, **@nwparker**, **@AmoabaKelvin**
+- **GitHub Projects boards** match task styling, open drafts as pages, preserve unsent comments, and retain rows on errors #96995 #96996 #98232 #98150 by **@nwparker**, **@AmoabaKelvin**
+- **Mobile Tasks** refresh GitHub on edits, stay filled through reconnects, update immediately, and explain filters plainly #97798 #97463 #96776 #96720 #96721 #96722 #96723 by **@qiushi-dev**, **@AmoabaKelvin**
+- **New task and issue forms** preserve text and repo choice, list selected Linear issues, follow Jira casing, and note offline hosts #97906 #97666 #97457 #97790 #96631 #97799 #96101 #94944 #96942 by **@XiaoBinGan**, **@qiushi-dev**, **@RickyYii**, **@kitkwok12**, **@nwparker**, **@AmoabaKelvin**
+- **Mobile workspaces** list multi-repo entries 一次, keep active folds open, mark agents read, and preserve clone cancels #95315 #97910 #94935 #95001 #95103 #95589 by **@kuldeeprajput-dev**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Automation forms and schedules** open ready with instant switches and show scheduled or repeated skip times accurately #96727 #96726 #97592 #96793 #97464 by **@SeungWoonSong**, **@kitkwok12**, **@AmoabaKelvin**
+- **Bot and automation retries** retry Composio, side-chat, New bot, and automation reads and retain Memory upkeep details #97611 #97613 #95462 #94992 #97643 by **@schoeu**, **@RickyYii**
+- **Outage views** look consistent with a clear way back and keep Retry, Home, cached chats, and usage steady on reconnects #96685 #96683 #97888 #97461 #97510 #96758 by **@LyleLiu666**, **@AmoabaKelvin**
+- **Reconnect and pairing** keep Rename and drafts open, align Troubleshooting, keep the camera active, and retry pairing links #97551 #97682 #94994 #96916 #96889 #96903 #96902 by **@RickyYii**, **@AmoabaKelvin**
+- **Mobile settings and notices** show real states, use plain words for errors and computers, and tidy the Phone connected notice #96744 #96756 #96754 #96952 #96684 #97163 #94782 by **@RickyYii**, **@nwparker**, **@AmoabaKelvin**
+- **Mobile localization** translates host headers, host status, reset countdowns, and task filter Reset labels #97273 #97552 #97101 #97115 #94826 by **@Minidoracat**, **@Pr1p**
+- **Android platform updates** refine splash and launch focus, deep links, opacity transitions, uploads, ANR dumps, and signal offsets #96589 #96514 #97353 #96733 #96417 #96799 #97390 #96459 by **@AmoabaKelvin**
+- **iOS platform updates** preserve diagnostic reports and push tasks, keep Fabric alive, and update audio recording #97490 #96689 #96292 #96323 #96319 #97409 #96599 #96516 by **@kuldeeprajput-dev**, **@nwparker**, **@AmoabaKelvin**
+- **Mobile bundle size** keeps one React instance, drops 400 duplicate English lines, and adds page size headroom #96895 #95674 #96773 #97491 #96985 by **@nwparker**, **@AmoabaKelvin**
+- Keep a Look around opened 在手机上 off the desktop #98198 by **@Ellebam**
+- Put the cursor 在…之后 quote when tapping the Quote tab #96669 by **@jiang1997**
+- Open an item filled and keep its place through its chat #96779 by **@AmoabaKelvin**
+- Keep the open task on screen when another task's comment is not confirmed #95025 by **@nwparker**
+- Preserve concurrent precheck edits on save #97496 by **@XiaoBinGan**
+- Navigate to the submitted address and protect later edits #97575 by **@LZong-tw**
+- Keep changes the delete sheet did not show #97887 by **@qiushi-dev**
 
 #### Bots, automations & connectors {#v1-4-329-bots-automations-connectors}
 
 Start-page bot mentions, chat-app !new and !compact commands, Telegram and Feishu/Lark improvements, Slack, Discord, and scheduled automations.
 
-- Match whole half-width kana in indexed search #98339
-- Tell a worker its coordinator may still be asking the user #97956
-- Start automations past an index.lock a killed Git left behind #98320
-- Say Paused on the row of a bot open in its own window #96972
-- Reset agent search after closing filters #98204
-- Show status and alerts for a 已配对服务器's bot chats without a tab #98139
-- Focus the active 聊天编写器 when --focus reselects its tab #98148
-- Let a paused bot's chats take messages while bots are off #98237
-- Name the scopes when an app refuses a registration without them #98297
-- Give a bot the automation result you answer with a picture, also after a refused picture #97781
-- Say when a bot is already in eight Slack workspaces #98018
-- Keep ticked options on a closed question card when words were typed too #97981
-- Keep a web page at /home as written in a bot's reply #97873
-- Keep an item's long labels off their values #97770
-- Let 'orca bot chats close' close a chat whose stopped worker left a task #97089
-- Pausing a bot stops what it runs and starts nothing until Resume #97134
-- Keep a teammate's agent mail and workers to what that teammate may do #98071
-- Reuse live Windows terminals across drive path separators #97935
-- Use consistent case folding when searching runs #97839
-- Treat bot usernames inside code as message content #97884
-- Ignore surrounding whitespace in workspace picker searches #97825
-- Show the preview of a long answer without Markdown marks #97848
-- Tell a bot which day an automation result is from #97777
-- Keep bot handoffs open while Home Chat switches accounts #97233
-- Keep Slack quiet while a scheduled task delays an account switch #97170
-- Leave table, entity and HTML marks out of item description previews #97586
-- Make a running Codex bot follow a changed SOUL.md #97771
-- Keep a finished worker report above the next answer in group chats #92314
-- Keep paired worker dock quiet on first slow startup retry #97787
-- Say 当 Slack posting switch did not change #97562
-- Start an MCP server whose Executable was pasted with "Copy as path" quotes #97691
-- Fold a shared assistant's finished helpers under their parent for teammates #97473
-- Keep the Slack reply through consecutive account failures #95505
-- Read bot workspace evidence as facts per dispatch before deciding #97677
-- Show a sent post's row without Markdown marks #97599
-- Skip host reads a shared assistant's teammate is always refused #97475
-- 防止a teammate's Orcarepeating calls a shared assistant's host refuses #97474
-- Build the bot index 每…一次 workspace listing #97518
-- Return to Runs on Escape after an automation was deleted #97637
-- Hold mail while Cursor's input box shows an unsent draft #97739
-- Bring a model picked in a bot's Home Chat to its group seats #97735
-- Let bots ask each other 20 times in a row, not 6 #97725
-- Name a docker run tool after its image, not run #97569
-- Match Turkish-cased, typographic and Greek-final-sigma text in who-can-ask member search #97566
-- Match folded and composed text in results picker search #97571
-- Fold Turkish, typographic and Greek text in People search #97511
-- Count a bot's worker in an existing worktree on its folded row #96911
-- Keep edits when a move to another host is retried #96457
-- Show teammates the automations they made on a shared assistant #97207
-- Keep Slack replies through account switches and wait before announcing usage limits #95102
-- Skip and retry a run when Git holds index.lock in its existing workspace #85277
-- Keep settled Runs when a coordinator is asleep #97451
-- Keep a worker's question open 在其…时 coordinator waits on the user #96407
-- Say how many items are planned or snoozed when nothing is live #97375
-- Do not report a planned Codex sleep as no progress #97403
-- Show italics inside Chinese and Japanese sentences #97257
-- Start a bot's workers on the bot's agent, model and effort #82744
-- Show a task's failed last attempt in task-list #83068
-- Skip claimed one-time waits in connector reply turns #95223
-- After an app restart, send a summed-up Claude chat only what changed in its memory #96868
-- Show the read error when 已保存的聊天 can't be opened #95607
-- Keep bot and plugin banners quiet when this computer is off under Machines #95003
-- Keep a paired worker waiting 在其…时 coordinator asks the user #96813
-- Treat a leading mention by name as addressed to someone else #97150
-- Export the missing-project error main already imports #97436
-- Name the owning bot when work is linked to another bot's item #83341
-- Leave unlisted bot replies unread on Mark all read #85088
-- Name a worker's report 在…之后 worker, not its bot #97308
-- Export the missing project message again #97435
-- Backticks inside a code sample no longer wake the wrong bots #97387
-- Tell a bot how to ask another one in Microsoft Teams, where Orca Cloud passes its post on #97384
-- Start Antigravity terminal workers at the level agy's settings name #84868
-- Say a removed project stops a CLI run, not a removed SSH 宿主 #95362
-- Keep the paused banner and Resume on the selected host #95370
-- Say 当 Task or mailbox asked about does not exist #96370
-- Decide a worker's question again 当其 coordinator's chat changed mid-read #96425
-- Compact a bot's chat from a chat app with !compact #95172
-- Find a channel whatever it is called, and note a Teams automation that can't start #97151
-- Let an assistant run your own command-line tools 当你 ask #96078
-- Start a direct message with a bot fresh with !new #94905
-- Reveal newest matching runs when dashboard filters change #97121
-- Reuse confirmed memory after a live compaction #96969
-- Tell a conversation's chat what the bot sent there first #92851
-- Keep protected side chats out of the startup close limit #97126
-- Refresh open questions before a quick owner reply #97016
-- Show the latest occurrence of repeated skips in Run Details #97058
-- Keep an unsaved Soul edit 当其 page closes before it is saved #96695
-- Refuse Agent that does not exist for a bot's automation #96383
-- Reveal the automatically selected search result in scrolled lists #96973
-- Keep viewed or used terminals during hook review cleanup #96937
-- Cut long values in the Share dialog at their end, not their start #96914
-- Say what Teams shows as an assistant's picture #96892
-- Name a private topic after its first words #96705
-- Show the 工作区名称 而不是 "Removed" for paired runs that can still be opened #96821
-- Answer group questions in the group 而不是 a new thread #81770
-- Skip setup approval when switching to an existing workspace #96808
-- Open the workspace when a completed run's terminal has closed #96778
-- Drain queued replies when a 已配对服务器 reconnects #95316
-- Keep a run terminal the user opens during cleanup's shell check #96867
-- Count a chat as free again after /compact typed in Orca #95295
-- Show Nothing to report for a silent desktop group turn #96709
-- Keep a repeating automation that was changed to run 一次 #96765
-- Stop telling an assistant that a folded answer was already seen #86267
-- Respect handled arrow keys in run history #96699
-- Link Orca account always opens its window, and has one name in Slack and Teams #95159
-- Say automation rules again when a bot moves to this computer #95601
-- Keep a teammate's newest sign-in and finish a disconnect 一次 it starts #95747
-- Keep bot group transcript errors in sync with the latest read #96565
-- Show a bot what other bots recently wrote in a group #96024
-- Retry parked run mail when a coordinator recovers #92405
-- Focus the title when returning from a run the recent rail does not list #96398
-- Let a bot send a file on its own #96029
-- Start a 新聊天 当 empty one was switched to another agent #96404
-- Settle interrupted handoffs 当ir workers report #96411
-- Let a bot pin messages and notify a whole group #96065
-- Keep concurrent 第一条消息s in separate chats #96302
-- Find an item by any link to its issue #96233
-- Respect HTML and fence boundaries when hiding NO_REPLY #85141
-- Keep link chips inside a narrow panel #96110
-- Keep finished Codex workers out of the ChatGPT app's history #92330
-- An automation that meets a chat being moved says so in every language #95876
-- Let Memory upkeep read more than the end of a busy chat #93697
-- Keep a reminder's time zone 当其 --by is changed #95874
-- Keep every item a bot hands to another bot #95857
-- Find an item by the number and link Orca shows for it #95853
-- Add cooperative cancellation for owner item detail reads #89312
-- Keep 用量限制 waits across chat rename snapshots #89603
-- Show a bot's current name and picture on its older group replies #95357
-- Keep the text in the automation form while it closes after saving #95369
-- Show a group chat's current name on an automation that runs in it #95353
-- Open 宿主 menu of the project picker with the keyboard #95599
-- Keep the second host menu open when moving to another project #95550
-- Open server updates from Bots settings instructions #95708
-- Classify all Claude terminal sign-out failures as sign-in blocks #95678
-- Release kept-open borrowed terminal after exit #95590
-- Count words in a bot's Chinese or Japanese Soul #95024
-- Distinguish connector titles that share an organization name #95128
-- Keep a bot's connected apps 当它 has more than the limit #94841
-- Finish group saves without waiting for unrelated hosts #95100
-- Show new automations after deleting one whose project was removed #95092
-- Keep a long post in the group history another bot reads #94936
-- Keep an automation's access with the person it was made for #94721
-- Forget the parked mark of a terminal that has ended #95177
+- **Chat-app commands** add !new for fresh DMs, !compact to summarize chats, and free chats after /compact in Orca #94905 #95172 #95295 by **@Jinwoo-H**
+- **Telegram and Feishu/Lark bots** can send files on their own, pin messages, notify whole groups, and name private topics #96029 #96065 #96705 by **@Jinwoo-H**
+- Let an assistant run your own command-line tools 当你 ask #96078 by **@Jinwoo-H**
+- **Bot models and delegation** launch workers with the bot's agent/model/effort, sync group seats, and raise ask limits to 20 #82744 #97725 #97735 by **@Jinwoo-H**, **@nwparker**
+- **Git lock recovery** starts automations past leftover index.lock files and retries when Git holds a lock #98320 #85277 by **@nwparker**
+- **Runs and Run Details** show latest skips, keep settled runs, surface failed task attempts, and improve list navigation #97058 #97451 #83068 #97637 #97121 #96699 #96398 by **@XiaoBinGan**, **@kitkwok12**, **@nwparker**
+- **Automation scheduling and forms** honor run-一次 edits, reminder time zones, draft text on close, and creator access #96765 #95874 #95369 #95092 #95353 #94721 by **@Jinwoo-H**, **@qiushi-dev**, **@RickyYii**, **@nwparker**
+- **Automation results and errors** attach picture replies with dates, reject missing agents, and explain removed projects #97781 #97777 #96383 #95601 #95362 #95876 by **@Jinwoo-H**, **@qiushi-dev**, **@RickyYii**, **@brennanb2025**
+- **Run terminals and workspaces** open workspaces when runs close, keep viewed terminals, and show paired 工作区名称s #96778 #96867 #96937 #96808 #96821 by **@kitkwok12**
+- **Slack integration** holds replies through account switches, delays limit notices, and notes the 8-workspace cap #95102 #95505 #97170 #98018 #97562 by **@brennanb2025**, **@nwparker**
+- **Microsoft Teams** guides bot-to-bot asks on Orca Cloud, finds channels by name, and describes assistant pictures #97384 #97151 #96892 by **@Jinwoo-H**
+- **Connector accounts and apps** unify Link Orca account naming, disambiguate titles, keep apps past the limit, and list scopes #95159 #95128 #94841 #98297 by **@yohangwak**, **@Jinwoo-H**, **@nwparker**
+- **Paused bots** stop active work until Resume, show Paused labels consistently, and still accept chat messages while off #97134 #96972 #95370 #98237 by **@furina1365**, **@Jinwoo-H**, **@nwparker**
+- **Soul and memory** reload Codex SOUL.md, save drafts on close, count CJK words, and expand Memory upkeep context #97771 #96695 #95024 #93697 #96969 #96868 by **@yohangwak**, **@Jinwoo-H**, **@qiushi-dev**, **@nwparker**, **@AmoabaKelvin**
+- **Bot group chats** share recent group context, keep current names and avatars, reply in-group, and order worker reports #96024 #94936 #95357 #95100 #81770 #96709 #92314 #96565 by **@codingfeng-fufu**, **@dawnote-q**, **@XiaoBinGan**, **@kuldeeprajput-dev**, **@Jinwoo-H**, **@qiushi-dev**, **@RickyYii**
+- **Bot mentions and formatting** ignore names inside code samples, keep /home links intact, and render CJK italics #97884 #97387 #97150 #85141 #97873 #97257 by **@YichengQiao**, **@WellyXY**, **@yohangwak**, **@qiushi-dev**, **@nwparker**
+- **Previews and cards** strip Markdown from snippets, keep labels clear of values, and preserve ticked question options #97848 #97599 #97586 #97770 #96110 #96914 #97981 by **@WellyXY**, **@olioDuan**, **@yohangwak**, **@qiushi-dev**
+- **Bot status and unread counts** alert on tabless paired chats, leave unlisted replies unread, and count planned items #98139 #85088 #92851 #97375 by **@chengoak**, **@Jinwoo-H**, **@nwparker**
+- **Shared assistants** scope teammate mail and workers, fold helpers, show teammate automations, and skip refused calls #98071 #97473 #97207 #97475 #97474 #95747 by **@Jinwoo-H**, **@nwparker**
+- **Worker coordination** keeps questions open while coordinators ask users and preserves handoffs during account switches #96407 #97956 #96813 #96425 #97016 #97233 by **@Ellebam**, **@Jinwoo-H**, **@brennanb2025**, **@nwparker**, **@AmoabaKelvin**
+- **Worker lifecycle** settles interrupted handoffs, retries parked mail, closes stopped chats, and tidies ChatGPT history #96411 #92405 #97308 #96911 #97089 #97677 #97787 #92330 by **@Ellebam**, **@ShuaixinHuang**, **@Jinwoo-H**, **@brennanb2025**, **@nwparker**, **@AmoabaKelvin**
+- **Bot chat reliability** drains queued replies on reconnect, isolates concurrent starts, and holds mail over Cursor drafts #86267 #95316 #96302 #96404 #97126 #97739 #89603 #96457 by **@syyy44**, **@bbingz**, **@kuldeeprajput-dev**, **@Jinwoo-H**, **@brennanb2025**, **@nwparker**, **@AmoabaKelvin**
+- **Worker agent handling** follows agy settings levels, respects planned Codex sleeps, and classifies Claude sign-outs #84868 #97403 #95678 by **@xiaoyuCR7**, **@Jinwoo-H**, **@nwparker**
+- **Items and lookups** find items by issue link or displayed number, keep handoff items, and name owning bots #96233 #95853 #95857 #83341 #96370 #89312 by **@qiushi-dev**, **@brennanb2025**, **@nwparker**
+- **Search folding** matches half-width kana, consistent casing, Turkish, typographic, and Greek text across pickers #98339 #97839 #97566 #97571 #97511 by **@yohangwak**, **@williamscohen**, **@kitkwok12**
+- **Picker ergonomics** trim workspace search spaces, reset agent search on filter close, and reveal selected rows #97825 #98204 #96973 by **@Pr1p**, **@kitkwok12**
+- **Project picker host menus** open with the keyboard and stay open when switching projects #95599 #95550 by **@nwparker**
+- **Borrowed and parked terminals** release kept-open borrowed terminals after exit and clear parked marks on ended ones #95590 #95177 by **@Lilykos**, **@nwparker**
+- **Missing project exports** restore the missing-project error and message exports #97436 #97435 by **@nwparker**, **@AmoabaKelvin**
+- Open server updates from Bots settings instructions #95708 by **@AmethystLiang**
+- Keep bot and plugin banners quiet when this computer is off under Machines #95003 by **@RickyYii**
+- Skip claimed one-time waits in connector reply turns #95223 by **@codingfeng-fufu**
+- Start an MCP server whose Executable was pasted with "Copy as path" quotes #97691 by **@rivacortez**
+- Build the bot index 每…一次 workspace listing #97518 by **@nwparker**
+- Focus the active 聊天编写器 when --focus reselects its tab #98148 by **@XiaoBinGan**
+- Reuse live Windows terminals across drive path separators #97935 by **@kitkwok12**
+- Name a docker run tool after its image #97569 by **@WellyXY**
+- Show the read error when 已保存的聊天 can't be opened #95607 by **@nwparker**
 
 #### Sidebar, start page & workspaces {#v1-4-329-sidebar-start-page-workspaces}
 
 Synced thread states across devices, simplified thread deletion, start-page persistence, 工作区清理, and git worktree handling.
 
-- Watch separate Git directories under worktrees #98303
-- Don't create a folder workspace after its dialog was closed #98209
-- Keep a workspace whose orca.yaml can't be read #98186
-- Restore the saved Bots and Projects split #65219
-- Keep unopened workspaces' tabs when a project group is upgraded #97988
-- Show an error when an edit in the item panel 被拒绝 #97990
-- Search issues for linked:pr from the PRs tab #97865
-- Run exactly the archive script that was approved #97854
-- Restart a slept workspace's older terminals when a new one started meanwhile #97960
-- Show renamed workspaces without rescanning disk usage #97914
-- Don't link the project peek card to an unconfirmed one-word SSH 宿主 #97861
-- Forget the previous project's GitHub repo when switching projects #97937
-- Find generator declarations in workspace search #97973
-- Name the project icon tab bar in Settings #97816
-- Mention bots in the first chat prompt #97915
-- Keep folded bots folded on passive activation reveals #95927
-- Keep the chosen project on repeat visits #96730
-- Report the chosen option while navigating #96731
-- Drag projects into order when 侧栏 shows threads #97744
-- Keep the New workspace dialog and its text when a setup script asks for trust #97645
-- Broadcast settled catalog changes #97719
-- Refresh the new tab menu scrollbar after customizing visible actions #97608
-- Name the linked repositories a server did not set up #97601
-- Show that a GitLab project failed to load when others returned rows #88728
-- Fetch base tags without origin #97533
-- Match Turkish-cased, typographic and Greek-final-sigma text in destination search #97556
-- Keep changes the delete dialog did not show #95376
-- Keep a project's header when Hide default branch hides its only workspace #56837
-- Keep untouched chats Orca opened itself out of the closed list #96923
-- Keep non-English folder workspace titles #97431
-- Keep edits made after an interrupted delete when startup resumes it #97209
-- Stop agents and terminals 当ir project group is deleted #95278
-- Show a failed scan's size as unknown, not 0 B #97144
-- Keep card moves when a refresh overlaps the save #96467
-- Show why the open in Linear button is disabled #96080
-- Search pull requests for merged: and linked:issue filters #97198
-- Group threads without a project under "No project" #94917
-- Head the files of a thread without a project "No project" #94914
-- Keep diff tabs when a workspace comes back to a window #95469
-- Keep No project folders with saved tabs in worktree.ps #95933
-- Persist collapsed group state across view changes #33490
-- Delete a clean submodule worktree after a chat checkpoint #96333
-- Put an unsaved pin, status or order back and say so #94962
-- Keep the most recent visible tab when hiding chats #67591
-- Show a saved diff tab only 当它 has its own view #80034
-- Keep tabs of worktrees on an unmounted macOS or Linux drive #97230
-- Keep keyboard focus visible when rearranging New Tab actions #97114
-- Clear stale chat activity after headless sleep #97330
-- Create and clone never save the same folder twice #96770
-- Report rejected labels, assignees and issue type edits #85759
-- Import nested repositories 一次, into one group, and keep what the import found #96558
-- Let desktops keep their threads in step with 宿主 that runs them #95881
-- A failed setup never deletes a project somebody else was given #96580
-- Keep local bots listed when a paired computer has a copy of their data #97031
-- Accept a worktree location pasted with "Copy as path" quotes #97118
-- Keep keyboard-selected New Tab search results in view #97037
-- Route GitHub status: searches to pull requests #97041
-- Keep GitHub, macOS casing in issue workspace titles #97013
-- Keep ampersands in Window menu 工作区名称s #96919
-- Prevent tab scrollbar double-clicks from maximizing the panel #96906
-- Reveal a new background tab hidden under the docked active tab #96831
-- Date a working agent row from the current turn #96719
-- Preserve horizontal anchoring when resizing only the panel height #96844
-- Leave the clone parent empty for a relative workspace directory #96854
-- Order finished iterations by start date #96836
-- Open an absolute path pasted with quotes in the New tab box #96819
-- Keep sidebar filters when deleting the active workspace #96861
-- Block cleanup when another window has 未保存编辑 in the workspace #96419
-- Preserve saved panel width when dragging in a narrower window #96648
-- Skip worktrees pending background removal in Back and Forward history #96594
-- Show a new commit in worktree show, current and list 立即 #96429
-- Show a terminal's bell on its own sidebar row #96588
-- Pick a bare github.com issue link before a later https one #96525
-- Activate the highlighted New Tab action when pressing Enter after hover #96471
-- Keep a tab picked while a background tab close completes #96556
-- Restore folder workspace scope after switching to Global #96505
-- Add don't ask again and simplify delete thread dialog #95735
-- Reuse remote ref snapshot for unpushed commit checks #94974
-- Show only the chosen project when opening from its sidebar button #96098
-- Cancel held Ctrl+Tab selection 当 user clicks another tab #96372
-- Return focus to the name field when clearing a selected source #96424
-- Show a renamed file's new name in the Ctrl+Tab list #96259
-- Show 侧栏's project icon in the New Workspace picker #96387
-- Preserve an in-progress rename 当 rename shortcut is pressed again #96345
-- Keep pane titles whole after vs., e.g. and i.e. #96354
-- Open a pasted file location from the + box at its line #96239
-- Prevent Escape-cancelled drags from activating background tabs #96257
-- Keep the discovered-worktrees notice 当 last section is collapsed #96312
-- Allow keyboard selection in the board project filter #96303
-- Keep keyboard focus on Customize when restoring hidden actions #96205
-- Pick the next workspace from this window after deleting the active one #96174
-- Close a renamed or deleted remote file's pinned tab on its host #96086
-- Warn before deleting an ignored .env in a committed build folder #96102
-- Keep focus in project search after clearing the query #96035
-- Let Linear new issue and Jira board move dialogs scroll in small windows #95948
-- Read ~ in a project's Worktree location as the home folder #95976
-- Write a new workspace with the Git filters and line endings set now #95870
-- Refresh revision-stale worktree snapshots on project claims #89755
-- Match Turkish-cased, typographic and Greek text in Workspace Cleanup search #95900
-- Keep the file name on the tab of a deleted file #95577
-- Hide closed legacy Home folder from worktree.ps #95829
-- Keep host identity in Back and Forward history #95721
-- Only say icon and color were reset 一次 the reset is saved #95816
-- Let the new issue dialogs scroll in small windows #95583
-- Only sync task status for moves that saved #95680
-- Refresh worktree recency when reopening its top file #95467
-- Hide empty Recent header when all recent projects are pinned #95617
-- Pin the dragged card's host when two hosts share an id #95540
-- Show an issue closed in Orca as closed on its card #95494
-- Say when a project folder can't be opened 而不是 calling it no repository #95305
-- Wait for a server that is still fetching a pull request #95480
-- Remove the worktree stat worker that nothing starts #95404
-- Update Original checkouts 在…之后 project's terminal commands and on return #95508
-- Leave deleted No-project threads out of search and settings lists #94910
-- Keep the selected row visible in the recent tab switcher #95422
-- Do not ask about checkouts Orca made itself #95320
-- Return image notes to the original draft #95410
-- Keep the list in place 当 top visible card is re-ranked #95531
-- Count renderer work during slow workspace switches #93845
+- Mention bots in the first chat prompt on the start page #97915 by **@AmethystLiang**
+- **Synced threads** keep desktop state aligned with 宿主 and add "don't ask again" to a simpler delete dialog #95881 #95735 by **@AmethystLiang**, **@AmoabaKelvin**
+- **No project threads** group under "No project", stay in worktree.ps when tabs are saved, and clear cleanly on delete #94917 #94914 #95933 #94910 by **@furina1365**, **@RickyYii**
+- **Sidebar persistence** remembers collapsed groups, restores the Bots and Projects split, and keeps bots folded on reveals #33490 #65219 #95927 by **@luosky**, **@usxi**, **@ZKunZhang**
+- **Sidebar projects** support drag ordering in thread view, keep headers when hidden, and show project icons in New Workspace #97744 #96098 #56837 #95617 #97816 #96387 by **@loglapa**, **@og-response**, **@XiaoBinGan**, **@Pr1p**, **@rivacortez**, **@nwparker**
+- **Sidebar rows and state** keep filters on delete, show terminal bells, keep non-English titles, and revert unsaved changes #96861 #96588 #96719 #97431 #97914 #95816 #94962 by **@nahyeongjin1**, **@OzanZhang**, **@Lilykos**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Workspace naming and lists** preserve local bots and Window menu ampersands, keep full pane titles, and hide legacy Home folders #97031 #96919 #96354 #95829 by **@rivacortez**, **@yohangwak**, **@Jinwoo-H**, **@kitkwok12**
+- **Start page and catalog** remember the chosen project on return, report navigation choices, and broadcast catalog updates #96730 #96731 #97719 by **@AmethystLiang**, **@JaviChulvi**
+- **Panel resizing** keeps anchoring and saved widths, stops scrollbar maximize triggers, and tracks switch render work #96844 #96648 #96906 #93845 by **@kitkwok12**, **@brennanb2025**
+- **New Tab menu** refreshes scrollbars, keeps keyboard focus visible, and opens pasted file paths at their line #97608 #97114 #96205 #97037 #96471 #96819 #96239 by **@rivacortez**, **@qiushi-dev**, **@kitkwok12**
+- **Workspace and diff tabs** survive upgrades, unmounted drives, and window moves, and pick visible tabs when hiding chats #97988 #97230 #95469 #80034 #67591 by **@alesscyc**, **@yohangwak**, **@RickyYii**, **@nwparker**
+- **Tab switching** reveals hidden background tabs, cancels Ctrl+Tab on click, and keeps the recent switcher selection visible #96831 #96556 #96372 #96257 #95422 by **@tzzkenz**, **@kitkwok12**
+- **Tab file names** show renamed names in Ctrl+Tab, keep deleted file names, and close removed remote pinned tabs #96259 #95577 #96086 by **@Deiced**, **@qiushi-dev**, **@RickyYii**
+- **Closed tabs and history** skip untouched auto-opened chats, keep active renames, and retain hosts in Back/Forward #96923 #96345 #95721 #96594 by **@Ellebam**, **@kuldeeprajput-dev**, **@kitkwok12**
+- **Workspace creation** keeps dialogs during trust prompts, avoids duplicate saves, expands ~/, and imports nested repos 一次 #98209 #97645 #96770 #96580 #96558 #96854 #95976 #97118 #97601 by **@rivacortez**, **@qiushi-dev**, **@kitkwok12**, **@nwparker**
+- **Workspace deletion and cleanup** honor approved scripts, protect 未保存编辑 and .env files, and stop group processes #97854 #95376 #97209 #95278 #96333 #96419 #96102 #96174 #97144 by **@szj9829**, **@qiushi-dev**, **@kitkwok12**, **@nwparker**
+- **Folder workspaces and checkouts** tolerate unreadable orca.yaml, refresh checkouts on return, and drop an unused stat worker #98186 #95305 #96505 #95508 #95320 #95467 #95404 by **@yohangwak**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Git and worktree tracking** watch linked gitdirs, fetch base tags, apply current filters, and show new commits 立即 #98303 #97533 #94974 #95870 #96429 #89755 #97960 by **@JaviChulvi**, **@qiushi-dev**, **@brennanb2025**, **@nwparker**
+- **Workspace search** folds Turkish, typographic, and Greek text, indexes generators, and keeps focus after clearing queries #97556 #95900 #97973 #96035 #96424 #96312 by **@Pr1p**, **@yohangwak**, **@williamscohen**, **@kitkwok12**
+- **Issue and PR search** supports linked:pr, merged:, linked:issue, and status: filters and scrollable Linear/Jira dialogs #97865 #97198 #97041 #96525 #96303 #95948 #95583 #96836 #96080 by **@Jeneidi**, **@ai-zen-future**, **@Lilykos**, **@olioDuan**, **@Pr1p**, **@RickyYii**, **@kitkwok12**
+- **Board and issue edits** surface rejected changes, preserve moves during refreshes, pin hosts, and show closed issue states #97990 #85759 #96467 #95680 #95540 #95531 #95494 by **@AymanKhan9**, **@itokaytech-eason**, **@kuldeeprajput-dev**, **@RickyYii**, **@nwparker**
+- Clear stale chat activity after headless sleep #97330 by **@AmoabaKelvin**
+- Return image notes to the original draft #95410 by **@Quan-030**
+- Forget the previous project's GitHub repo on switch #97937 by **@nwparker**
+- Keep GitHub/macOS casing in issue workspace titles #97013 by **@rivacortez**
+- Show GitLab load failures alongside loaded projects #88728 by **@kuldeeprajput-dev**
+- Wait for servers still fetching pull requests #95480 by **@RickyYii**
+- Avoid linking the project peek card to an unconfirmed one-word SSH 宿主 #97861 by **@rivacortez**
 
 #### Terminals, WSL & remote hosts {#v1-4-329-terminals-wsl-remote-hosts}
 
 Automatic headless server updates with rollback, daemon upgrades, WSL and SSH connectivity, and terminal performance.
 
-- Reset the padding 当它 is removed from the settings #98210
-- Save a project added with dots in its path as 文件夹 it opens #98151
-- Apply the Bun setting at the next restart, with chats open #97634
-- Avoid dialing existing SSH forwards when checking a local port #97863
-- Open a folder pasted with "Copy as path" quotes #97919
-- Link relative folders with spaces in their name #97945
-- Keep agents' launch options when a server restarts under them #89555
-- Move terminals to the updated daemon while chats run #97423
-- Clear a host's not-answering note 一次 its server answers again (STA-41677) #97979
-- Title a 已配对服务器's pop-out window with its saved name #97849
-- Always keep local network access 在 macOS 上 #97983
-- Restore all paired terminals in missing snapshots #97695
-- Keep Muse settings saved while Orca installs its hooks in WSL #97653
-- Move the daemon socket to /tmp 当 filesystem refuses the bind #95190
-- Open Python configparser errors at the reported line #97307
-- Open Simplified Chinese stack traces at their line #97502
-- Redact passwords in postgres, redis, ssh and other non-web URLs #96850
-- Let a forced SSH_ASKPASS helper answer sign-in prompts #81856
-- Expand variables in paths read from shell startup files #96329
-- Redact spaced project folders in server diagnostics #95684
-- Keep confirmed PTY exits on lost contact #97447
-- Forward requested agent launch env into WSL 终端 #89143
-- Clear an exited agent's name 一次 its shell is back in front #78592
-- Report a cancelled sign-in question as cancelled #94871
-- Let go of hidden workspaces whose restored terminals have ended #95391
-- Ask the graphics card less often 在 Windows 上 while terminals are drawing #96211
-- Replace a 终端宿主 left over from an ended macOS login session #79001
-- Fix 配对桌面-hosted browser tabs sticking on server notice after restart #96591
-- Keep Claude side art out of unsent drafts #96396
-- Use the URL printed by the server's terminal #95859
-- Run every line of a long block sent to a macOS shell #96156
-- Exit 3 when another Orca already serves this profile #94881
-- Keep a key Orca acted on out of the open file and 终端 #95547
-- Keep long one-line pastes whole after Ctrl+C in agent terminals #97351
-- Don't let a late reconnect answer label 终端 that replaced its own #97218
-- Keep a tool's late answer 而不是 calling it a timeout #97292
-- Point the pairing lines in the server log to orca pair #94894
-- Leave Manage sessions out of terminal settings #94814
-- Say what to do when a connection test or a reconnect fails #94868
-- Link relative folders printed with a trailing slash #97060
-- Keep the pipe and the error code when accepting a Windows connection fails #97032
-- Never open a new shell when an offline project's terminal ends while reattaching #96993
-- Show server terminals in the separate dashboard and resume People tab updates #90418
-- Drop the quotes of a pasted Windows path from the identity file #97004
-- Don't pass a missing shell's custom args to the fallback shell #97025
-- Always answer a program that asks for 终端's name #97033
-- Keep empty unsaved drafts in kept edits #96870
-- Avoid consuming the first remote connection when opening an ssh2 forward #96882
-- Keep UTC timestamps intact in file links #96891
-- Show no raw command when a recovery, server check or Remove fails #96650
-- Paste a dropped file's path 一次 the message typed during its upload was sent #96874
-- Preserve active connections when a port forward edit fails to bind #96735
-- Show why an SSH clone failed #96422
-- Unwrap bracketed IPv6 destinations for ssh2 port forwards #96687
-- Go back to the previous build when an update keeps crashing #96502
-- Isolate overview ruler geometry #96625
-- Let a headless server install its own updates while nothing runs on it #96380
-- Preserve removed SSH 宿主 when Restore cannot import them #96533
-- Keep Terminal Find query and options when switching splits #96570
-- Open the parent when . is edited into .. #96449
-- Don't say a kept host was removed, and keep its custom name #96614
-- Show a short sentence 而不是 the raw command when adding a WSL 宿主 fails #96539
-- Stop a cleared tab name coming back after a split pane closes #96350
-- Say that the WSL 发行版 stopped when an Add fails for that reason #96406
-- End bridge holds 一次 a check passes, and say what a split move left #96154
-- Warn when terminal input may be lost during a backend restart #90034
-- Split a move that is too large into several moves by project #96121
-- Drop the selection when clearing the screen #96190
-- Prepare saved servers for backend mode, switched off for now #90095
-- Don't count a set-up the computer slept through as failed #96185
-- Wait longer for a busy window and say why it stayed silent #96141
-- Don't promise Windows access 当 distro can't be opened #96135
-- Bring projects back online 当 user's own move check fails #96087
-- Say where to run Git 在…时 workspace is offline #96073
-- Ask a set-up read 一次 more 当其 shared shell goes silent #95998
-- Say the projects move to 宿主, not the files #96068
-- Never ask a WSL 发行版 for its platform through PowerShell #96072
-- Remove session history and preview code for servers before v1.4.200 #95951
-- Say why the move prompt is back after a lapsed Not now #96033
-- Check for a WSL stop when taking over a leftover server fails #96049
-- Read the WSL running list again after a command ends silently #95980
-- Don't count a distro stopped during an automatic WSL set-up as a failure #95902
-- Make proxy bypass rules work for curl, git and Python in terminals #95986
-- Remove skill code for servers before v1.4.200 #95878
-- Show a renamed computer's new name in Settings and session history #95224
-- Match Turkish-cased, typographic and decomposed text in SSH config host import picker #95891
-- Keep checkpoint clean-up work when a WSL stop cuts Git off #95970
-- Use the supplied IPC registrar for saved server actions #90120
-- Explain an unrecognised Orca server in a WSL 发行版 #95892
-- Report why and where a WSL move lost its host call #95896
-- Keep a terminal's held output after a resize or an odd row 当其 history is joined #95000
-- Remove CLI code for servers before v1.4.200 #95839
-- Keep SSH disconnects and sign-in choices across backend restarts #89973
-- Revoke user-act boot pass on mid-act terminate #94089
-- Report rollback errors 在…之后 reconnect deadline #95838
-- Keep saving a running shell after Orca died while writing its history #95581
-- Count an automatic move that lost its host as a failed try #95801
-- Remove Jira, GitHub and GitLab code for servers before v1.4.200 #95656
-- Remove terminal and workspace code for servers before v1.4.163 #95655
-- Keep the rows around a history log that was cut short #95383
-- Try a distro given up by an older build 一次 more #95756
-- Keep a host terminal's newest rows 当其 screen picture is outdated #95338
-- Remove file search and download code for servers before v1.4.144 #95611
-- Report the step a WSL 宿主 set-up failed in #95697
-- The app's background calls also stop at a server that is too old #95449
-- Accept a color typed without "#" 而不是 painting black #95522
-- Keep saved rows when a burst of wide output overflows #95402
-- Name a damaged server-move journal in the log #95395
-- Reach a server Orca installed even 当它 is too old #95405
-- Bring back a terminal opened while disconnected #94956
-- Lose saved terminal text less often 当其 metadata file is locked #95254
-- Reset the default host when that computer is removed #95217
-- Accept servers from Orca v1.4.200 on #94953
-- 避免late tab updatesreplacing the selected server #95333
-- Forget serializer state with 终端's record #95280
-- Don't write output twice when a repaint overtakes it #94890
-- Wait for a big folder to be deleted on a 已配对服务器 #94859
-- Trim the remote host of a forwarded port #94878
-- Save terminal history as deep as the scrollback setting #94718
-- Report how many Sleep tries a WSL move needed #95269
-- Wait the time left when a due try's timer fires early #95093
-- Ask for skipped output 一次 more when 终端 goes quiet #94791
-- Stop offering a share link 一次 it is used up #94774
+- **Self-updating Linux servers** install releases when idle on supervised x64 hosts and roll back if startup fails #96380 #96502 by **@AmoabaKelvin**
+- **Daemon upgrades** move terminals while chats run, keep launch options on restart, and replace stale macOS hosts #97423 #89555 #79001 by **@ArcueidMP**, **@nwparker**
+- **Server compatibility** supports v1.4.200+ servers, stops background calls to older ones, and drops legacy code #94953 #95405 #95449 #95951 #95878 #95839 #95656 #95655 #95611 by **@nwparker**
+- **Backend restarts** report late rollback errors, warn about terminal input, and keep SSH disconnects and sign-in choices #95838 #90034 #89973 by **@yohangwak**, **@brennanb2025**
+- **Saved server backend prep** prepares saved servers for backend mode and wires actions via the supplied IPC registrar #90095 #90120 by **@brennanb2025**
+- Show server terminals in the separate dashboard and resume People tab updates #90418 by **@brennanb2025**
+- **WSL setup** forwards launch env, saves Muse settings, reports failing steps plainly, and handles stopped distros #89143 #97653 #95697 #96539 #96406 #96185 #95902 #96072 by **@brennanb2025**, **@nwparker**
+- **WSL checks and moves** re-read running distros, retry skipped ones, explain unknown servers, and report move errors #95980 #96049 #95756 #95892 #96135 #95896 #95269 #95970 by **@nwparker**
+- **SSH and port forwards** support IPv6 and SSH_ASKPASS, preserve active binds, strip Windows quotes, and fold import search #97863 #96882 #96687 #94878 #96735 #81856 #97004 #96422 #95891 by **@wasimrehman05**, **@rivacortez**, **@williamscohen**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Remote host management** clears stale offline notes, preserves custom names and removed hosts, and keeps tab selection #97979 #97849 #95224 #96533 #96614 #95217 #95333 by **@cui-daniel**, **@moolmin**, **@kuldeeprajput-dev**, **@RickyYii**, **@nwparker**
+- **Pairing and connection notices** keep macOS local network access, point logs to orca pair, and clarify test errors #97983 #94881 #94894 #94774 #94868 #96650 #94871 #94859 by **@RickyYii**, **@nwparker**
+- **Multi-project server moves** split large moves by project, recover failed checks, and explain move prompts plainly #96121 #96154 #96087 #96068 #96033 #95801 #95998 #95395 by **@nwparker**
+- **Paired connections and tabs** restore terminal snapshots, keep browser tabs updating, and honor proxy bypass rules #97695 #96591 #96141 #96073 #97032 #95986 by **@JaviChulvi**, **@qiushi-dev**, **@brennanb2025**, **@nwparker**
+- **Server diagnostics** omit URL passwords (postgres, redis, ssh) and spaced project folders from logs #96850 #95684 by **@lianghua1**, **@rivacortez**
+- **Terminal history** saves full scrollback, survives interrupted writes, keeps wide bursts, and holds resized output #94718 #95581 #95383 #95402 #95254 #95000 by **@nwparker**
+- **Terminal output sync** retains newest rows, avoids duplicate repaints, recovers skipped output, and skips stale shells #95338 #94890 #94791 #94956 #96993 by **@RickyYii**, **@nwparker**
+- **Terminal rendering** reduces Windows GPU calls, isolates overview rulers, accepts hex colors without #, and resets padding #96211 #96625 #95522 #98210 #95280 by **@JaviChulvi**, **@RickyYii**, **@brennanb2025**, **@nwparker**
+- **Terminal input and paste** runs long macOS blocks, preserves pastes after Ctrl+C, and handles dropped file paths #96156 #97351 #96874 #95547 #96396 #96870 #97025 #97033 #96190 by **@furina1365**, **@JaviChulvi**, **@qiushi-dev**, **@kitkwok12**, **@nwparker**
+- **Terminal lifecycle and tabs** track PTY exits, clear exited Agent 名s, keep Find across splits, and tidy tab titles #97447 #78592 #96350 #96570 #97218 #95391 #97292 #94814 by **@kuldeeprajput-dev**, **@JaviChulvi**, **@RickyYii**, **@kitkwok12**, **@brennanb2025**, **@nwparker**
+- **Terminal links and paths** open quoted, spaced, dotted, and server URLs plus Python and Chinese stack traces at line #97919 #97945 #97060 #96449 #98151 #97307 #97502 #96891 #96329 #95859 by **@Mnilax**, **@99tahu**, **@OzanZhang**, **@YichengQiao**, **@JoanDuarte**, **@Minidoracat**, **@rivacortez**, **@kitkwok12**, **@nwparker**
+- Move the daemon socket to /tmp 当 filesystem refuses the bind #95190 by **@underratedgitter**
+- Wait the time left when a due try's timer fires early #95093 by **@nwparker**
+- Apply the Bun setting at the next restart while chats stay open #97634 by **@nwparker**
+- Revoke user-act boot pass on mid-act terminate #94089 by **@brennanb2025**
 
 #### Browser, editor & 源码管理 {#v1-4-329-browser-editor-}
 
 Markdown table sizing and checkboxes, unified browser import flow, GitHub/GitLab/Jira integration, and editor polish.
 
-- Let users retry failed workflow check details #98205
-- Keep large server file links in the workspace you clicked in #71976
-- Hide detached annotation badges in scroll containers 而不是 pinning at stale rectPage #98201
-- Run agent commands on a page whose picture never loads #97996
-- Return keyboard focus when a 源码管理 dialog closes #97857
-- Keep a streamed server tab's profile with its page #98122
-- Keep a loaded PR or issue page when a background re-read fails #98086
-- Open the extension prompt without a focused answer #98089
-- Delete a removed profile's folder on the next start #98100
-- Show agents what is in frames of other sites from the first snapshot #98078
-- Open .\ workspace document paths from the browser tab address bar #97977
-- Use fonts like 0xProto, and font lists that contain such names #97869
-- Show numbered task items as checkboxes in the rich editor #73790
-- Index words after Japanese long vowel marks in stored titles #97871
-- Add tooltips to the toolbar's Back and Forward buttons #97764
-- Add a tooltip to the button that collapses the file tree #97768
-- Show when a file path is copied in All Changes #97762
-- Size table columns from their text and scroll wide tables #52448
-- 防止PR 评论 contextadding a line past the end of the file #97753
-- Keep a staged submodule's row free of its checkout state #97851
-- Look up a pull request again after its stopped WSL 宿主 is back #97856
-- Keep text typed in a diff 当其 workspace changes windows #95459
-- Let 宿主's result end a launch's working status when clocks differ #40307
-- Let a timed-out checkpoint cleanup release its Git locks #97708
-- Keep a lone $$ and $$ in inline code inside their sentence in the rich Markdown editor #77009
-- 防止a linkswallowing the text typed after it #78315
-- Keep local ignored files when rebasing onto the base branch #97632
-- Open the visible one of several same-named local definitions #97670
-- Open long job logs from a connected server #97541
-- Keep the project's own path in a server's search results #97585
-- Keep the saved login when Linear refuses a request #82632
-- Wait for 宿主 while a pull request merges #97537
-- Make Toggle Line Comment work in Dockerfiles #97625
-- Keep Scala highlighting intact across f"""...""" strings #97638
-- Keep Kotlin highlighting intact across raw triple-quoted strings #97605
-- Scroll to the top for # and #top links #97652
-- Make Toggle Line Comment work in Dockerfiles #97625
-- Keep path dots at the end of a generated commit subject #97590
-- Stop JSONL auto-closing a quote typed inside a string #97597
-- Keep C# highlighting intact across raw and @$"..." strings #97617
-- Reset event coverage after stream timeout #97577
-- Update a bare URL's link destination 当其 text is edited #78247
-- Keep "C++14 and C++17" as text in the rich Markdown editor #77001
-- Save plain spaces beside bold text, links and code in rich Markdown #95612
-- Change only the edited row of a Markdown table in the Rich view #97647
-- Read Markdown 当它 is pasted into a note #95347
-- Leave task-list boxes out of plain-text previews #97478
-- Leave package versions like react@18.2.0 as text in the rich Markdown editor #78374
-- Say when a list in the create dialogs could not be loaded #97629
-- Keep unrelated tools off the first desktop browser request #97462
-- Match folded and composed text in PR base branch picker #97514
-- Re-read a PR GitHub is still checking on its regular 30s follow-up #72409
-- Read GitHub 每…一次 Checks Refresh click #72410
-- Tell Agent which code a diff note is about #79020
-- Match Turkish-cased and typographic branch names in picker search #97459
-- Prefer native alt in element grab #97466
-- Keep a saved preview note beside the text it quotes #90289
-- Keep list items apart when a table cell holds other text #77014
-- Keep list items apart when a table cell holds other text #77014
-- Recognize squash-merged branches with more than 12 merges #97498
-- Fall back from invalid image URLs #97444
-- Keep a folder workspace's repository list current #94920
-- Read colored review labels and label choices for the exact review #70642
-- Explain the Checking merge state in the merge button tooltip #73547
-- Follow Python import aliases to local type stubs #97397
-- Stage tracked files inside gitignored folders without an error #74940
-- Keep text typed while Save and Close is writing #97367
-- Keep force pushes off commits the user has not seen #97327
-- Recognize Python packages bound by dotted imports #97240
-- Show the app tooltip on the image zoom buttons #97201
-- Open the attached workspace from GitLab Tasks #84721
-- Keep each agent on its own tab 当 user opens another #97283
-- Find projects on glab logins that are not the default host #95631
-- Protect ignored files during cherry-pick and revert #96316
-- Find a renamed file by its old path in the 源码管理 filter #97338
-- Tell Agent which code a pull request comment is about #96567
-- List up to 6,000 symbols of a large file in Go to Symbol #97167
-- Leave the alert marker out of first-line and snippet previews #97173
-- List functions assigned to properties in Go to Symbol #97166
-- Refuse a rebase and merge 当 merge request changed since it was loaded #97242
-- Keep a sent note with an unsaved edit #86391
-- Show why the Save as folder button is disabled #96088
-- Give the keyboard to the open file when switching workspaces #95551
-- Show why Create PR is disabled #96053
-- Show why Fix and Resolve are disabled #96055
-- Show the full name of files that contain a backslash #97305
-- Keep typed custom fields 当 connection status refreshes #95690
-- Keep tab-indented fence markers inside code fences in outline #97155
-- Save merge request details with Enter #97196
-- Format on save what you type in View all #95564
-- Refuse a selector the page cannot read 而不是 answering about nothing #95770
-- Give notes in the rich Markdown editor the file's line numbers #79023
-- Say a pull stopped on merge conflicts 而不是 blaming the connection #74937
-- Recount lines when a staged file is staged again #97291
-- Accept output that finished 在…时 app was busy 在 Windows 上 #97187
-- Keep unsent comments and reviews over a restart #95475
-- Keep Markdown outline folds across tab switches #55153
-- Keep shell lines like PATH="$HOME/bin:$PATH" out of inline math #76968
-- Name the branch that blocks a new branch name #92465
-- Remember collapsed tree folders per worktree #52470
-- Show the sign-in error when todos can't be loaded #97221
-- Follow import aliases from the nearest tsconfig #96979
-- Stage only the listed files when a filter is on #93723
-- Use singular and plural secret counts in the missing secrets banner #93484
-- Keep workspace attachments linked after a Linear slug change #97098
-- 避免Redoduplicating text after a save that switches line endings #97111
-- Match words after Japanese prolonged sound marks in titles #97094
-- Open Java parameters and local variables in Go to Definition #97009
-- Open Rust parameters and local variables in Go to Definition #96887
-- Leave the alert marker out of plain-text previews #96925
-- Open a split landing file result in that split #96988
-- Resolve Go type parameters across the type parameter list #96927
-- Open a newly created SVG file as editable markup #96933
-- Keep object type members in Go to Symbol 当 type is a union #96884
-- List pipeline jobs in the order they run #96838
-- Keep the branch list scrolling after another search #96701
-- Match \A only at the start of a file in Find in Files #96646
-- Show the tooltip on the disabled PR 评论 Send button #96757
-- Honor line ending changes after undo #96745
-- Send a review summary as typed so pasted indented code keeps its indentation #96715
-- Count a partially staged file 一次 when blocking a branch switch #96691
-- Search the edited title and assignee in Has Workspace #96764
-- Open an address whose folder name has a space 而不是 searching it #96652
-- Open the new import flow from every browser entry point #94304
-- Keep PR title edit controls inside narrow sidebars #96603
-- Give PDF previews a usable height in View all #96609
-- Make the PR title editable from the keyboard #96634
-- Open Go parameters and local variables in Go to Definition #96657
-- Save labels with Enter #96641
-- Keep list markers 当 computer is busy during a save #96766
-- Keep import steps on one profile and stop abandoned scans #96460
-- Hide empty move menu on single-lane boards and keep card actions visible #96545
-- Give new table rows their column's alignment #96530
-- Preserve remote history removals across pane remounts #96547
-- Refresh board move transitions before retrying #96561
-- Let Enter on Cancel close the API key dialog 而不是 saving the key #96551
-- Keep both stars of a quoted "*.test.*" pattern in plain previews #96585
-- Show the Shift shortcut only 当它 switches browsers #96483
-- Keep the rest of a list or table row when a word is typed at the end of a line #96478
-- Don't double a retyped extension in another case on Save As #96487
-- Match copied relative paths in formatter includes #96414
-- Say when an extension or passkey choice did not go through #96436
-- Open a Windows path pasted with quotes in the address bar #96445
-- Keep the real failure in CI log excerpts after passing Cargo suites #96462
-- Find a file by a path copied with quotes or from a diff #96247
-- Say when a site permission could not be changed or saved #96443
-- Read MiniMax, OpenCode Go and Cursor usage through desktop browser sessions #89756
-- Keep bullets on ordinary items in a list that has checkboxes #96338
-- Stop showing "No projects found." while typing in the issue project picker #96342
-- Keep PR stack header and PR numbers inside narrow sidebars #96290
-- Jump to outline headings that contain inline math #96207
-- Reconcile local deletions in moved submodule rows #96260
-- Copy the worktree 的 relative path from combined diff and Conflict Review tabs #96231
-- Never give Agent half of a search as the whole #96252
-- Share notes between Rich and Code mode for files outside the workspace #96274
-- Show Git's reason when Sync's remote branch was deleted #96266
-- Reopen the next closed tab on the first press after a split collapses #96297
-- Resolve Rust modules declared in Cargo test, example, bench and bin files #96308
-- Load profile details 当 import dialog needs them #96201
-- Preview cached Git LFS PDFs in file diffs #96181
-- Name the save buttons in the issue view #96178
-- Wrap long words in the PR title #96108
-- Report skipped file cookies and avoid building hidden rows #96094
-- Refuse agent input 在…时 user composes in an embedded page #96058
-- Copy Remote URL links to the line you clicked 当 file has local edits #95963
-- Return just the page and site counts for profile previews #96062
-- Read tsconfig, jsconfig and composer.json with a UTF-8 BOM #95996
-- Find a pasted issue again right after a failed read #95959
-- Read hosted review permissions and support GitLab drafts #70487
-- Add the new create form for the Pull request sidebar #89485
-- Support rerunning a single GitHub pull request check #90221
-- Keep "Fix with AI" on startup_failure and stale checks after details load #95907
-- Account surviving PR file bytes and skip warm-hit UTF-8 rescans #90171
-- Keep failed job logs when a status links to a whole workflow #95903
-- Match Turkish-cased, typographic and Greek-final-sigma text in mention filter #95918
-- Allow first save after waking a sleeping remote host #93519
-- Add pull-request diff source backed by prFileContents #89967
-- Keep the Tasks views visible in narrow windows #95580
-- Load TypeScript lazily in cached localization verifiers #94954
-- Load TypeScript lazily in cached layout and render ratchets #94776
-- Use byte Aho-Corasick and non-generator loops in tree-snapshot #94854
-- Cache recurring-timer counts and skip compiler programs when unshadowed #94751
-- Keep the opened file active while it replaces a preview #95814
-- Match Unicode folder spellings in bracketed routes #95856
-- Leave Go tool directives out of hover docs #95842
-- End quoted Ruby heredocs at their closing word #95193
-- Scroll the panel in view 当 page itself does not scroll #95776
-- Keep SQL highlighting right after a Postgres dollar quote #95241
-- Disambiguate Go package definitions with the root module path #95812
-- Refuse to focus a disabled element 而不是 saying Focused #95764
-- Resume PHP highlighting after a heredoc #95219
-- Show the workspace when search opens a tab from another page #95559
-- Match whole words before digit keycaps #95196
-- Give Agent the log of the job that failed, not of cancelled ones #95203
-- Keep parent host and subfolder for child pipeline job lookups #95741
-- Hide empty Saved logins heading when only same-site logins match #95738
-- Limit Go to Definition on Go imports to package-level names #95765
-- Keep paging past commit 100 in Show all branches #95625
-- List uncaught errors in orca browser console #95567
-- Task list: change the reason of a closed GitHub issue #95552
-- Require a new target for stale inline comment drafts #95716
-- Follow directory aliases in tsconfig paths to their index files #95712
-- Skip redundant Checks entry reads for fresh GitLab reviews #95464
-- Clear a commit message that was used before a restart #95477
-- Skip remote and tracked-upstream spawns in non-git folders #95606
-- Keep HCL and Terraform highlighting intact across heredocs #95463
-- Highlight more XML project files #95657
-- Find total( with Match Whole Word in Find in Files #95630
-- Search in app/[slug] 当它 is typed in files to include #95624
-- Save a change you reverted in View all 当你 press Cmd+S #95645
-- Return to the field you typed in when search is dismissed #95556
-- Keep Rust highlighting intact after raw byte and C strings #95461
-- Open WSL projects in a new VS Code window #95157
-- Keep the matches found when a server search hits its limit #95510
-- Close the empty tab a download link leaves behind #95526
-- Give a moved agent the note's full path #95446
-- Keep the merge bar in step with refreshed checks #95489
-- Refresh a paired computer's Git status 当它 reports a change #95485
-- Report a download from orca browser goto, not an error #95561
-- Keep multi-repo workspace tabs in step with the disk #95482
-- Show the pull request title that the page has just read #95492
-- Save a formula typed into a note as typed #95232
-- Keep expanded details open after switching tabs #95101
-- Start code span after escaped leading backtick in replaceInlineCodeSpans #95065
-- Keep a literal backslash before a pipe in table code #95018
-- Auto-expand the first failing check after checks finish loading #95107
-- Find Rust trait constants when uses fill the search results #95153
-- Resolve folder imports to their index file in Go to Definition #94995
-- Keep one list when a step is removed with Backspace #95234
-- Apply the layer rules to a change that only moves files #95439
-- Toggle checkboxes in Markdown table cells from toolbar and checklist commands #94489
+- **Markdown tables and tasks** auto-size columns, scroll wide tables, add checkboxes in cells, and align new rows #52448 #73790 #94489 #96530 by **@apple-ouyang**, **@Arnobrizwan**, **@kitkwok12**, **@brennanb2025**
+- **Browser import flow** opens from every entry point, scans one profile cleanly, and previews page and site counts #94304 #96460 #96201 #96062 #96094 by **@AmoabaKelvin**
+- **Go to Definition** finds parameters and locals in Go, Rust, and Java and resolves Go type parameters #96657 #96887 #97009 #96927 by **@JoanDuarte**, **@JaviChulvi**
+- **Pull request sidebar and checks** add the new create form, PR diff sources, single-check reruns, and 30s polling #89485 #89967 #90221 #72409 #72410 by **@brennanb2025**
+- **Agent browsing** reads embedded frames, handles slow images, isolates tabs, respects IME input, and guards selectors #98078 #97996 #97283 #96058 #96252 #95770 by **@Minidoracat**, **@qiushi-dev**, **@AmoabaKelvin**
+- Read MiniMax, OpenCode Go, and Cursor usage through desktop browser sessions #89756 by **@brennanb2025**
+- **Rich Markdown fidelity** preserves $$, C++14, package versions, shell paths, formulas, spaces, and table row edits #77009 #77001 #78374 #76968 #95232 #95612 #95018 #96585 #95065 #97647 by **@zhengqiuyang**, **@Arnobrizwan**, **@furina1365**, **@qiushi-dev**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Markdown lists and outlines** refine links, checkbox bullets, Backspace merges, outline folds, and inline-math headings #78315 #78247 #77014 #96338 #96766 #96478 #95234 #97155 #55153 #96207 by **@Joaopedroaquino**, **@Matys1009**, **@Arnobrizwan**, **@JaviChulvi**, **@qiushi-dev**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Editor notes** paste Markdown, show line numbers, share notes across Rich and Code mode, and keep 未保存编辑 #95347 #79023 #96274 #90289 #86391 #95446 by **@jurentiancheng**, **@Laxenade**, **@PohTeyToe**, **@RickyYii**
+- **Previews** strip task boxes and alert markers, keep expanded details open, size PDFs, and add image zoom tooltips #97478 #97173 #96925 #95101 #96609 #97201 by **@XiaoBinGan**, **@olioDuan**, **@rivacortez**, **@kitkwok12**
+- **Syntax highlighting** handles tricky strings and heredocs in Scala, Kotlin, C#, Ruby, SQL, PHP, HCL, Rust, and XML #97638 #97605 #97617 #95193 #95241 #95219 #95463 #95461 #95657 by **@wasimrehman05**, **@schoeu**, **@Pr1p**
+- Make Toggle Line Comment work in Dockerfiles #97625 by **@kitkwok12**
+- **Go to Definition** finds more in Python, TypeScript, Rust, and Go, including aliased, BOM-config, and folder imports #97670 #97397 #97240 #96979 #95712 #95996 #94995 #96308 #95153 #95812 #95765 #95842 by **@sumithprabhu**, **@JoanDuarte**, **@furina1365**, **@JaviChulvi**, **@yohangwak**, **@nwparker**
+- **Go to Symbol** lists up to 6,000 symbols, includes property functions, and keeps object members on union types #97167 #97166 #96884 by **@freespace8**, **@kitkwok12**
+- **Editor saving and formatting** preserves edits during save, honors line endings in Undo/Redo, and avoids double extensions #97111 #96745 #97367 #95564 #95645 #96487 #96414 #93519 by **@JaviChulvi**, **@yohangwak**, **@qiushi-dev**, **@kitkwok12**, **@brennanb2025**, **@nwparker**
+- **Editor display** supports fonts like 0xProto, skips JSONL auto-quotes, opens SVGs as markup, and keeps active tabs #97869 #97597 #96933 #95814 by **@nivaldomcj**, **@qiushi-dev**, **@kitkwok12**
+- **Find in Files and search** support \A, bracketed routes, Japanese marks, Turkish casing, and quoted file paths #96646 #95630 #95196 #95624 #97871 #97094 #95856 #97514 #97459 #95918 #95510 #96247 by **@zxccvvb**, **@ShuaixinHuang**, **@furina1365**, **@JaviChulvi**, **@qiushi-dev**, **@williamscohen**, **@RickyYii**, **@kitkwok12**
+- **Editor focus and splits** restore focus, open results in the active split, sync multi-repo tabs, and save tree folds #95556 #95551 #96988 #96297 #95482 #52470 by **@emmpaul**, **@RickyYii**, **@kitkwok12**
+- **Toolbar and button tooltips** explain Back/Forward, tree collapse, and disabled Send, Create PR, Fix, and Resolve actions #97764 #97768 #96757 #96088 #96053 #96055 by **@olioDuan**, **@Pr1p**
+- **File UI polish** shows copy feedback in All Changes, backslash filenames, search workspaces, and hides stale badges #97762 #97305 #95559 #98201 by **@Rorke76753**, **@codelearner1024**, **@olioDuan**, **@RickyYii**
+- **Browser address bar and CLI** open local/Windows paths, handle #top and downloads, and log errors in browser console #97977 #96445 #96652 #97652 #95526 #95561 #95567 by **@rivacortez**, **@yohangwak**, **@RickyYii**, **@kitkwok12**
+- **Browser profiles and permissions** keep tab profiles, clean removed folders, and report unsaved extension/passkey choices #98122 #98100 #98089 #96436 #96443 #95738 by **@moolmin**, **@Pr1p**, **@nwparker**
+- **Server file links and search** keep large links in the clicked workspace and preserve project paths in results #71976 #97585 by **@gityeop**, **@nwparker**
+- **Page scrolling and focus** scroll unscrollable panels into view and refuse to focus disabled elements #95776 #95764 by **@qiushi-dev**
+- **Ignored files and submodules** stay protected across rebase, cherry-pick, and revert, and timed-out cleanups free locks #97632 #96316 #74940 #97851 #96260 #97708 by **@tengjiaozhai**, **@Lilykos**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Git branches and history** guard force pushes, detect more squash merges, clarify conflicts, and page past 100 commits #97327 #96691 #97498 #97590 #92465 #74937 #96266 #95625 #95606 #95485 by **@scmmm**, **@Lilykos**, **@XiaoBinGan**, **@kuldeeprajput-dev**, **@RickyYii**, **@kitkwok12**
+- **源码管理 diffs and staging** link agent notes to code, preview LFS PDFs, filter renames, and save unsent reviews #95459 #79020 #96567 #97338 #93723 #97291 #96231 #95963 #96181 #95477 #95475 by **@tengjiaozhai**, **@bbingz**, **@qiushi-dev**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Pull request display** keeps pages on failed refreshes, fits narrow sidebars, supports keyboard title edits, and cuts rescans #98086 #97856 #96603 #96290 #96108 #96634 #95492 #90171 by **@olioDuan**, **@Pr1p**, **@RickyYii**, **@brennanb2025**, **@nwparker**
+- **Pull request reviews and merges** explain Checking state, preserve summary indentation, and read colored review labels #97537 #73547 #95489 #96715 #97753 #95716 #70642 by **@kuldeeprajput-dev**, **@RickyYii**, **@kitkwok12**, **@brennanb2025**, **@nwparker**
+- **Checks and CI logs** retry failed details, open long server logs, keep real failures, and auto-expand the first failure #98205 #97541 #96462 #95903 #95203 #95907 #95107 #94920 by **@xiaoyuCR7**, **@furina1365**, **@JaviChulvi**, **@Pr1p**, **@qiushi-dev**, **@kitkwok12**, **@nwparker**
+- **GitLab integration** supports drafts, review permissions, non-default glab hosts, pipeline order, and child logs #70487 #84721 #95631 #97242 #97196 #96838 #95464 #95741 by **@Jeneidi**, **@zhengqiuyang**, **@Lilykos**, **@AmethystLiang**, **@olioDuan**, **@brennanb2025**, **@nwparker**
+- **Linear and GitHub issues** keep logins and attachments, change close reasons, name save buttons, and save labels with Enter #82632 #97098 #95552 #96178 #97221 #95959 #96641 by **@olioDuan**, **@JaviChulvi**, **@qiushi-dev**, **@nwparker**
+- **Task boards and dialogs** fit narrow windows, hide empty move menus, keep custom fields, and refine picker searches #95580 #96701 #96764 #96545 #96561 #96342 #95690 #96551 #97629 #93484 by **@kuldeeprajput-dev**, **@olioDuan**, **@Pr1p**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Cached checks and tree scanning** load TypeScript lazily, speed up tree snapshots, and apply layer rules to moves #94954 #94776 #94854 #94751 #95439 by **@nwparker**
+- Keep unrelated tools off the first desktop browser request #97462 by **@brennanb2025**
+- Prefer native alt in element grab #97466 by **@JaviChulvi**
+- Fall back from invalid image URLs #97444 by **@JaviChulvi**
+- Show the Shift shortcut only 当它 switches browsers #96483 by **@furina1365**
+- Preserve remote history removals across pane remounts #96547 by **@kuldeeprajput-dev**
+- Open WSL projects in a new VS Code window #95157 by **@AmethystLiang**
+- Return keyboard focus when a 源码管理 dialog closes #97857 by **@nwparker**
+- Let 宿主's result end a launch's working status when clocks differ #40307 by **@Pr1p**
+- Reset event coverage after stream timeout #97577 by **@JaviChulvi**
+- Accept output that finished 在…时 app was busy 在 Windows 上 #97187 by **@nwparker**
 
 #### Settings, updates, plugins & CLI {#v1-4-329-settings-updates-plugins-cli}
 
 Metered-network update deferral, Settings improvements, plugin updates, and CLI refinements.
 
-- Classify ordinary Windows file events without opening the changed file #98270
-- Keep a waiting terminal in worktree ps --since 当其 agent is not listed #98218
-- Keep the window open when a typed hook script can't be saved #98208
-- Hold a mirrored push while 另一桌面 is active on 宿主 #98353
-- Refuse to remove a worktree with edits git status hides #98124
-- Preserve cached user prompt on Notification hooks #98175
-- 防止a held Enterrunning code or publishing a skill #98057
-- Start serve through the CLI 当其 pairing name is also a command #98000
-- Delete a rejected hook helper 一次 Windows unlocks it #98033
-- Run shell cells with the notebook's own Python environment #97950
-- Track hydrated child timeline items per item key #97997
-- Recognize advertised URLs followed by CJK punctuation #98040
-- Fold Turkish I, typographic quotes, and final sigma in search #98053
-- Use the backend connection for desktop previews, download copies and pasted images #90388
-- Fold palette filter option search text #98050
-- List the owner-claim label so alerts do not count it as a request #98116
-- Preserve grapheme clusters when clipping words #98096
-- Flush interrupted Kimi assistant turns before follow-up user prompts #97870
-- Redact a token passed as its own argument after a credential flag #97836
-- Show a question's choices and a report's outcome in the orchestration inbox #97878
-- Let fixed-width buttons grow with their label #97755
-- Read the retried message at admission in the reset retry test #98094
-- Show when a project group's script is copied #97757
-- Split backend session setup and connection lifecycle from startup #98014
-- Write token counts with the app language's decimal separator #97885
-- Detect non-marketplace plugin repo moves and include build secrets in VM recipe trust #94746
-- 防止a held keyconfirming a destructive action #97916
-- Show the owner requests for access from Microsoft Teams #97939
-- Give the four WSL 发行版 dropdowns an accessible name #97783
-- List direct endpoints without waiting for a route refresh #97978
-- Prevent zooming into saved scans without folder details #97749
-- Exclude failed scans from the Deletable filter #97814
-- Cancelling a sign-in early no longer ends another computer's sign-in #97833
-- Drop a PR's name and note 当 project changes #97801
-- Split backend runtime control dispatch from startup host #97927
-- Show the orca.yaml question in the Space window #97722
-- Exit 1 when 工作区清理 run fails #97673
-- Send terminal theme search results to 终端 theme picker #97746
-- Keep a default server switch when another setting is saved #97717
-- Show no next run for automations of a paused bot #97703
-- Save the OpenCode Go API key with Enter #97738
-- Find DSH Desktop in a custom Windows install folder #97646
-- Hide the previous Grok login’s usage when a plan can’t be shown #97125
-- Guard settings migrations and salvage corrupt profile settings on startup #97280
-- Refuse a write whose --api-url has no value #97587
-- Report when MCP status refresh fails #97655
-- Let plugin startup provide desktop actions and save callbacks #90541
-- Match folded text in Gmail subject and label rules #97483
-- Recognize PowerShell LiteralPath assignments #97536
-- Export names again that active pull requests import #97687
-- Let a cancelled clone be tried again 在 macOS 上 与 Linux #95323
-- Leave app update controls out of the web client #94811
-- 防止saying "No branches found." when branch search fails in Branchpicker #95460
-- Match Turkish-cased, typographic and Greek-final-sigma text in board search #97472
-- Keep the pop-out board filled with more than 500 projects #97567
-- Sort CNY and CN¥ amounts by value #97310
-- Open a terminal from Manage sessions with the keyboard #97191
-- Say why the list is empty when 宿主 is away #94966
-- Show why Send to support is disabled #96939
-- 避免the first backend media previewloading unrelated desktop code #97445
-- Report host update distribution and probe exact release manifest #58628
-- Keep a backslash at a line end in single quotes #97344
-- Refresh syntax revisions for sibling grammars #97354
-- Join opening backticks and a split `in` without a semicolon #97235
-- Keep imported themes with colliding names separate #97333
-- Waits that end on abort handle a late failure #97388
-- Show per-machine checkout counts on multi-checkout Settings project rows #60001
-- Keep "asked to continue" above the reply it started #94879
-- Leave Send Feedback out of the web client #94806
-- Accept a pasted git clone command and a forge address without https #95330
-- Let worker mail through an unaccepted prompt suggestion #95109
-- Keep unread replies in the inbox while a queued turn runs #97250
-- Run every CLI command from the packaged Linux app binary #97320
-- Warn in the recipe doctor when a recipe setting is ignored #96213
-- Name the action that loses a shortcut while recording #95528
-- Keep Windows workspaces out of the Orca installation #92666
-- Join cmd.exe `^` line continuations #97156
-- Link the OpenCode Go and MiniMax labels to their fields #97199
-- Open a 已配对服务器's workspace on this computer with worktree activate #52554
-- Apply the community catalog policy to GitHub SSH-over-443 URLs #97130
-- Keep Updated and Expires labels current 在…时 page is open #97128
-- Keep running work when a clicked update finishes downloading #97219
-- Isolate direct provider owners in Electron --serve #96064
-- Keep the first column's heading in tables #86287
-- Use the fast process helper again when running Orca from source on a Mac #96139
-- Say when a pairing link cannot be read #94795
-- Use the shared "Copied" state in the check log's copy button #97246
-- Look only at the drafts that use a picture 当它 is cleaned up #97226
-- Stop suggesting unrelated flags for a mistyped CLI flag #97231
-- Copy the selected file's path after a click opens it #97220
-- Refuse an empty worktree set --workspace-status #92472
-- Preview a folder group's current setup script 在…时 dialog is open #97105
-- Show a folder group's current hook scripts on its open page #97061
-- Draw the Windows tray icon at the display's scale #97210
-- Fail at 一次 when a server-only install has no app to open #94885
-- Say when 文件夹 given to repo add does not exist #94889
-- Name the current settings pages in Discord and AI text messages #95729
-- Protect secrets after empty labels in crash reports and logs #96934
-- Suggest path: for a UNC worktree selector that was not found #97085
-- Unquote a pasted Windows path in Workspace directory #97103
-- Make the Linear comments example in the help print the comments #90922
-- Keep commands in nested subshells apart when joining lines #97046
-- Don't pad short rows when an empty value is written to a blank cell #97023
-- Show the latest occurrence of a folded 自动化运行 #97006
-- Keep Orca usable 当 command connection fails #90830
-- Ignore a standalone dash or ampersand beside real words #96967
-- Redact profile names with spaces in crash reports #96815
-- Ignore IME composition keys in project variable fields #96940
-- Sort space-padded currency amounts by value #96908
-- Join PowerShell backtick line continuations #96761
-- Say 当 Orca is reconnecting if its core process stops #94042
-- Rank paths that contain the typed folder/file first #96803
-- Count a folded group room 一次 in the session total #96780
-- Handle YAML document headers in DSH patch files #96863
-- Finish updates where the old uninstaller crashes as it exits #94372
-- Redact the secret on the line after an empty credential label #95673
-- Import a cmux.json that has comments or trailing commas #96664
-- Show help for -h after a flag that takes a value #96742
-- Clean up failed synchronous snapshot writes #96750
-- Leave a blank code cell unnumbered after it runs #96772
-- Show keyboard focus on two buttons that hid it #96643
-- Keep line breaks in a pasted project variable or secret #96405
-- Bound wrapped OSC link ranges #96621
-- 避免a reloaded filejumping ahead of the last opened one #96620
-- Save usage API keys with Enter #96636
-- Keep Manage Sessions current after a kill #96598
-- Respect the proxy for runtime downloads and keep progress current #90647
-- Say when Keep open or Allow auto-close could not be sent #96420
-- Stop showing a deleted worktree as a live parent #96511
-- Keep tab-separated rows intact after clearing a column heading #96543
-- Translate the Global label on the quick commands scope button #96549
-- Keep the next spreadsheet cell out of Linear view IDs #96536
-- Keep Fit when scrolling can't move a fitted image #96439
-- Rank a command first 当 query is its exact title #96394
-- Point terminal senders to the live handle in agent show --json #96638
-- Keep the custom shell field open 在其…时 path is cleared #96476
-- Reopen a window on the display it was maximized on #96326
-- Open Settings when a saved project is missing its path #96340
-- Send file open and file diff paths with forward slashes 在 Windows 上 #96353
-- Say 当 --agent given to orca search does not exist #96367
-- Select a dotted folder's whole name when renaming #96362
-- Keep backticks inside text formatted with the Code button #96243
-- Let a double-tap shortcut open Settings search #96287
-- Start ZCode 在 Windows 上 当它 is installed under Program Files #96313
-- Reveal the last used command when reopening a short 溢出 menu #96200
-- Keep a process substitution that opens at line end valid #96203
-- Highlight the exact typed font so Enter picks it #96194
-- Keep the runtime store lock 当其 answer is lost #96212
-- Match canonically equivalent Unicode paths in command searches #96167
-- Strip Qoder alternate full-access spellings #96179
-- Save automatic switching choices by provider on each host #87581
-- Yield during catalog validation and skip redundant snapshot re-validation #89977
-- Let Jira filter, project location, and passkey dialogs scroll in small windows #96126
-- Look 一次 more at who may ask right before a waiting message starts the assistant #96120
-- Rank an exact nested filename above longer names #96131
-- Leave Base64 padding out of the shown file size #96133
-- Say 当 fleet gate cannot see the backend or launch refusals #96188
-- Measure the app store in the fleet gate again #96160
-- Use the desktop network session for backend usage limit checks #89947
-- Release desktop core startup cache memory #90416
-- Hide 侧栏 update row 在…时 card shows #73860
-- Reuse the desktop app’s compiled code in the core #90328
-- Rank the literal relative path before case and Unicode variants #96023
-- Regenerate hosted review property caller permissions #96028
-- Move four file and page helpers to 文件夹s that do that job #96010
-- List a bot's skills 在首条消息之前 #95960
-- Keep words apart when pasting several lines into a one-line field #95953
-- Recognize custom skin prompt symbols for wake-ups #93948
-- Treat cancelled and aborted OpenCode child statuses as ended in relay continuations #95213
-- Report new exports that only their own file uses #95835
-- Evict damaged cached Linux deb/rpm packages on recovery failure #95789
-- Show ready label in Settings for downloaded Linux packages #95771
-- A small Slack plugin as an example #92682
-- Match Turkish-cased, typographic and decomposed text in plugin list search #95912
-- Show stack errors when Checks opens a newly created pull request #90220
-- A direct chat that somebody joins closes, and typed answers without buttons #92793
-- Keep multi-line arithmetic one expression when joining lines #87065
-- Let Undo take back formatting and picked names in pull request comments #95786
-- Stop showing a next run for automations that are turned off #95360
-- Name a paired project's window 在…之后 project #95229
-- Honor an empty subject when revising a Gmail draft #95264
-- Stop the hidden spinner of the Create button #95271
-- Reject blank recurrence rules on calendar create #95242
-- Keep focus in session search after clearing the query #95268
-- Issue status menu: mark the real close reason #95586
-- Report a broken orca-plugin.json as invalid, not missing #95570
-- Set isTeamOverall when disabled plan pool falls back to overall #95719
-- Set isTeamOverall when disabled plan pool falls back to overall #95719
-- Find a project's variables, secrets and repositories by name #95534
-- Recognize runtime link names dated in non-ASCII digits #95671
-- Emit ok:false and stderr error line for unconfirmed --full releases and stops #54093
-- Keep Quick Command drafts through 已配对服务器 restarts #95654
-- Settle Review scans from the main window #95647
-- Return the keyboard after a cancelled create or delete #95554
-- Show files made before the first file watch is up #95572
-- Scroll to a search result 一次 its closed section has opened #95541
-- Open the real switch when searching for closing terminals #95530
-- Keep the keyboard in the file list after deleting an open file #95444
-- Refresh the Checks panel after linking another pull request or merge request #94996
-- Stop saying no shared artifacts while loading or after a load error #95423
-- Stop locking ZCode's files so its Windows update works #95704
-- Split the Cloud VM settings page into its three parts #95457
-- Give the close-as-duplicate picker its own search state #95447
-- Save only the imported setup, not the project's whole old settings #95403
-- Accept a pasted pairing code with line breaks or quotes #94768
-- Refresh the rollback version 当 installed content changes #95155
-- Bring the files of a message to the assistant #89968
-- Put a sign on the question 在…时 assistant works #89966
-- Allow static text in icon theme SVGs and reject empty icons #95478
-- Send file listings, watch events and transcript pages directly to windows #89664
-- Skip automatic opening when review creation starts 在后台 #95245
-- Report source files that the app never reaches #95209
-- Show the server's own folder in Worktree location #94972
-- Remove eighteen exports that only tests still called #95170
-- Decouple cloud computer handlers from Electron #90529
-- Pass host dependencies into plugin IPC registration #90327
-- Pass the Electron request transport to the desktop HTTP helper #90174
-- Defer automatic background downloads on metered networks #94754
-- Save only the setup script, not the project's whole old settings #95112
-- Expand ~ in the paths given to project and file options #94838
+- **Updates and downloads** defer auto-downloads on metered networks, keep running work, and handle exiting uninstallers #94754 #97219 #58628 #94372 by **@RafalOfficial**, **@brennanb2025**, **@nwparker**
+- **Linux package updates** evict damaged deb/rpm caches, show ready labels, hide duplicate rows, and update rollback versions #95789 #95771 #73860 #95155 by **@Ebony-Vinyl**, **@zxccvvb**, **@brennanb2025**
+- **Desktop backend performance** routes media and usage through the backend, frees startup cache, and reuses compiled code #90388 #97445 #89947 #90416 #90328 by **@brennanb2025**
+- **Direct window streaming** sends listings, watches, and transcripts directly and shows reconnecting state when core stops #89664 #90830 #94042 by **@brennanb2025**
+- Save automatic account switching choices by provider on each host #87581 by **@brennanb2025**
+- **Plugins and VM recipes** add startup desktop actions, detect repo moves, include build config in trust, and add a Slack example #90541 #94746 #92682 #95570 #90327 by **@Jinwoo-H**, **@RickyYii**, **@brennanb2025**, **@nwparker**
+- Open a 已配对服务器's workspace on this computer with worktree activate #52554 by **@max8v**
+- **Settings pages** split Cloud VM settings, show per-machine checkout counts, keep default switches, and refine shortcuts #95457 #60001 #96340 #94972 #97717 #96476 #96287 #95530 #95528 by **@itokaytech-eason**, **@RickyYii**, **@kitkwok12**, **@brennanb2025**, **@nwparker**
+- **Settings migrations and scripts** salvage profile settings, preserve existing project configs, and preview group hook scripts #97280 #95403 #95112 #97061 #97105 by **@brennanb2025**, **@nwparker**
+- **Themes, fonts, and accessibility** separate colliding themes, highlight typed fonts, label WSL dropdowns, and show focus #97333 #97746 #96194 #95478 #97783 #96643 #97755 #96549 by **@AmethystLiang**, **@olioDuan**, **@Pr1p**, **@rivacortez**, **@kitkwok12**
+- **Search and ranking** fold Turkish, Greek, typographic, and Unicode paths and rank exact titles and filenames first #98053 #98050 #97483 #95912 #97472 #96167 #96394 #96023 #96131 #96803 #98096 by **@houswy**, **@wasimrehman05**, **@furina1365**, **@williamscohen**, **@kitkwok12**
+- **Number and text formatting** localize token decimals, sort currency values, trim Base64 padding, and keep pasted line breaks #97885 #97310 #96908 #96133 #96405 #95953 #96940 by **@Bleach4Ever**, **@JoanDuarte**, **@JaviChulvi**, **@yohangwak**, **@kitkwok12**, **@nwparker**
+- **Keyboard safety and focus** block held-key confirms, restore focus after cancels, and scroll to opened search results #98057 #97916 #95554 #95268 #95444 #97191 #95541 by **@olioDuan**, **@Pr1p**, **@RickyYii**, **@nwparker**
+- **Dialogs and UI polish** scroll small dialogs, reveal last commands, show copy states, and reopen maximized displays #96126 #96200 #97128 #95271 #95423 #97757 #97246 #97722 #96326 by **@olioDuan**, **@Pr1p**, **@qiushi-dev**, **@kitkwok12**, **@nwparker**
+- **Web client cleanup** omits desktop app update controls and Send Feedback #94811 #94806 by **@RickyYii**
+- **Usage API keys** save OpenCode Go, MiniMax, and usage keys with Enter, link labels, and clear unavailable Grok usage #97738 #96636 #97199 #97125 by **@moolmin**, **@olioDuan**, **@brennanb2025**
+- **Diagnostics and logs** omit tokens after credential flags, empty credential labels, and spaced profile names #97836 #96934 #95673 #96815 by **@Pr1p**, **@rivacortez**, **@AmoabaKelvin**
+- **CLI commands and errors** run from Linux packages, clarify missing folders or agents, and tighten flag validation #97320 #98000 #94885 #97673 #97231 #96742 #97587 #92472 #94889 #96367 #54093 #97085 #90922 by **@SeungWoonSong**, **@AmethystLiang**, **@rivacortez**, **@qiushi-dev**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **CLI agent and worktree tracking** keeps waiting terminals in worktree ps, surfaces live handles, and guards hidden edits #98218 #96638 #98124 #96511 by **@HaseebUllahButt**, **@itokaytech-eason**, **@tengjiaozhai**, **@AmoabaKelvin**
+- **CLI path and input parsing** expands ~, accepts pasted clone commands and pairing codes, and normalizes Windows slashes #94838 #95330 #94768 #97103 #96353 by **@rivacortez**, **@RickyYii**
+- **Shell parsing** joins PowerShell, cmd.exe, and subshell continuations and handles LiteralPath and trailing backslashes #96761 #97156 #97046 #97235 #97344 #87065 #96203 #97536 #95671 #96967 by **@WellyXY**, **@Lilykos**, **@JaviChulvi**, **@yohangwak**, **@kitkwok12**, **@nwparker**
+- **Downloads, recipes, and imports** honor download proxies, flag ignored recipe settings, and parse commented cmux.json #90647 #96213 #96664 #97130 #96179 by **@waihungho**, **@tengjiaozhai**, **@XiaoBinGan**, **@JaviChulvi**, **@brennanb2025**
+- **Windows support** speeds up file events, scales tray icons, unlocks hook helpers, and locates DSH and ZCode installs #98270 #97210 #98033 #92666 #97646 #96863 #96313 #95704 by **@YichengQiao**, **@ShuaixinHuang**, **@XiaoBinGan**, **@JaviChulvi**, **@nwparker**
+- **macOS 与 Linux polish** lets cancelled clones retry and restores the fast process helper 在 macOS 上 source builds #95323 #96139 by **@RickyYii**, **@brennanb2025**
+- **Orchestration inbox** shows question choices and outcomes, queues unread replies, passes message files, and checks access #97878 #95109 #97250 #94879 #96780 #95960 #89968 #89966 #96120 by **@zan22ye**, **@ShuaixinHuang**, **@Lilykos**, **@XiaoBinGan**, **@Jinwoo-H**, **@qiushi-dev**, **@brennanb2025**
+- **Automation and pairing notices** hide paused next runs, surface Teams requests, and hold mirrored pushes when active #97703 #95360 #97006 #97939 #98116 #92793 #95729 #94795 #97833 #98353 by **@2748109647**, **@ericweichun**, **@Jinwoo-H**, **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Boards, PRs, and projects** scale boards past 500 projects, support Undo in PR 评论s, and refresh linked Checks #97567 #95534 #97801 #94996 #90220 #95786 #95586 #95447 #95460 #94966 by **@schoeu**, **@bbingz**, **@Pr1p**, **@qiushi-dev**, **@RickyYii**, **@brennanb2025**, **@nwparker**
+- **Notebooks, spreadsheets, and tables** use notebook Python in shell cells, keep table headers, and protect row structure #97950 #96772 #86287 #97023 #96543 #96536 by **@zehalor**, **@JoanDuarte**, **@yohangwak**, **@kitkwok12**, **@nwparker**
+- **File list updates** show pre-watch files, preserve recency on reloads, copy opened paths, and select dotted folder names #95572 #96620 #97220 #96362 by **@RickyYii**, **@kitkwok12**, **@nwparker**
+- **Saved scans and media** guard empty scan zooms, filter failed scans, keep fitted images, and tidy picture cleanup #97749 #97814 #96439 #97226 #95647 by **@kuldeeprajput-dev**, **@kitkwok12**, **@brennanb2025**
+- **Links with CJK and OSC** recognize URLs before CJK punctuation and bound wrapped OSC link ranges #98040 #96621 by **@jadelike-wine**, **@JaviChulvi**
+- **Backend lifecycle** splits setup and dispatch from startup, isolates --serve owners, and keeps runtime locks safe #98014 #97927 #96064 #96212 #90529 #90174 #97978 #89977 #96750 #97388 by **@furina1365**, **@JaviChulvi**, **@brennanb2025**, **@nwparker**
+- **Kimi and OpenCode relays** flush interrupted Kimi turns and treat cancelled or aborted OpenCode children as ended #97870 #95213 by **@xiaoyuCR7**
+- **Hooks** preserve cached user prompts on Notification hooks and keep windows open when a hook script fails to save #98175 #98208 by **@xiaoyuCR7**, **@nwparker**
+- **Sessions and MCP status** update Manage Sessions after kills, report MCP errors, and keep Quick Command drafts #96598 #97655 #95654 #95229 by **@kuldeeprajput-dev**, **@JaviChulvi**, **@RickyYii**
+- **Google Workspace connectors** honor empty Gmail draft subjects and reject blank calendar recurrence rules #95264 #95242 by **@YunZhouDev**
+- **Exports and code checks** align exports, remove unused ones, organize helpers, and maintain unreachable-file checks #97687 #95170 #96010 #95209 #95835 by **@nwparker**
+- **Backend and launch metrics** keep app store and refusal measurements visible #96188 #96160 by **@nwparker**
+- Show why Send to support is disabled #96939 by **@rivacortez**
+- Keep backticks inside text formatted with the Code button #96243 by **@kitkwok12**
+- Recognize custom skin prompt symbols for wake-ups #93948 by **@feltrindavide**
+- Set isTeamOverall when disabled plan pools fall back to overall #95719 by **@xiaoyuCR7**
+- Track hydrated child timeline items per key #97997 by **@xiaoyuCR7**
+- Refresh syntax revisions for sibling grammars #97354 by **@JaviChulvi**
+- Regenerate hosted review property caller permissions #96028 by **@brennanb2025**
+- Read the retried message at admission #98094 by **@nwparker**
+- Skip automatic opening when review creation starts 在后台 #95245 by **@AmethystLiang**
+- Say when Keep open or Allow auto-close could not be sent #96420 by **@nwparker**
 
 #### Translations {#v1-4-329-translations}
 
 Localization updates across supported languages.
 
-- Use bölme for split pane actions in Turkish #98348
-- Use ё in Russian в неё #98349
-- Use PR 而不是 拉取请求 in Simplified Chinese desktop #98308
-- Translate the Slack workspace limit error for bots in all 10 languages #98247
-- Use 合併請求 for merge request in Traditional Chinese #98316
-- Use PR 而不是 拉取请求 in Simplified Chinese mobile #98279
-- Follow the computer's 12-hour or 24-hour clock choice #50862
-- Use bölme for 聊天窗格 in Turkish quick actions #98228
-- Use MR 而不是 マージリクエスト in Japanese mobile #98240
-- Use Arbeitsbereich for Orca workspaces in German #98227
-- Use masculine agreement for pull request in Spanish mobile #98188
-- Use SSH-сервер 而不是 SSH-хост in Russian #98158
-- Use pull request 而不是 solicitud de extracción in Spanish mobile #98157
-- Use masculine agreement for pull request in Spanish desktop #98200
-- Use worktree for a Git worktree in Portuguese #98031
-- Use worktree in Spanish mobile branch choice title #98118
-- Use skill 而不是 compétence in French #98114
-- Use oturum aç for sign in in Turkish #98028
-- Use incele for review in Turkish #98029
-- Use PR 而不是 풀 리퀘스트 in Korean task views #98032
-- Use PR 而不是 プルリクエスト in Japanese #98067
-- Use Bereich for split panes in German #98075
-- Use 工作区 而不是 工作空间 in Chinese worktree palette #98072
-- Use merge request consistently in French GitLab notices #98069
-- Use French guillemets for quotes in visible UI #98070
-- Use branch 而不是 ramificação in Portuguese source control #98030
-- Use задача for Jira and Linear tickets in Russian #98011
-- Use 워크스페이스 而不是 작업 공간 in Korean #98009
-- Translate CMD Prompt in Spanish mobile shell picker #97938
-- Translate the Slack posting error message in all 10 languages #97903
-- Use worktree for a Git worktree in French #98010
-- Translate the Session & cookies label in French #98007
-- Use Taiwan 儲存 wording in Traditional Chinese #98008
-- Use branch in Turkish desktop 而不是 dal #97944
-- Use sorun for Jira issues in Turkish skill description #97955
-- Restore the 30-skill example in Chinese share-skills copy #97964
-- Use branch in Turkish mobile 而不是 dal #97947
-- Translate the start page blocked bot mention hint in all 10 languages #97967
-- Translate the unknown values in Port details #97715
-- Translate the pull request sidebar changes pane texts in all 10 languages #97734
-- Use neutral German phrasing in PR merge status message #97697
-- Translate the pull request status change error messages in all 10 languages #97694
-- Translate the project checkout machine labels in settings in all 10 languages #97560
-- Use запрос на слияние for remaining Russian merge requests #97366
-- Use repository and repo in Turkish per the glossary #97335
-- Fold locale and typographic text in list search #97443
-- Translate the Conductor workspace status labels in es and pt #97422
-- Use repository and repo in Turkish mobile per the glossary #97348
-- Follow the zh-Hant glossary for account, computer and bot wording #97263
-- Translate the native 聊天上下文 usage source labels in all 10 languages #97228
-- Name the Chat & voice settings page in onboarding and dictation messages #93482
-- Point messages to where the controls are now #95827
-- Use the current button and setting names in messages #95788
-- Name the Remote hosts settings page in remote browser messages #93499
-- Fix Spanish strings that say usted, were left in English or use the wrong word #96855
-- Use tú in Spanish error notices, as the rest of the app does #96331
-- Say Eliminar and Desanclar consistently in Spanish #96144
-- Translate the mobile chat outdated CLI notices in all 10 languages #96046
-- Translate the pull request sidebar checks labels in all 10 languages #96026
-- Translate the WSL server status and PR diff labels in all 10 languages #96005
-- Add the two missing pane header menu strings in 8 locales #95472
-- Reuse the locale subscription in Home bot rows #95833
-- Add 4 missing Simplified Chinese translations #95180
-- Call the workspace "Open in" menu 打开方式 in Simplified Chinese #95206
-- Clarify desktop agent permissions and bot host in zh #95731
-- Use пул-реквест for Russian GitHub pull requests #95730
-- Translate customCliUnavailable + usage 状态栏 keys in all 10 locales #95253
-- Translate Native Chat CLI version notices in all locales #95676
-- Use neutral German phrasing in session option errors #95703
-- Match two Traditional Chinese labels to the text around them #95725
-- Restore the missing clause in German equalize splits notice #95608
-- Use запрос на слияние consistently in Russian GitLab notices #95600
-- Translate the Other account usage row label in all locales #95525
-- Fix two Simplified Chinese mistranslations 在移动端 #95038
-- Add 14 missing Traditional Chinese translations and update 1 outdated message in ten languages #94946
+- Follow the computer's 12-hour or 24-hour clock choice #50862 by **@pbzweihander**
+- **New translations across locales** cover Slack limits, bot hints, PR sidebar and checks, CLI notices, and usage labels #98247 #97903 #97967 #97734 #96026 #97694 #97560 #97228 #95676 #96046 #96005 #95525 #95253 #95472 by **@Jackzigen**, **@yohangwak**, **@williamscohen**
+- **Updated UI references** point messages to current settings pages, buttons, and relocated controls #93482 #93499 #95827 #95788 by **@ericweichun**, **@olioDuan**
+- **Simplified Chinese** uses PR and 工作区 consistently, updates Open in wording, adds missing strings, and fixes two mistranslations #98308 #98279 #98072 #97964 #95731 #95206 #95180 #95038 by **@aiwenyidemaoqingnian**, **@xqj0423**, **@Minidoracat**, **@williamscohen**
+- **Traditional Chinese** uses 合併請求 and Taiwan 儲存 wording, follows the glossary, and adds 14 missing strings #98316 #98008 #97263 #95725 #94946 by **@ericweichun**, **@Minidoracat**, **@williamscohen**
+- **Turkish** aligns terminology for bölme, oturum aç, incele, sorun, branch, and repository/repo across desktop and mobile #98348 #98228 #98028 #98029 #97955 #97944 #97947 #97335 #97348 by **@williamscohen**
+- **Spanish** uses pull request, worktree, tú, Eliminar, and Desanclar consistently and translates CMD Prompt #98157 #98200 #98188 #98118 #97938 #96331 #96144 #96855 by **@codentide**, **@rivacortez**, **@williamscohen**
+- **Russian** uses ё in в неё, SSH-сервер, задача, запрос на слияние, and пул-реквест consistently #98349 #98158 #98011 #97366 #95600 #95730 by **@williamscohen**
+- **French** adopts skill, worktree, merge request, guillemets, and translates Session & cookies #98114 #98010 #98069 #98070 #98007 by **@williamscohen**
+- **German** uses Arbeitsbereich and Bereich, neutral phrasing in errors, and restores a missing splits notice clause #98227 #98075 #97697 #95703 #95608 by **@williamscohen**
+- **Japanese** uses MR 在移动端 and PR for pull requests #98240 #98067 by **@williamscohen**
+- **Korean** uses PR in task views and 워크스페이스 for workspaces #98032 #98009 by **@williamscohen**
+- **Portuguese** uses worktree for Git worktrees and branch in 源码管理 #98031 #98030 by **@williamscohen**
+- Fold locale and typographic text in list search #97443 by **@williamscohen**
+- Translate the unknown values in Port details #97715 by **@Minidoracat**
+- Translate the Conductor workspace status labels in es and pt #97422 by **@williamscohen**
+- Reuse the locale subscription in Home bot rows #95833 by **@AmethystLiang**
 
 ### 新贡献者 {#v1-4-329-contributors}
 

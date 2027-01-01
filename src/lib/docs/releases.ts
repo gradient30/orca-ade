@@ -16,7 +16,7 @@ export const RELEASES: ReleaseNote[] = [
     "dateLabel": "2026年12月31日",
     "title": "Edit diffs 在聊天中, a new look 在移动端, Linux servers …",
     "highlights": [
-      "详见下方完整中文日志。"
+      "Thank you to everyone in our community for supporting Orca in 2026. Every piece of feedback, every share, and every moment you spent with us kept us going. We wish you all a wonderful 2027!"
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.329",
     "href": "/docs/changelog#v1-4-329"
