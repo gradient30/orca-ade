@@ -1,7 +1,7 @@
 {
   "capturedAt": "2027-01-02",
   "officialRef": "main",
-  "docsTreeSha": "ef37d628b9ef956cf8b8c2548446b533169b5a33",
+  "docsTreeSha": "5150e4f5b0763b3dfc697c9b1aa359185910250d",
   "docs": [
     {
       "slug": "activity",
@@ -134,8 +134,8 @@
       "section": "browser",
       "kind": "official",
       "officialPath": "docs/site/content/docs/browser/overview.mdx",
-      "size": 10912,
-      "lastSeenSha": "56d33cf41699e9f93ffdabd34c377dc7ab115dd5",
+      "size": 12659,
+      "lastSeenSha": "8f72f5da39e839195dc2075624f97fafc864c6a6",
       "translatedAtSha": "5edb40f296299ba354e8cbf8dff65d24be786a6e"
     },
     {
@@ -188,8 +188,8 @@
       "section": "cli",
       "kind": "official",
       "officialPath": "docs/site/content/docs/cli/reference.mdx",
-      "size": 48064,
-      "lastSeenSha": "45bdfe4e61bf1a6479153dd1334a9a34fa2e1a11",
+      "size": 48480,
+      "lastSeenSha": "1051e09b61fa4747b3296c8ab5b04a21e31a8bae",
       "translatedAtSha": "63ebcf7baa035812ac6c09ccadd979396b61ae16"
     },
     {
@@ -224,8 +224,8 @@
       "section": "editing",
       "kind": "official",
       "officialPath": "docs/site/content/docs/editing/markdown.mdx",
-      "size": 5646,
-      "lastSeenSha": "abee71107331b616140cedc84ea2ee743900e04a",
+      "size": 5801,
+      "lastSeenSha": "53da0d9be86a13403e6605210a5c33cf2fb8225c",
       "translatedAtSha": "32869df4e0793c1a6ccd1cc727c9240e719c7cfd"
     },
     {
@@ -287,8 +287,8 @@
       "section": "mobile",
       "kind": "official",
       "officialPath": "docs/site/content/docs/mobile.mdx",
-      "size": 27853,
-      "lastSeenSha": "5e45c1b37bed4774118bb199386376c9f3ec187f",
+      "size": 27746,
+      "lastSeenSha": "157285475a0be7c8170cab3e451a88861fd1d4ed",
       "translatedAtSha": "0955a8aa879c98c659d17f2aa06dcfb8648ea47e"
     },
     {
@@ -305,8 +305,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/orca-yaml.mdx",
-      "size": 19978,
-      "lastSeenSha": "70aea163eb2ac4a76efca92513ea13cf5640f1b4",
+      "size": 20663,
+      "lastSeenSha": "78a95177206398b8180b3e00f53c1c864e62c5d5",
       "translatedAtSha": "0cc790121b2f113388c3ceca75967a0899cf784e"
     },
     {
@@ -332,8 +332,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/tabs-panes-splits.mdx",
-      "size": 4868,
-      "lastSeenSha": "1bbfe4671aa3b80745acfae3839ad98faefc3617",
+      "size": 4896,
+      "lastSeenSha": "2da96ebe485f7b211cb8934d99475bf0c3eb394d",
       "translatedAtSha": "b7cb69a531e9debbc5419b90156d7b4fe346d6f0"
     },
     {
@@ -476,8 +476,8 @@
       "section": "settings",
       "kind": "official",
       "officialPath": "docs/site/content/docs/settings.mdx",
-      "size": 50731,
-      "lastSeenSha": "23f4e0d94bb4b7585a67a7006e656928636ec1ca",
+      "size": 50855,
+      "lastSeenSha": "97db205ce17471ddd66d776ebe6edf9f199181fe",
       "translatedAtSha": "652b4d6ea661f88216540f4c48eab4e06544d669"
     },
     {
@@ -503,8 +503,8 @@
       "section": "terminal",
       "kind": "official",
       "officialPath": "docs/site/content/docs/terminal.mdx",
-      "size": 20685,
-      "lastSeenSha": "2dd078ab660150e0713706923dec8795ee50bcd0",
+      "size": 20694,
+      "lastSeenSha": "fa0609a63ad3da77ed665c1bea4a07831ec2ceab",
       "translatedAtSha": "f76e7a172dc1971830ba7ca704fb4146b50ea130"
     },
     {
@@ -575,8 +575,8 @@
       "section": "model",
       "kind": "official",
       "officialPath": "docs/site/content/docs/model/multi-repo-projects.mdx",
-      "size": 6792,
-      "lastSeenSha": "226dd7076b256fe3238fa99bbec9d5f88d8881dc",
+      "size": 6796,
+      "lastSeenSha": "22369976b0a66bdd01273faf9343aa24cf0b11bb",
       "translatedAtSha": null
     },
     {
@@ -680,6 +680,13 @@
     }
   ],
   "releases": [
+    {
+      "tag": "v1.4.330",
+      "publishedAt": "2027-01-02",
+      "lastSeenBodySha": "d58a68a816eb",
+      "translatedAtBodySha": null,
+      "yanked": false
+    },
     {
       "tag": "v1.4.329",
       "publishedAt": "2026-12-31",

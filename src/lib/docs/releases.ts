@@ -11,6 +11,19 @@ export type ReleaseNote = {
 /** Latest 5 desktop releases. Refreshed by scripts/sync-releases.ts from GitHub. */
 export const RELEASES: ReleaseNote[] = [
   {
+    "tag": "v1.4.330",
+    "date": "2027-01-02",
+    "dateLabel": "2027年1月2日",
+    "title": "Welcome to 2027, and to our …",
+    "highlights": [
+      "Welcome to 2027, and to our first Orca release of the year. Thank you to everyone in our community for building with us. Your feedback, ideas, and contributions shape every release, and we can't wait to share what comes next. We wish you a wonderful year ahead!",
+      "> 💡 **Tip:** Grab elements and annotate live pages in Orca's browser. Open your local app or any site in a browser tab and click **Annotate, grab or draw** to pick a page element, leave notes, or mark up a screenshot. Choose **Send** to pass it all straight to an existing or new agent.",
+      "> <img src=\"https://github.com/stablyai/orca/releases/download/v1.4.330/browser-annotate-tip.png\" alt=\"Mockup of a note on a page button in Orca's browser, with the Annotate, Grab and Draw tools\" width=\"300\" />"
+    ],
+    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.330",
+    "href": "/docs/changelog#v1-4-330"
+  },
+  {
     "tag": "v1.4.329",
     "date": "2026-12-31",
     "dateLabel": "2026年12月31日",
@@ -57,19 +70,6 @@ export const RELEASES: ReleaseNote[] = [
     ],
     "url": "https://github.com/stablyai/orca/releases/tag/v1.4.326",
     "href": "/docs/changelog#v1-4-326"
-  },
-  {
-    "tag": "v1.4.324",
-    "date": "2026-12-27",
-    "dateLabel": "2026年12月27日",
-    "title": "GitHub tasks to bots, more obvious agent-control…",
-    "highlights": [
-      "Kick off a bot to work on a GitHub issue or pull request straight from the **Tasks** page. You can also spot browser tabs Agent is driving at a glance and save workspace videos to your Android gallery.",
-      "> 💡 **Tip — Speed up terminal typing on 远程服务器:** Open **Settings → Terminal → Terminal interaction** and set **Predict typing in remote terminals** to **Auto**.",
-      "> 💡 **Tip — Let Agent use Orca's browser:** In **Settings → Browser → Agent browser use**, install the **Browser Use skill**. Then ask Agent to open your local app in Orca's browser and test a flow."
-    ],
-    "url": "https://github.com/stablyai/orca/releases/tag/v1.4.324",
-    "href": "/docs/changelog#v1-4-324"
   }
 ];
 
